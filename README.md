@@ -41,9 +41,9 @@
 
 ## Abstract / 摘要
 
-A source-critical physics assessment of reported UFO/UAP flight characteristics. It evaluates whether candidate mechanisms — including Alcubierre warp metrics, nuclear fusion, quantum-field effects, and metamaterials — are quantitatively compatible with the "Five Observables" taxonomy. Public UAP data are generally too poorly calibrated to establish the claimed kinematics, and mathematically valid warp metrics are not known to be physically realizable. The central unresolved problem is realizing and controlling the required stress-energy distribution, not a separate conversion of energy into curvature.
+A source-critical physics assessment of reported UFO/UAP flight characteristics. It evaluates whether candidate mechanisms — including Alcubierre warp metrics, nuclear fusion, quantum-field effects, and metamaterials — are quantitatively compatible with the "Five Observables" taxonomy. No reported UAP behavior is directly excluded by a known conservation law or no-go theorem. That is a statement of physical admissibility, not of occurrence or feasibility: public UAP data are generally too poorly calibrated to establish the claimed kinematics, and mathematically valid warp metrics are not known to be physically realizable. Compact power, materials, and thermal management are engineering gaps. The central unresolved problem — realizing and controlling the required stress-energy distribution — is open physics rather than engineering, and it is not a separate conversion of energy into curvature.
 
-以來源批判與物理量化為基礎，評估已報告之 UFO/UAP 飛行特徵，以及阿乎庫比耶曲速度規、核融合、量子場效應與超穎材料等候選機制。公開 UAP 資料通常缺乏足以建立所稱運動學之校準與中介資料；數學上成立之曲速度規亦不等於物理上可實現。核心未解問題是如何實現並控制所需之應力—能量分布，而非另有一個「能量轉換成曲率」之交互作用。
+以來源批判與物理量化為基礎，評估已報告之 UFO/UAP 飛行特徵，以及阿乎庫比耶曲速度規、核融合、量子場效應與超穎材料等候選機制。已報告之 UAP 行為，沒有任何一項為已知之守恆律或不可行定理所直接排除。此為物理上是否容許之陳述，而非對其是否發生或是否可行之陳述：公開 UAP 資料通常缺乏足以建立所稱運動學之校準與中介資料；數學上成立之曲速度規亦不等於物理上可實現。緊湊型動力、材料與熱管理屬工程落差。核心未解問題是如何實現並控制所需之應力—能量分布；此為未解之物理問題而非工程問題，亦非另有一個「能量轉換成曲率」之交互作用。
 
 > This is an independent scientific assessment. No classified information was used. All sources are publicly available, except one unpublished author-compiled narrative summary used only as phenomenological input in Section 9.7–9.10.
 
