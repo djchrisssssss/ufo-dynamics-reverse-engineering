@@ -25,13 +25,13 @@
 | s02-002 | Inability to lift the head under sustained positive x-axis acceleration | +9 g | NASA OCHMO-TB-024, Rev B, p. 11 |
 | s02-003 | One peak setting in restrained impact tests | 20 g | [NASA/TM-2008-215198, pp. 5–6](https://ntrs.nasa.gov/api/citations/20080018587/downloads/20080018587.pdf#page=9) |
 | s02-004 | Withdrawn comparison | Not defined | See Appendix G, A06 |
-| s02-005 | MICROSCOPE EP precision | ~10⁻¹⁵ | src-013 |
-| s02-006 | Speed of sound in air (20 °C) | 343 m/s | OpenStax §17.2 (standard-atmosphere) |
+| s02-005 | MICROSCOPE EP precision | ~10⁻¹⁵ | src-013, Eq. (5). Statistical uncertainty (1σ) and systematic upper bound are separate. |
+| s02-006 | Speed of sound in air (20 °C) | 343 m/s | OpenStax §17.2, √(γRT/M) for dry ideal air (standard-atmosphere) |
 | s02-007 | Shuttle reentry external surface temperature, approximate maximum | ~1,650 °C | [NASA FS-2000-06-29-KSC, p. 1](https://www3.nasa.gov/centers/kennedy/pdf/91372main_tps.pdf) |
 | s02-008 | Withdrawn comparison | Not defined | See Appendix G, A10 |
-| s02-009 | Predicted solar-limb deflection | approximately 1.75 arcseconds | src-010, src-011 |
-| s02-010 | Water/air density ratio at 20 °C and 1 atm | ~830× | NIST Table 9.8 and ideal gas approximation, rounded to 998/1.20 (fluid-dynamics-constants) |
-| s02-011 | Dynamic pressure in water at 100 m/s | ~5 MPa | NASA Glenn, Density Effects (fluid-dynamics-constants), with water density from s02-010 |
+| s02-009 | Predicted solar-limb deflection | approximately 1.75 arcseconds | src-010, src-011. First order calculation in a weak field with [IAU nominal solar constants](https://arxiv.org/pdf/1510.07674#page=3) and [NIST constants](https://physics.nist.gov/cuu/Constants/Table/allascii.txt). |
+| s02-010 | Water/air density ratio at 20 °C and 1 atm | ~830× | NIST Table 9.8 and dry ideal air at 101,325 Pa using pM/(RT) from s02-006 inputs, rounded to 998/1.20 (fluid-dynamics-constants) |
+| s02-011 | Dynamic pressure in water at 100 m/s | ~5 MPa | NASA Glenn, Density Effects (fluid-dynamics-constants). At the assumed speed the densities in s02-010 give 4.99 MPa in water and 6 kPa in air. |
 | s02-012 | Withdrawn comparison | Not defined | See Appendix G, A13 |
 | s02-013 | USS Nimitz acceleration model and hypothetical time sensitivity | 5,719 / 3,479 / 1,546 / 870 g at 0.78 / 1.0 / 1.5 / 2.0 s | Knuth et al. 2019 (src-055) supply the distance and 0.78 s estimate. The authors compute all four values and hypothesize the three longer durations. |
 

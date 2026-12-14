@@ -34,7 +34,18 @@ def verify():
     speed, grav, hbar = L/T, L**3/(M*T**2), M*L**2/T
     density = M/(L*T**2)
     acceleration = L/T**2
-    assert hbar*speed/L**4 == density
+    # Wall thickness, mass conversion, ideal plate energy per area divided by gap.
+    assert sp.sqrt(hbar*grav/speed**3) == L
+    assert speed**2*L/grav == M
+    assert (hbar*speed/L**3)/L == density
+    assert sp.sqrt(hbar*speed**5/grav) == M*speed**2
+    # Piecewise linear wall, Pfenning–Ford Eqs. (26)–(28).
+    width, k, cutoff = sp.symbols("width k cutoff", positive=True)
+    integral = sp.integrate(r**2/width**2, (r, radius-width/2, radius+width/2))
+    assert sp.simplify(integral - radius**2/width - width/12) == 0
+    # Single massless mode at a sharp momentum cutoff in natural units.
+    modes = 4*sp.pi*k**2 / (2*sp.pi)**3
+    assert sp.integrate(modes*k/2, (k, 0, cutoff)) == cutoff**4/(16*sp.pi**2)
     assert speed**4/(grav*L**2) == density
     assert speed**2 * L * L**(-2) / acceleration == 1
     # Kinematic identity for two equal-duration halves, initially and finally at rest.
@@ -46,4 +57,4 @@ if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run without -O to enable symbolic assertions")
     verify()
-    print("Profile, asymptotic bound, dimensions and kinematics passed.")
+    print("Profile, asymptotic bound, wall and cutoff integrals, dimensions and kinematics passed.")

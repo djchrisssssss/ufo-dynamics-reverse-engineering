@@ -24,15 +24,15 @@
 | ID | Metric | Value | Source |
 |----|--------|-------|--------|
 | s06-001 | CNT theoretical tensile strength | 100–200 GPa | Takakura et al. 2019 (auxiliary) |
-| s06-002 | CNT bundle experimental strength | ~80 GPa (43 GPa engineering) | src-027 |
-| s06-003 | CNT Young's modulus | ~1 TPa | Takakura et al. 2019 (auxiliary) |
-| s06-004 | Illustrative wall-specific strength | ~29,000 kN·m/kg at an assumed 2,200 kg/m³ | [Yu et al., Table 1 and text](https://utw10193.utweb.utexas.edu/Archive/RuoffsPDFs/85.pdf#page=2), upper measured stress of the outer wall |
-| s06-005 | Graphene tensile strength | ~130 GPa | src-028 |
-| s06-006 | Graphene Young's modulus | ~1 TPa | src-028 |
+| s06-002 | CNT bundle experimental strength | ~80 GPa (43 GPa engineering) | src-027, abstract and Supplementary Table S7 (area conventions) |
+| s06-003 | Illustrative CNT secant modulus | 50 GPa / 0.05 ≈ 1 TPa | Takakura et al. 2019, discussion of Fig. 2f and Supplementary Fig. 2 (no slip) |
+| s06-004 | Illustrative wall-specific strength | ~29,000 kN·m/kg at an assumed 2,200 kg/m³ | [Yu et al., Table 1 and text](https://utw10193.utweb.utexas.edu/Archive/RuoffsPDFs/85.pdf#page=2), tube 5, outer wall only (1,340 nN, 20 nm diameter and 0.34 nm wall) |
+| s06-005 | Graphene tensile strength | 42 N/m / 0.335 nm ≈ 130 GPa | src-028 |
+| s06-006 | Graphene Young's modulus | 340 N/m / 0.335 nm ≈ 1 TPa | src-028 |
 | s06-007 | Theoretical tensile-strength scale | ~E/10 | [Nie et al. 2019, Introduction](https://www.nature.com/articles/s41467-019-13378-w) |
-| s06-008 | Solution-spun CNT fibre strength | 4.2 GPa | [Taylor et al. 2021](https://doi.org/10.1016/j.carbon.2020.07.058) (auxiliary) |
-| s06-009 | Structure-defined individual SWCNT strength | 25–66 GPa | Takakura et al. 2019 (auxiliary) |
-| s06-010 | Strong coupling at the Z mass | 0.1180 ± 0.0009 | PDG 2024, Eq. (9.25) (qcd-reference) |
+| s06-008 | Solution-spun CNT fibre, nominal Weibull strength | 4.2 GPa | [Taylor et al. 2021](https://doi.org/10.1016/j.carbon.2020.07.058) and [Taylor’s updated chapter, pp. 40–41](https://repository.rice.edu/bitstreams/1ef50c64-cd74-400c-b8d7-747066d18988/download#page=58) |
+| s06-009 | Structure-defined individual SWCNT strength | 25–66 GPa | [Takakura et al. 2019, Supplementary Table 2, p. 9](https://www.nature.com/articles/s41467-019-10959-7), 16 central values |
+| s06-010 | Strong coupling at the Z mass | 0.1180 ± 0.0009 | PDG 2024, Eqs. (9.23)–(9.25) (qcd-reference) |
 | s06-011 | Fine-structure constant | ~7.3 × 10⁻³ | [CODATA 2022](https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=45) |
 | s06-012 | Characteristic QGP lifetime in heavy-ion collisions | ~10⁻²³ s | CERN, 15 November 2024 (qgp-collider-literature) |
 

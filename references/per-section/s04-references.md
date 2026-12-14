@@ -24,14 +24,14 @@
 | s04-004 | DD fusion specific energy | ~8.7 × 10¹³ J/kg | EFDA, slide 7, equal primary weights |
 | s04-005 | p-B11 specific energy | ~7.0 × 10¹³ J/kg | Scientific Reports 6, 21202 |
 | s04-006 | Antimatter specific energy | ~9 × 10¹⁶ J/kg | E = mc² |
-| s04-007 | DT reaction energy | 17.6 MeV/event | IAEA TRS 357, Table 5.4 (total) and Teofilo Eq. 2.1 (split) |
+| s04-007 | DT reaction energy | 17.6 MeV/event | IAEA TRS 357, Table 5.4, NIST mass difference (total) and Teofilo Eq. 2.1 (split) |
 | s04-008 | NIF Dec 2022 gain | 1.54 | nif-ignition |
 | s04-009 | NIF Apr 2025 gain | 4.13 | src-059 |
 | s04-010 | NIF energy delivered to flashlamps | ~330 MJ | nif-power |
 | s04-011 | Deuterium in seawater | ~33 g/m³ | ITER FAQ |
 | s04-012 | Global ocean deuterium | ~4.4 × 10¹³ tonnes | s04-011 and NOAA volume |
 | s04-013 | Global tritium production | Withdrawn | No traceable annual total |
-| s04-014 | Tritium half-life | 12.3 years | Canadian Nuclear Safety Commission, INFO-0766 |
+| s04-014 | Tritium half-life | 12.3 years | Canadian Nuclear Safety Commission, INFO-0766 and NIST review, Table 4 |
 | s04-015 | Illustrative one-field term | ~2 × 10⁷¹ GeV⁴ | Weinberg (1989), Eq. (3.6) |
 | s04-016 | Required cancellation in the 1989 example | More than 118 decimal places | Weinberg (1989), text after Eq. (3.6) |
 
@@ -49,3 +49,7 @@
 - [Wurzel and Hsu](https://arxiv.org/pdf/2105.10954#page=8), Eq. (16) and Tables II and III, distinguish model assumptions behind ignition thresholds.
 - [ITER Organization](https://www.iter.org/faqs) and [NOAA ocean volume](https://oceanservice.noaa.gov/facts/wherewater.html) supply the concentration and volume used for the ocean inventory.
 - [Hero, Pneumatics, §50](https://www.gutenberg.org/files/77400/77400-h/77400-h.htm) describes steam-driven rotation. The text offers no forecast for fusion.
+
+- [CODATA 2022, PDF p. 49](https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=49) gives the atomic mass constant and its energy equivalent. The D–T check uses the [helium-4 atomic mass](https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=2) and the [neutron mass](https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=47).
+- [Lucas and Unterweger, Table 4](https://nvlpubs.nist.gov/nistpubs/jres/105/4/j54luc2.pdf#page=7) gives four adopted half-lives averaging 4500.25 days. The authors recommend 4500 ± 8 days.
+- [IAEA-TECDOC-1247, Table I, PDF p. 46](https://www-pub.iaea.org/MTCD/Publications/PDF/te_1247_prn.pdf#page=46) gives the V-SMOW isotope ratio for a scale check per tonne of reference water. The 33 g/m³ seawater estimate comes directly from ITER.

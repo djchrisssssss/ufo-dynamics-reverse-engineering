@@ -24,7 +24,7 @@
       "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "241826 J/mol divided by 0.0180153 kg/mol. Ratios use the unrounded result."
+      "verification_note": "For H₂ + ½O₂ → H₂O(g), take the magnitude of −241.826 kJ/mol and count both reactants. 241826 J/mol ÷ 0.0180153 kg/mol ≈ 1.34 × 10⁷ J/kg. Use the unrounded quotient for every ratio. Condensation heat is excluded."
     },
     {
       "id": "s04-002",
@@ -46,7 +46,7 @@
       "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "200 MeV divided by approximately 235 u of uranium-235."
+      "verification_note": "DOE counts 187 + 23 − 10 = 200 MeV of heat per fission, including capture photons and subtracting escaping neutrinos. Approximate the uranium mass by 235 u. Use 1.602176634 × 10⁻¹³ J/MeV and 1.66053906892 × 10⁻²⁷ kg/u here and for the next three reactions. This gives 8.2 × 10¹³ J/kg of fuel before electrical conversion."
     },
     {
       "id": "s04-003",
@@ -68,7 +68,7 @@
       "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Divide 17.589 MeV by the combined mass of one D and one T atom (NIST, https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=1). The IAEA table supplies the reaction energy only."
+      "verification_note": "Divide the tabulated 17.589 MeV by (2.01410177812 + 3.0160492779) u for one D and one T atom. Conversion gives 3.37 × 10¹⁴ J/kg, about 2.5 × 10⁷ times the chemical baseline. This ratio excludes plant mass and power costs."
     },
     {
       "id": "s04-004",
@@ -90,7 +90,7 @@
       "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Mean of 3.27 and 4.03 MeV divided by the mass of two D atoms (2.01410177812 u each)."
+      "verification_note": "Assume equal weights for the two primary channels. (3.27 + 4.03)/2 = 3.65 MeV per pair. Divide by 2 × 2.01410177812 u and convert to obtain 8.7 × 10¹³ J/kg. Exclude further reactions of the products."
     },
     {
       "id": "s04-005",
@@ -112,7 +112,7 @@
       "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "8.7 MeV divided by approximately 12 u of combined reactants."
+      "verification_note": "Use 8.7 MeV for the primary three-alpha channel and approximate the combined reactant mass by (1 + 11) u. Conversion gives 7.0 × 10¹³ J/kg. Secondary reactions and electrical efficiency are outside this estimate."
     },
     {
       "id": "s04-006",
@@ -134,7 +134,7 @@
       "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Square the speed of light in m/s (299792458) and round to one significant figure."
+      "verification_note": "Assume complete conversion of the combined rest mass of equal amounts of matter and antimatter. E/m = (299792458 m/s)² ≈ 8.99 × 10¹⁶ J/kg, rounded to 9 × 10¹⁶ J/kg. Recoverable energy can be lower."
     },
     {
       "id": "s04-007",
@@ -148,15 +148,15 @@
         "doi": null,
         "accessed": "2026-12-14"
       },
-      "context": "3.5 MeV to alpha particle, 14.1 MeV to neutron (80% of energy carried by neutron).",
+      "context": "Teofilo Eq. 2.1 assigns approximately 3.5 MeV to the alpha particle and 14.1 MeV to the neutron (about 80%).",
       "confidence": "high",
       "verification_status": "verified",
       "source_cross_checked": true,
       "source_support": "supported",
-      "calculation_status": "not_checked",
+      "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "The IAEA Q-value of 17.589 MeV rounds to 17.6 MeV."
+      "verification_note": "The neutral-atom mass difference (2.01410177812 + 3.0160492779 − 4.00260325413 − 1.00866491606) u times 931.49410372 MeV/u gives 17.5893 MeV, consistent with IAEA’s 17.589 MeV and rounded to 17.6 MeV. Electron rest masses cancel and binding corrections are negligible at this precision. The neutron share uses the separate split in Teofilo Eq. 2.1."
     },
     {
       "id": "s04-008",
@@ -170,7 +170,7 @@
         "doi": null,
         "accessed": "2026-12-14"
       },
-      "context": "First scientific breakeven: 2.05 MJ laser input → 3.15 MJ fusion output. Wall-plug gain still far below 1 (~300 MJ electrical input).",
+      "context": "On 5 December 2022, 2.05 MJ of laser energy at the target yielded 3.15 MJ of fusion energy.",
       "confidence": "high",
       "verification_status": "verified",
       "source_cross_checked": true,
@@ -178,7 +178,7 @@
       "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Recomputed target gain from the LLNL shot entry. The denominator excludes the electrical cost of the laser."
+      "verification_note": "Fusion yield divided by laser energy at the target gives 3.15 MJ ÷ 2.05 MJ ≈ 1.5366, rounded to 1.54. The denominator excludes facility electricity."
     },
     {
       "id": "s04-009",
@@ -192,7 +192,7 @@
         "doi": null,
         "accessed": "2026-12-14"
       },
-      "context": "On 7 April 2025 LLNL reported 8.6 MJ fusion output (uncertainty 0.45 MJ) from 2.08 MJ delivered to the target, for a gain of 4.13.",
+      "context": "LLNL reports 8.6 MJ of fusion energy (uncertainty 0.45 MJ) from 2.08 MJ at the target for the 7 April 2025 shot.",
       "confidence": "high",
       "verification_status": "verified",
       "source_cross_checked": true,
@@ -200,7 +200,7 @@
       "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Recomputed target gain from the LLNL shot entry. The denominator excludes the electrical cost of the laser."
+      "verification_note": "8.6 MJ ÷ 2.08 MJ ≈ 4.1346 gives a target gain of 4.13. Holding laser energy fixed, the reported yield uncertainty contributes 0.45/2.08 ≈ 0.22 to the gain uncertainty. This excludes electrical losses."
     },
     {
       "id": "s04-010",
@@ -219,10 +219,10 @@
       "verification_status": "verified",
       "source_cross_checked": true,
       "source_support": "supported",
-      "calculation_status": "not_checked",
+      "calculation_status": "source_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "LLNL, Power Conditioning System, first two paragraphs."
+      "verification_note": "LLNL specifies nearly 330 MJ delivered to the flashlamps per shot and about 400 MJ stored. These nominal equipment figures lack the shot-specific metering needed to reconstruct delivered energy or whole-facility consumption independently."
     },
     {
       "id": "s04-011",
@@ -241,10 +241,10 @@
       "verification_status": "verified",
       "source_cross_checked": true,
       "source_support": "supported",
-      "calculation_status": "not_checked",
+      "calculation_status": "source_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "ITER gives 33 grams per cubic metre of seawater."
+      "verification_note": "ITER quotes about 33 g/m³ of seawater. For scale only, reference water at D/H ratio R = 155.76 × 10⁻⁶ gives (10⁶/18.0153) × 2R/(1+R) × 2.01410177812 ≈ 34.82 g of D per tonne of water. Salinity, density and isotope variation prevent an exact reconstruction of the seawater figure."
     },
     {
       "id": "s04-012",
@@ -266,7 +266,7 @@
       "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Multiply 1.335 × 10^9 km³ by 10^9 m³/km³ and 33 g/m³ (s04-011), then divide by 10^6 g/tonne."
+      "verification_note": "Apply ITER’s 33 g/m³ uniformly to NOAA’s ocean volume. 1.335 × 10⁹ km³ × 10⁹ m³/km³ × 33 g/m³ ÷ 10⁶ g/tonne = 4.4055 × 10¹³ tonnes, rounded to 4.4 × 10¹³. This estimates inventory only. Recoverability is unknown."
     },
     {
       "id": "s04-013",
@@ -302,10 +302,10 @@
       "verification_status": "verified",
       "source_cross_checked": true,
       "source_support": "supported",
-      "calculation_status": "not_checked",
+      "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "The regulator gives 12.3 years and identifies CANDU as one source of tritium."
+      "verification_note": "Following the NIST review, average the four latest adopted values in its Table 4. (4499 + 4503 + 4500 + 4499)/4 = 4500.25 days, or 12.321 years at 365.25 days/year. This reproduces 12.3 years from published evaluations. NIST recommends 4500 ± 8 days. No raw decay data were refitted."
     },
     {
       "id": "s04-015",
@@ -324,10 +324,10 @@
       "verification_status": "theoretical",
       "source_cross_checked": true,
       "source_support": "supported",
-      "calculation_status": "not_checked",
+      "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Eq. (3.6) specifies this model-dependent estimate. It does not measure usable power."
+      "verification_note": "One free mode per wave vector, zero-point factor 1/2, a sharp three-momentum cutoff and negligible mass give Λ⁴/(16π²) for cutoff Λ in natural units. The reduced Planck energy √(ℏc⁵/(8πG)) divided by 1.602176634 × 10⁻¹⁰ J/GeV gives 2.4353 × 10¹⁸ GeV. Substitution yields 2.2274 × 10⁷¹ GeV⁴, rounded to one significant digit. This is one regulator-dependent term."
     },
     {
       "id": "s04-016",
@@ -346,10 +346,10 @@
       "verification_status": "theoretical",
       "source_cross_checked": true,
       "source_support": "supported",
-      "calculation_status": "not_checked",
+      "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "The paragraph following Eq. (3.6) describes the required cancellation. It uses the historical bound, not a modern measurement of dark energy."
+      "verification_note": "Compare the unrounded s04-015 term with the historical absolute bound near 10⁻⁴⁷ GeV⁴ on the sum. The base-ten logarithm of their ratio is about 118.35. This explains the quoted cancellation beyond 118 decimal places for that cutoff. It is a historical scale comparison, not measured precision."
     }
   ]
 }

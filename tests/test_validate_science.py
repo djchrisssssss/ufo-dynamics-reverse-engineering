@@ -22,7 +22,7 @@ class ModelTests(unittest.TestCase):
             self.assertAlmostEqual(model.mode_g(n), 5383.5, delta=0.05)
 
     def test_ideal_plate_density_and_scaling(self):
-        self.assertAlmostEqual(model.casimir(), -4.33375257, places=8)
+        self.assertAlmostEqual(model.casimir(), -4.33375258, places=8)
         self.assertAlmostEqual(model.casimir(200e-9), model.casimir() / 16)
 
     def test_reactant_specific_energy_and_target_ratios(self):
@@ -84,7 +84,7 @@ class ManuscriptTests(unittest.TestCase):
             shutil.copytree(ROOT / "data/statistics", dest)
             file = dest / "s03-propulsion-stats.json"
             original = file.read_text()
-            file.write_text(original.replace('"value": -4.33375257', '"value": -43.3375257'))
+            file.write_text(original.replace('"value": -4.33375258', '"value": -43.3375258'))
             errors = []
             check_records(root, ROWS, errors)
             self.assertTrue(any("s03-002" in error for error in errors), errors)

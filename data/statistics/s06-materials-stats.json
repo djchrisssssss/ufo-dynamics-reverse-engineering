@@ -21,10 +21,10 @@
       "verification_status": "theoretical",
       "source_cross_checked": true,
       "source_support": "supported",
-      "calculation_status": "not_checked",
+      "calculation_status": "source_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Takakura et al., abstract. The theoretical range is distinct from their measured 25–66 GPa."
+      "verification_note": "The authors cite 100–200 GPa as a theoretical range for ideal single-walled tubes. At a reference modulus of 1 TPa, these stresses are 0.10–0.20 times the modulus. This comparison gives no fracture strain. We did not rerun the underlying atomistic models."
     },
     {
       "id": "s06-002",
@@ -43,14 +43,14 @@
       "verification_status": "verified",
       "source_cross_checked": true,
       "source_support": "supported",
-      "calculation_status": "not_checked",
+      "calculation_status": "source_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Bai et al., abstract. The two figures use different conventions for stress and are not independent tests."
+      "verification_note": "The abstract reports about 80 GPa by wall area and 43 GPa by engineering area. For the treated seven-tube bundle at 10.99% strain, 1247.9 nN / 15.8005 nm² = 78.98 GPa. The second printed area needs the packing correction, giving 1247.9 × 0.9069 / 26.2480 = 43.12 GPa. This is a pre-peak point. Peak tension is 1389.9 nN at 12.58%. One loading trace cannot recover the abstract values by averaging."
     },
     {
       "id": "s06-003",
-      "metric": "Carbon nanotube Young's modulus",
+      "metric": "Illustrative secant modulus of a single-walled carbon nanotube",
       "value": 1.0,
       "unit": "TPa",
       "date": null,
@@ -60,15 +60,15 @@
         "doi": "10.1038/s41467-019-10959-7",
         "accessed": "2026-12-14"
       },
-      "context": "Young's modulus inferred from an estimated strain, not a direct measurement of tensile strength.",
-      "confidence": "high",
-      "verification_status": "verified",
+      "context": "Approximate slope from the origin to the rounded fracture point with no grip slip. The authors separately fit a Young’s modulus of 1.05 ± 0.08 TPa.",
+      "confidence": "moderate",
+      "verification_status": "assessed",
       "source_cross_checked": true,
       "source_support": "supported",
-      "calculation_status": "not_checked",
+      "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Takakura et al., discussion of the strain estimate of about 5% and Young's modulus of about 1 TPa."
+      "verification_note": "Assume zero initial stress and no slip at the grips. The rounded fracture point gives a secant modulus of 50 GPa / 0.05 = 1000 GPa = 1.0 TPa. The authors fitted 1.05 ± 0.08 TPa for the (15,8) tube. We did not refit the curve."
     },
     {
       "id": "s06-004",
@@ -90,7 +90,7 @@
       "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Yu et al. report outermost-layer stresses. The wall density is an illustrative assumption. The former estimate paired this stress with a bulk density and has been removed."
+      "verification_note": "Assign the load and mass to the outer wall alone. Using area πDt, 1340 nN / (π × 20 nm × 0.34 nm) = 62.73 GPa, reported as 63 GPa. Assume wall density 2200 kg/m³. Then 63 × 10⁹ / 2200 / 1000 = 28,636 kN·m/kg, about 29,000. Yu supplies the stress. The density assumption and exclusion of inner walls limit this illustration to the outer wall."
     },
     {
       "id": "s06-005",
@@ -109,10 +109,10 @@
       "verification_status": "verified",
       "source_cross_checked": true,
       "source_support": "supported",
-      "calculation_status": "not_checked",
+      "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Lee et al., pp. 385–388. The measured 42 N/m corresponds to about 130 GPa using 0.335 nm nominal thickness."
+      "verification_note": "Use the nominal graphite spacing of 0.335 nm. The monolayer breaking force per width gives 42 N/m / (0.335 × 10⁻⁹ m) = 125.37 GPa, about 130 GPa to two significant figures. This converts the published indentation result to an equivalent stress."
     },
     {
       "id": "s06-006",
@@ -131,10 +131,10 @@
       "verification_status": "verified",
       "source_cross_checked": true,
       "source_support": "supported",
-      "calculation_status": "not_checked",
+      "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Lee et al., pp. 385–388. The measured in-plane stiffness of 340 N/m corresponds to about 1 TPa using 0.335 nm."
+      "verification_note": "Divide the in-plane stiffness by the same nominal thickness. 340 N/m / (0.335 × 10⁻⁹ m) = 1.015 TPa, about 1.0 TPa for the monolayer. This conversion uses the published stiffness without refitting the indentation data."
     },
     {
       "id": "s06-007",
@@ -153,14 +153,14 @@
       "verification_status": "theoretical",
       "source_cross_checked": true,
       "source_support": "supported",
-      "calculation_status": "not_checked",
+      "calculation_status": "source_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "The first paragraph of the Introduction gives the E/10 scale. The earlier Orowan citation could be checked only at the catalogue level."
+      "verification_note": "The authors give E/10 as an order-of-magnitude estimate for ideal crystals. With E = 1 TPa, E/10 = 100 GPa. The example uses the published coefficient. It neither derives that coefficient nor accounts for loading direction or defects."
     },
     {
       "id": "s06-008",
-      "metric": "Tensile strength of a solution-spun carbon nanotube fibre",
+      "metric": "Nominal Weibull tensile strength of a solution-spun carbon nanotube fibre",
       "value": 4.2,
       "unit": "GPa",
       "date": "2021",
@@ -170,15 +170,15 @@
         "doi": "10.1016/j.carbon.2020.07.058",
         "accessed": "2026-12-14"
       },
-      "context": "Sample-specific result for a solution-spun fibre made from high-purity carbon nanotubes.",
+      "context": "The updated dissertation reports 17 test specimens from the same spool. The fitted nominal value differs from the maximum recorded strength of 4.57 GPa.",
       "confidence": "high",
       "verification_status": "verified",
       "source_cross_checked": true,
       "source_support": "supported",
-      "calculation_status": "not_checked",
+      "calculation_status": "source_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "The journal abstract gives 4.2 GPa. Taylor’s updated dissertation chapter identifies the fitted Weibull nominal strength (p. 40, Fig. 4.5). See Appendix G, A43."
+      "verification_note": "The paper reports 4.2 GPa. Taylor’s updated thesis gives a nominal Weibull strength of 4.2 ± 0.15 GPa from 17 specimens on one spool, with a maximum of 4.57 GPa. The relative quoted uncertainty is 100 × 0.15 / 4.2 ≈ 3.57%. The figure gives no numerical table of all 17 failures for a fresh fit."
     },
     {
       "id": "s06-009",
@@ -197,10 +197,10 @@
       "verification_status": "verified",
       "source_cross_checked": true,
       "source_support": "supported",
-      "calculation_status": "not_checked",
+      "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Checked against Takakura et al. (2019), who measured 25–66 GPa for 16 structure-defined SWCNTs. The previously listed 'up to 85%' defect-induced reduction does not appear in that paper and was removed."
+      "verification_note": "Use central values in GPa for the πdt wall area with t = 0.34 nm. The entries are 66, 59, 57, 52, 47, 45, 44, 43, 43, 43, 43, 40, 40, 37, 36, 25. The minimum is 25 for (27,5) and the maximum 66 for (13,12). The 25–66 GPa sample range excludes error bars."
     },
     {
       "id": "s06-010",
@@ -219,10 +219,10 @@
       "verification_status": "verified",
       "source_cross_checked": true,
       "source_support": "supported",
-      "calculation_status": "not_checked",
+      "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "PDF p. 39 reports the average and uncertainty. The earlier order-unity nuclear-scale estimate was unspecified and is not comparable."
+      "verification_note": "At the Z mass the PDG averages the lattice and non-lattice results without weights. (0.1184 + 0.1175) / 2 = 0.11795 rounds to 0.1180. The prescribed mean uncertainty is (0.0008 + 0.0010) / 2 = 0.0009. This reproduces only the final combination for 2023."
     },
     {
       "id": "s06-011",
@@ -241,10 +241,10 @@
       "verification_status": "verified",
       "source_cross_checked": true,
       "source_support": "supported",
-      "calculation_status": "not_checked",
+      "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "CODATA, PDF p. 45, lists 7.2973525643(11) × 10⁻³. The recorded value is rounded."
+      "verification_note": "Invert the recommended low-energy value 137.035999177(21). Its central value gives 1 / 137.035999177 ≈ 0.00729735256433, about 7.3 × 10⁻³. This checks reciprocal consistency within the same adjustment. Couplings at different scales do not predict a strength ratio."
     },
     {
       "id": "s06-012",
@@ -263,10 +263,10 @@
       "verification_status": "verified",
       "source_cross_checked": true,
       "source_support": "supported",
-      "calculation_status": "not_checked",
+      "calculation_status": "source_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "The paragraph on QGP lifetime gives approximately 10⁻²³ s. This is a characteristic scale, not a common measured lifetime for every collision."
+      "verification_note": "CERN quotes a characteristic lifetime of about 10⁻²³ s for the quark–gluon plasma produced in heavy-ion collisions. Light travels 299792458 m/s × 10⁻²³ s ≈ 3 fm in this time. This checks the scale only. The report does not give event data to reconstruct lifetimes or establish a plasma size."
     }
   ]
 }

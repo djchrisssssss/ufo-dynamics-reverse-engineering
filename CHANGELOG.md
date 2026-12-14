@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Quantitative review — 2026-12-14
+
+- Revisit the 25 active records without a recalculation in bf93f40. Recompute 14 and check 11 against published values. Document the derivations and limits of the 12 earlier calculations with partial source support. Appendix H covers all 40 active records.
+- Separate the Pfenning–Ford calculation from their rounded intermediate and printed gram estimate. Use the exact SI Planck constant for the ideal plates. Distinguish a nanotube secant from the fitted modulus and a pre-peak stress from the peak load.
+- Add numerical, symbolic, source-value and translation checks to repository validation. Preserve the five withdrawn IDs and the historical flags.
+- **Data migration.** Accept `source_checked` in `calculation_status` for reported values. Treat `s03-001` and `s03-003` as our evaluations at dimensionless speed 1 with sampling fraction 0.1, in m and kg respectively. Earlier records used the paper’s rounded estimates. The final stored digit in `s03-002` changes. Read `s06-003` as an illustrative secant modulus.
+
 ### Auxiliary evidence review — 2026-12-14
 
 - Trace all 49 auxiliary IDs from draft 7ad8f1c in Appendix G. Separate 25 identifiable sources from 20 replacement references and four records without inspectable evidence. The manuscript and reading guides distinguish new evidence from the original attribution.

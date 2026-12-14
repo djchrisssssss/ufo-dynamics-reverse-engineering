@@ -49,9 +49,9 @@
 
 | ID | Metric | Value | Source |
 |----|--------|-------|--------|
-| s03-001 | Pfenning-Ford example wall bound | ~1.6 × 10⁻³³ m for $v_b\sim1$; model-dependent | src-002 |
+| s03-001 | Linear wall upper scale at unit speed | ~1.2 × 10⁻³³ m from Eq. (22), ~1.6 × 10⁻³³ m with Eq. (23) rounding | src-002 |
 | s03-002 | Ideal parallel-plate Casimir energy density | −4.33375 J/m³ at 100 nm | src-014; experiment context src-015 |
-| s03-003 | Pfenning-Ford 100 m example | $E/c^2\lesssim-6.2\times10^{62}\,v_b$ kg ($v_b$ in units of $c$) | src-002 |
+| s03-003 | Signed bound at unit speed for 100 m radius | −9.5 × 10⁶² kg from Eqs. (22), (28). Eq. (29) quotes −6.2 × 10⁶² kg | src-002 |
 | s03-004 | Universal Casimir-to-warp density gap | Not defined; geometries and dimensions are unmatched | Assessment |
 
 ## Notes

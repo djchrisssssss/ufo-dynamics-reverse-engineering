@@ -85,6 +85,7 @@ UFO-dynamics-reverse-engineering/
 
 ### Reference Files
 - Per-section: `sNN-references.md`
+- Appendix H uses verification_note in data/statistics and references/quantitative-audit.json for translations, locations and historical groups. Regenerate with python3 scripts/quantitative_audit.py --write. Preserve the distinction between recomputed and source_checked.
 - Appendix G covers the separate auxiliary IDs. Edit references/auxiliary-audit.json and run python3 scripts/auxiliary_audit.py --write. Changes to the live note map can affect both sets of guides.
 - For evidence revisions, edit references/source-audit.json and run python3 scripts/source_audit.py --write. Preserve the historical note IDs for the reviewed commit. The repository validator checks all three outputs.
 - Master: `bibliography.json` (JSON), `references.bib` (BibTeX)

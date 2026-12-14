@@ -143,8 +143,8 @@
           },
           "calculation_status": {
             "type": "string",
-            "enum": ["recomputed", "not_checked", "not_applicable"],
-            "description": "Recalculation of the stated numerical value in this revision, independent of experimental status"
+            "enum": ["recomputed", "source_checked", "not_checked", "not_applicable"],
+            "description": "recomputed uses explicit inputs and steps. source_checked verifies the reported value only, even if a separate scale check is possible. not_checked awaits review. not_applicable denotes a withdrawn record."
           },
           "withdrawn": {
             "type": "boolean",

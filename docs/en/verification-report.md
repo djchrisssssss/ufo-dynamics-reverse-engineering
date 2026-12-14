@@ -8,7 +8,7 @@
 
 ## 1. Overview
 
-[Appendix F](source-audit.md) reviews 75 numbered sources against draft 9ba7c35. [Appendix G](auxiliary-audit.md) reviews 49 auxiliary IDs against draft 7ad8f1c. The following counts refer to 45 statistical records after revision. One record can rely on several sources.
+[Appendix F](source-audit.md) reviews 75 numbered sources against draft 9ba7c35. [Appendix G](auxiliary-audit.md) reviews 49 auxiliary IDs against draft 7ad8f1c. [Appendix H](quantitative-audit.md) checks the quantitative records from draft bf93f40. The following counts refer to 45 statistical records after revision. One record can rely on several sources.
 
 This report documents data provenance, source quality, reproducibility checks, and known limitations for quantitative claims in the UAP Physics Assessment. A source being located does not by itself validate the physical claim made from it.
 
@@ -20,7 +20,8 @@ This report documents data provenance, source quality, reproducibility checks, a
 | Statistical records | 45 |
 | Active / withdrawn | 40 / 5 |
 | Active records with a source check on file | 40/40 |
-| Recomputed values or tables in this revision | 15 |
+| Recomputed values or tables in this revision | 29 |
+| Reported values checked against sources only | 11 |
 | Historical audit flags (2026-11-07) | 42/45 |
 | Tracked URLs in source registry | 34 |
 | Reachable (HTTP 2xx/3xx with content) during 2026-11-07 automated spot check | 19/34 |
@@ -50,7 +51,7 @@ Each record identifies a citable source. Provenance category and claim support a
 
 - `source_cross_checked` records a documented source check. The 40 active records exclude withdrawn comparisons s02-004, s02-008 and s02-012, the s03-004 ratio and the s04-013 annual production estimate. The November flags are historical.
 - `source_support` records how well the source supports the specific claim in this review. A historical check alone leaves the result `not_assessed`.
-- `calculation_status` marks 15 recalculations. These cover the Nimitz scenario, a temperature conversion, density ratio and dynamic pressure, ideal plates, six specific energies, two target gains, the ocean extrapolation and an illustrative wall-specific strength.
+- Of 25 records without a prior calculation, 22 were marked `not_checked` and three `not_applicable`. We could recalculate 14 from public inputs. For the other 11 we could check only the reported value. The corresponding `calculation_status` values are `recomputed` and `source_checked`. Separate scale checks do not recreate the original analyses. Of 15 earlier calculations, 12 had partial support. Their derivations now identify the additional assumptions and retain that rating.
 - `verification_status` records the authors' evidence classification, separate from confidence. `withdrawn` excludes a record from active totals and retains the reason in `verification_note`.
 
 | Supported | Partial | Unsupported | Not assessed |
@@ -74,7 +75,7 @@ The confidence table includes historical records. For a withdrawn entry, confide
 | s02 | 13 | 11 | 0 | 2 |
 | s03 | 4 | 2 | 2 | 0 |
 | s04 | 16 | 13 | 2 | 1 |
-| s06 | 12 | 11 | 1 | 0 |
+| s06 | 12 | 10 | 2 | 0 |
 
 ### Section 2: Observable Characteristics
 
@@ -84,14 +85,14 @@ The confidence table includes historical records. For a withdrawn entry, confide
 
 ### Section 3: Propulsion Mechanisms
 
-- Pfenning & Ford (1997) wall bound (~1.6 × 10⁻³³ m for v_b ~ c) is model-dependent; their 100 m example scales linearly with v_b
+- For dimensionless speed 1, sampling fraction 0.1 and radius 100 m, [Pfenning and Ford](https://arxiv.org/pdf/gr-qc/9702026v3#page=9) give a thickness limit near 1.2 × 10⁻³³ m in Eq. (22). Substitution into Eq. (28) before rounding gives a signed bound near −9.5 × 10⁶² kg. Using 100 Planck lengths from Eq. (23) gives −6.9 × 10⁶² kg. Their gram value in Eq. (29) converts to −6.2 × 10⁶² kg. The coefficients agree only in scale.
 - The former 10⁶⁸ Casimir-to-warp ratio is withdrawn; s03-004 is retained as "not defined"
 
 ### Section 4: Energy Sources
 
 - Weinberg (1989), Eqs. (3.5)–(3.6) and the following paragraph, supply the cutoff example in s04-015 and the cancellation precision in s04-016. They use a historical upper bound.
 - [LLNL’s shot record](https://lmf.llnl.gov/science/achieving-fusion-ignition) gives 8.6 MJ from 2.08 MJ in April 2025. The 4.13 target gain excludes the laser system’s electrical input.
-- D–T specific energy uses the IAEA reaction energy and NIST isotope masses in Section 4.
+- D–T specific energy uses the IAEA reaction energy and NIST isotope masses in Section 4. An independent mass difference gives about 17.5893 MeV per event.
 - The hydrogen–oxygen denominator includes both reactants. The DOE fission estimate is heat. The cell example is energy per cell mass. These comparisons cannot predict net electrical performance.
 
 ### Section 6: Advanced Materials

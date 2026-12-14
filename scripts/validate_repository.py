@@ -930,6 +930,7 @@ def validate_statistics(errors: list[str]) -> dict[str, object]:
                 errors.append(f"{stat_id}: source support requires a recorded source check")
             counts["source_cross_checked"] += int(stat["source_cross_checked"])
             counts["recomputed"] += int(stat["calculation_status"] == "recomputed")
+            counts["source_checked"] += int(stat["calculation_status"] == "source_checked")
             counts[stat["source_support"]] += 1
 
         counts["total"] += len(stats)
@@ -945,6 +946,7 @@ def validate_statistics(errors: list[str]) -> dict[str, object]:
         "legacy_checked": counts["legacy_checked"],
         "legacy_total": counts["legacy_total"],
         "recomputed": counts["recomputed"],
+        "source_checked": counts["source_checked"],
         "support_counts": {k: counts[k] for k in ("supported", "partial", "unsupported", "not_assessed")},
         "confidence_by_section": confidence_by_section,
     }
@@ -963,6 +965,7 @@ def build_doc_expectations(
     reviewed = stats_summary["source_cross_checked_points"]
     legacy = f"{stats_summary['legacy_checked']}/{stats_summary['legacy_total']}"
     recomputed = stats_summary["recomputed"]
+    reported = stats_summary["source_checked"]
     support = stats_summary["support_counts"]
     support_row = (
         f"| {support['supported']} | {support['partial']} | "
@@ -1010,6 +1013,7 @@ def build_doc_expectations(
             f"| Active / withdrawn | {active} / {withdrawn} |",
             f"| Active records with a source check on file | {reviewed}/{active} |",
             f"| Recomputed values or tables in this revision | {recomputed} |",
+            f"| Reported values checked against sources only | {reported} |",
             f"| Historical audit flags (2026-11-07) | {legacy} |",
             f"| Tracked URLs in source registry | {total_urls} |",
             support_row,
@@ -1021,6 +1025,7 @@ def build_doc_expectations(
             f"| 現役／撤回 | {active} / {withdrawn} |",
             f"| 留有來源核對紀錄的現役項目 | {reviewed}/{active} |",
             f"| 本版重算的數值或表格 | {recomputed} |",
+            f"| 僅能核對原文報值 | {reported} |",
             f"| 歷史核對標記（2026-11-07） | {legacy} |",
             f"| 來源註冊中的追蹤 URL | {total_urls} |",
             support_row,
@@ -1168,13 +1173,16 @@ def main() -> int:
             from validate_science import validate_science
             from source_audit import run as validate_source_audit
             from auxiliary_audit import run as validate_auxiliary_audit
+            from quantitative_audit import run as validate_quantitative_audit
         else:
             from scripts.validate_science import validate_science
             from scripts.source_audit import run as validate_source_audit
             from scripts.auxiliary_audit import run as validate_auxiliary_audit
+            from scripts.quantitative_audit import run as validate_quantitative_audit
         errors.extend(validate_science(ROOT))
         errors.extend(validate_source_audit(ROOT))
         errors.extend(validate_auxiliary_audit(ROOT))
+        errors.extend(validate_quantitative_audit(ROOT))
 
     if args.check_urls:
         summary = check_urls(args.url_timeout, args.enforce_url_status, errors)
@@ -1200,6 +1208,7 @@ def main() -> int:
                 "source_support": stats_summary["support_counts"],
                 "historical_flags": stats_summary["legacy_checked"],
                 "recomputed_records": stats_summary["recomputed"],
+                "source_only_records": stats_summary["source_checked"],
             },
             indent=2,
         )

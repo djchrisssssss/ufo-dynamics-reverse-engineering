@@ -464,11 +464,20 @@ $5{,}370\,(+1{,}430/{-}820)\,g$. The $-820\,g$ term describes
 uncertainty below the mode. It supplies no measured lower bound.
 
 Assume the object starts and ends at rest, with equal periods of constant
-acceleration and braking. The two halves of the trip each cover $d/2$,
-giving a magnitude $a=4d/t^2$ on each leg and zero signed mean acceleration
+acceleration and braking. The two halves of the trip each cover $d/2$.
+The first leg gives $d/2=a(t/2)^2/2$, so the magnitude is $a=4d/t^2$
+on each leg and the signed mean acceleration is zero
 over the trip. Figure~\ref{fig:kinematics} illustrates the model. Table~\ref{tab:nimitz-sensitivity} fixes $d$ at $8{,}530$~m
 and uses $g=9.80665$~m/s$^2$. Rounding to whole $g$ facilitates arithmetic
 checks and does not express measurement precision.
+
+The hypothetical times illustrate sensitivity outside the quoted timing
+uncertainty. In a separate calculation, we assumed independent Gaussian
+distance and time inputs. Conditioning on distance, transforming the time
+density to acceleration and integrating numerically over distance gave a
+mode of about $5{,}380\,g$. This checks the scale of the published mode
+without replaying the original random draws. Neither calculation verifies
+the reported motion~\cite{Knuth2019}.
 
 \begin{table}[tb]
 \caption{Sensitivity of inferred acceleration magnitude to assumed descent
@@ -485,14 +494,6 @@ Assumed descent time & Magnitude per leg \\
 \bottomrule
 \end{tabular}
 \end{table}
-
-The hypothetical times illustrate sensitivity outside the quoted timing
-uncertainty. In a separate calculation, we assumed independent Gaussian
-distance and time inputs. Conditioning on distance, transforming the time
-density to acceleration and integrating numerically over distance gave a
-mode of about $5{,}380\,g$. This checks the scale of the published mode
-without replaying the original random draws. Neither calculation verifies
-the reported motion~\cite{Knuth2019}.
 
 \begin{figure*}[tb]
 \centering
@@ -529,7 +530,10 @@ the points where forces act and the duration of the loads.
 
 \textbf{Proper acceleration and tidal loading.} MICROSCOPE tested the weak
 equivalence principle at the $10^{-15}$ level by comparing free fall of
-titanium and platinum alloys~\cite{Touboul2022}. A freely falling point
+titanium and platinum alloys. The reported dimensionless ratio is
+$\eta(\mathrm{Ti},\mathrm{Pt})=[-1.5\pm2.3\ (\mathrm{stat.})\pm1.5\ (\mathrm{syst.})]\times10^{-15}$.
+We keep the statistical uncertainty (one standard deviation) and the
+systematic upper bound separate~\cite{Touboul2022}. A freely falling point
 particle follows a geodesic and its accelerometer reads zero proper acceleration.
 Extending this statement to a finite craft requires a separate tidal
 calculation~\cite{MTW1973,Wald1984}.
@@ -570,7 +574,10 @@ Conventional flight through air at hypersonic speeds (Mach~5 and above)
 raises several distinct observational questions.
 \begin{itemize}
   \item \textbf{Sonic boom.} Motion faster than the local speed of sound
-        (about \SI{343}{m/s} in air at \SI{20}{\celsius}) produces shocks.
+        produces shocks. For small adiabatic disturbances in dry ideal air at
+        \SI{20}{\celsius} (\SI{293.15}{K}), \href{https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound}{OpenStax \S17.2}
+        gives $v_s=\sqrt{\gamma RT/M}$. With $\gamma=1.40$, $R=8.31$~J/(mol~K)
+        and $M=0.02897$~kg/mol, this gives about \SI{343}{m/s}.
         Whether an observer hears a boom also depends on propagation and location.
   \item \textbf{Thermal signature.} Heating depends on speed, air density,
         geometry and exposure time. \href{https://www3.nasa.gov/centers/kennedy/pdf/91372main_tps.pdf}{NASA}
@@ -637,11 +644,17 @@ attributed this to localized gravitational lensing.
 
 \textbf{Established physics of gravitational lensing.} General relativity predicts
 that mass-energy curves spacetime, and light follows geodesics through this curved
-geometry. The deflection angle for a light ray passing a mass $M$ at impact
-parameter $b$ is~\cite{MTW1973,Wald1984}:
+geometry. For a static spherical mass $M$ and impact parameter $b$,
+the leading weak-field deflection in radians is~\cite{MTW1973,Wald1984}
 \begin{equation}\label{eq:light-deflection}
   \theta = \frac{4GM}{c^{2}\,b}\,.
 \end{equation}
+At the solar limb we set $b=6.957\times10^8$~m and
+$GM=1.3271244\times10^{20}$~m$^3$/s$^2$ using
+\href{https://arxiv.org/pdf/1510.07674\#page=3}{IAU nominal values}.
+With $c=299{,}792{,}458$~m/s, multiplying the angle by $648{,}000/\pi$
+gives \SI{1.751}{arcsec}, or about \SI{1.75}{arcsec}.
+
 For the eclipse of 29 May 1919, Dyson, Eddington and Davidson reported
 solar-limb estimates of \SI{1.98}{arcsec} from the Sobral 4-inch lens and
 \SI{1.61}{arcsec} from Pr\'{\i}ncipe, with probable errors of \SI{0.12}{arcsec}
@@ -673,14 +686,21 @@ Perhaps the most challenging observable from a conventional physics perspective 
 the reported ability to transition seamlessly between air and water without
 performance degradation.
 
-\textbf{Dynamic pressure.} At \SI{20}{\celsius} and 1~atm we use rounded
-densities of \SI{1.20}{kg/m^3} for dry air and \SI{998}{kg/m^3} for water.
-At \SI{100}{m/s}, we apply
+\textbf{Dynamic pressure.} At \SI{20}{\celsius} and 1~atm (\SI{101325}{Pa}),
+the dry ideal gas law with the constants in \S2.4 gives
+$\rho=pM/(RT)\approx1.20496$~kg/m$^3$, rounded here to \SI{1.20}{kg/m^3}.
+\href{https://www.nist.gov/system/files/documents/2019/05/29/section-9-reference-tables-20190506.pdf\#page=10}{NIST Table 9.8} gives
+\SI{0.998202}{g/cm^3} for air-free water at \SI{20}{\celsius}, or
+\SI{998.202}{kg/m^3}, rounded here to \SI{998}{kg/m^3}.
+
+For separate uniform flows at an assumed \SI{100}{m/s}, we apply
+\href{https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/density-effects/}{NASA's definition}
 \begin{equation}\label{eq:dynamic-pressure}
   q = \frac{1}{2}\rho v^{2}\,.
 \end{equation}
-This gives about \SI{6}{kPa} in air and \SI{5}{MPa} in water, a ratio
-near 830. These estimates compare separate flows at equal speed.
+This gives \SI{6}{kPa} in air and \SI{4.99}{MPa} (about \SI{5}{MPa}) in water.
+At equal speed the pressure ratio equals the density ratio,
+$998/1.20\approx832$, or about 830.
 Predicting impact loads or structural failure during water entry would
 require a transient model and the geometry of the object.
 
@@ -815,13 +835,13 @@ that the required energy density violates the weak energy condition~(WEC)---mean
 it requires ``exotic matter'' with negative energy density. Subsequent analyses
 have quantified this constraint:
 \begin{itemize}
-  \item \textbf{Pfenning and Ford (1997)} introduced a piecewise linear
-        approximation to the smooth bubble wall. With sampling parameter
-        $\alpha=0.1$, their quantum-inequality estimate gives $\Delta \lesssim
-        10^{2}\,v_b\,L_\mathrm{P}$ for speed $v_b$ in units of $c$. For a 100 m
-        radius, they quote $E/c^2 \lesssim -6.2\times10^{62}\,v_b$ kg (Eq. 29).
-        These are order-of-magnitude bounds under their field, profile and sampling
-        assumptions~\cite{PfenningFord1997}.
+  \item \textbf{Pfenning and Ford (1997)} approximate the wall by a piecewise linear
+profile. For their massless scalar inequality, use a short sampling fraction $\alpha=0.1$
+and express speed $v_b$ in units of $c$. Equation (22) gives
+$\Delta\lesssim(3/4)\sqrt{3/\pi}\,v_b L_\mathrm{P}/\alpha^2$. At $v_b=1$ the upper scale
+is 73.29 Planck lengths, about $1.2\times10^{-33}$ m. Equation (23) rounds this to 100
+Planck lengths, about $1.6\times10^{-33}$ m. This choice affects the mass comparison in
+Section 7.2.~\cite{PfenningFord1997}
   \item \textbf{Van~Den Broeck (1999)} reduced the integrated negative energy in
         his illustrative construction to a few solar masses by modifying the
         internal geometry, while retaining extreme wall/source
@@ -945,8 +965,8 @@ a torsion pendulum to measure a force between a spherical surface and a plane
 at separations of 0.6--6~\si{\micro\metre}~\cite{Lamoreaux1997}. The experiment
 did not measure a local energy density.
 
-Dividing the ideal parallel-plate interaction energy per unit area by the
-gap $a$ gives the mean energy density relative to infinite separation, which
+At zero temperature, neglecting edges, divide the ideal parallel-plate interaction
+energy per area $E/A=-\pi^2\hbar c/(720a^3)$ by the gap $a$. This gives the mean energy density relative to infinite separation, which
 is $u=-\pi^{2}\hbar c/(720a^{4})$. At $a=\SI{100}{nm}$ this gives approximately
 $-\SI{4.33}{J/m^{3}}$. Real materials require
 finite-conductivity, temperature, and geometry corrections. No universal warp
@@ -1002,7 +1022,9 @@ macroscopic transport~\cite{MorrisThorne1988,MaldacenaSusskind2013}.
 
 Table~\ref{tab:energy-density} compares specific energies. For a stoichiometric hydrogen--oxygen mixture forming water vapour, \href{https://webbook.nist.gov/cgi/cbook.cgi?Name=water\&cTC=on\&cTG=on}{NIST} gives a formation enthalpy of $-$241.826 kJ/mol. Dividing its magnitude by 0.0180153 kg/mol gives 13.4 MJ per kilogram of both reactants. Ratios use unrounded estimates. The \href{https://www.nasa.gov/wp-content/uploads/2024/01/performance-of-commercial-high-energy-and-high-power-li-ion-cells-in-jovian-missions-encountering-high-radiation-environments.pdf\#page=11}{battery example} assumes 200 Wh/kg of cell mass. DIRDs~\#11 and \#30~\cite{DIRD_Winterberg,DIRD_Teofilo} discuss selected reactions and propulsion concepts.
 
-We use \href{https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1019-93_VOL1.pdf\#page=85}{200 MeV of reactor heat per fission} and approximate uranium-235 by 235 u. For D--D we weight the two primary channels equally and exclude subsequent burning. For proton--boron-11 we use 12 u per pair. Complete conversion of the combined matter and antimatter rest mass would give $c^2$ per kilogram.
+For the nuclear entries, let $Q$ be the energy released or heat deposited per event in MeV and $M$ the fuel mass counted in u. The \href{https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf\#page=49}{CODATA} conversion gives the specific energy $e=\frac{Q}{M}\,\frac{1.602176634\times10^{-13}}{1.66053906892\times10^{-27}}$ J/kg.
+
+We use \href{https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1019-93_VOL1.pdf\#page=85}{200 MeV of reactor heat per fission}, including capture photons and subtracting escaping neutrinos ($187+23-10$ MeV). We count only the uranium mass, approximated by 235 u. For D--D we weight the two primary channels equally, giving $(3.27+4.03)/2=3.65$ MeV per pair, and exclude subsequent burning. For proton--boron-11 we use 12 u per pair. Complete conversion of the combined matter and antimatter rest mass would give $c^2$ per kilogram.
 
 \begin{table}[tb]
 \caption{Specific energy comparison of candidate fuel sources for advanced
@@ -1044,8 +1066,7 @@ and energy split~\cite{DIRD_Teofilo}.
   \;\longrightarrow\;
   {}^{4}_{2}\text{He}\;(\SI{3.5}{MeV}) + n\;(\SI{14.1}{MeV})\,.
 \end{equation}
-The reaction releases \SI{17.6}{MeV} per event ($\SI{2.8e-12}{J}$), with 80\% of
-the energy carried by the neutron.
+Subtracting the masses of a \href{https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=2}{helium-4} atom and a \href{https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf\#page=47}{neutron} from the combined D and T atomic masses gives about 0.01888289 u. Electron rest masses cancel and electronic binding corrections are negligible at this precision. At 931.4941 MeV per u, the release is about 17.5893 MeV per event, or \SI{17.6}{MeV} ($\SI{2.82e-12}{J}$) to three significant figures. The split above gives the neutron about 14.1/17.6, or 80\%, of the total.
 
 \textbf{Lawson criterion.} Assume a uniform equimolar D--T plasma with common ion and electron temperature $T$ and full alpha deposition. Let $n$ be the total ion density, $\tau_E$ the transport energy confinement time, $E_{ch}$ the alpha energy and $\langle\sigma v\rangle$ the thermal reactivity. For steady ignition neglecting radiation losses, \href{https://arxiv.org/pdf/2105.10954\#page=8}{Wurzel and Hsu}, Eq. (16), reduces to the following condition.
 
@@ -1058,7 +1079,7 @@ With bremsstrahlung included, their Tables II and III give different ignition mi
 delivered to the target yielded 3.15 MJ of fusion energy on \href{https://www.llnl.gov/article/49306/national-ignition-facility-achieves-fusion-ignition}{December 5, 2022}.
 LLNL reports 8.6 MJ (uncertainty 0.45 MJ) from 2.08 MJ on April 7, 2025. The
 table shows selected shots. Its last column divides fusion yield by laser
-energy at the target~\cite{LLNL_NIF2025}.
+energy at the target~\cite{LLNL_NIF2025}. Holding the April 2025 laser input fixed, the yield uncertainty contributes $0.45/2.08\approx 0.22$ to the gain uncertainty.
 
 \begin{table}[tb]
 \caption{Selected NIF shots. Target gain is fusion yield divided by
@@ -1090,7 +1111,7 @@ breakeven.
 
 \subsection{DD and Aneutronic Fusion}\label{sec:dd-aneutronic}
 
-\textbf{D--D fusion} requires no initial tritium, although one branch produces it. The \href{https://www.cnsc-ccsn.gc.ca/eng/nuclear-safety-security/science-research-health/health/tritium/standards-and-guidelines-for-tritium-in-drinking-water/}{Canadian Nuclear Safety Commission} identifies tritium as a CANDU by-product with a half-life of 12.3 years. We use the following \href{https://aries.pppl.gov/LIB/MEETINGS/0407-Erice/Maisonnier.pdf\#page=7}{primary D--D reaction energies}.
+\textbf{D--D fusion} requires no initial tritium, although one branch produces it. The \href{https://www.cnsc-ccsn.gc.ca/eng/nuclear-safety-security/science-research-health/health/tritium/standards-and-guidelines-for-tritium-in-drinking-water/}{Canadian Nuclear Safety Commission} identifies tritium as a CANDU by-product with a half-life of 12.3 years. The four most recent values adopted in \href{https://nvlpubs.nist.gov/nistpubs/jres/105/4/j54luc2.pdf\#page=7}{Table 4 of the NIST review} average 4500.25 days. At 365.25 days per year this gives the same rounded half-life. We use the following \href{https://aries.pppl.gov/LIB/MEETINGS/0407-Erice/Maisonnier.pdf\#page=7}{primary D--D reaction energies}.
 
 \begin{align}
   {}^{2}_{1}\text{D} + {}^{2}_{1}\text{D}
@@ -1121,7 +1142,7 @@ from secondary reactions or the efficiency of direct energy conversion.
 
 \subsection{Heavy Water as Fuel}\label{sec:heavy-water}
 
-\href{https://www.iter.org/faqs}{ITER} gives about 33 g of deuterium per cubic metre of seawater. Applying this concentration uniformly to \href{https://oceanservice.noaa.gov/facts/wherewater.html}{NOAA's estimated ocean volume} of $1.335\times10^9$ km$^3$ gives about $4.4\times10^{13}$ tonnes. This inventory alone cannot predict recoverable fuel or operating lifetime.
+\href{https://www.iter.org/faqs}{ITER} gives about 33 g of deuterium per cubic metre of seawater. Applying this concentration uniformly to \href{https://oceanservice.noaa.gov/facts/wherewater.html}{NOAA's estimated ocean volume} of $1.335\times10^9$ km$^3$ and converting with $10^9$ cubic metres per cubic kilometre and $10^6$ grams per tonne gives about $4.4\times10^{13}$ tonnes. This inventory alone cannot predict recoverable fuel or operating lifetime.
 
 Heavy water (D$_2$O) contains deuterium at both hydrogen sites. A \href{https://digital.library.unt.edu/ark\%3A/67531/metadc1020123/m2/1/high_res_d/4229686.pdf\#page=14}{historical account} describes early production by electrolysis. It does not establish present world capacity.
 
@@ -1147,10 +1168,10 @@ Target gain alone cannot resolve this question~\cite{LLNL_NIF2025}.
 constant problem, \href{https://doi.org/10.1103/RevModPhys.61.1}{Weinberg
 (1989), Eqs.~(3.5)--(3.6)}, estimates the zero-point contribution of one
 field as $\Lambda^4/(16\pi^2)$ in units with $\hbar=c=1$. His illustrative
-cutoff $\Lambda\sim(8\pi G)^{-1/2}$ gives about $2\times10^{71}$~GeV$^4$.
+cutoff $\Lambda\sim(8\pi G)^{-1/2}$ is about $2.4353\times10^{18}$~GeV. Substitution gives $2.2274\times10^{71}$~GeV$^4$, rounded in the paper to about $2\times10^{71}$~GeV$^4$.
 Comparing this term with the then upper bound of about $10^{-47}$~GeV$^4$
 on the magnitude of the total requires cancellation to better than 118
-decimal places. The estimate depends on the cutoff and supplies no
+decimal places. The base-ten logarithm of the ratio is about 118.35. The estimate depends on the cutoff and supplies no
 extractable energy budget.
 
 DIRD~\#24 discusses energy extraction~\cite{DIRD_Davis_Vacuum}. DIRD~\#36
@@ -1340,12 +1361,13 @@ capability, not a demonstrated requirement.
 \begin{itemize}
   \item \textbf{Carbon nanotubes (CNTs).} Bai et al.\ (2018) reported about
 80~GPa tensile strength for centimetre-long bundles of ultralong CNTs,
-corresponding to 43~GPa engineering tensile strength~\cite{Bai2018}. A
-comparison of specific strengths must use compatible cross-section and density
-conventions.
+corresponding to 43~GPa engineering tensile strength~\cite{Bai2018}. The two
+stresses use different areas for the same load. Supplementary Table~S7
+illustrates this distinction along a single loading curve. Its rows cannot be
+averaged to obtain a failure strength.
 
-  \item \textbf{Graphene.} Lee et al.\ (2008) measured a breaking strength of
-42~N/m and an in-plane stiffness of 340~N/m by nanoindentation of suspended
+  \item \textbf{Graphene.} Lee et al.\ (2008) inferred a breaking strength of
+42~N/m and an in-plane stiffness of 340~N/m from nanoindentation of suspended
 monolayers. With a nominal thickness of 0.335~nm these correspond to an
 intrinsic strength of about 130~GPa and a Young's modulus of about
 1~TPa~\cite{Lee2008}.
@@ -1357,13 +1379,29 @@ intrinsic strength of about 130~GPa and a Young's modulus of about
     GPa illustrates why this scale cannot serve as a strict upper bound.
 \end{itemize}
 
+\textbf{Specific strength.}
+\href{https://utw10193.utweb.utexas.edu/Archive/RuoffsPDFs/85.pdf\#page=2}{Yu et al.\ (2000), Table~1, tube~5}
+report a breaking load of 1,340~nN. For the outer wall alone, dividing by
+$\pi D t$ with $D=20$~nm and $t=0.34$~nm gives 62.73~GPa, reported as
+63~GPa. Assuming a wall density of $2200~\mathrm{kg/m^3}$ gives
+$63 \times 10^9 / 2200~\mathrm{N\,m/kg}$, or about
+$29{,}000~\mathrm{kN\,m/kg}$. This example omits the mass of all inner walls,
+so it cannot describe a whole tube or fibre.
+
 \textbf{From tubes to fibres.}
 \href{https://doi.org/10.1038/s41467-019-10959-7}{Takakura et al.\ (2019)}
 measured 25--\SI{66}{GPa} in 16 individual single-walled nanotubes and cited
-theoretical strengths of 100--\SI{200}{GPa} for ideal tubes.
+theoretical strengths of 100--\SI{200}{GPa} for ideal tubes. Supplementary
+Table~2 gives the 16 central values. Assuming no grip slip, the rounded
+fracture point gives a secant modulus of $50~\mathrm{GPa}/0.05\approx
+1.0~\mathrm{TPa}$. The authors' separate linear fit gives
+$1.05\pm0.08$~TPa (Supplementary Fig.~2).
+
 \href{https://doi.org/10.1016/j.carbon.2020.07.058}{Taylor et al.\ (2021)}
 reported \SI{4.2}{GPa} for a solution-spun CNT fibre.
-\href{https://repository.rice.edu/bitstreams/1ef50c64-cd74-400c-b8d7-747066d18988/download\#page=58}{Taylor's updated thesis chapter} identifies the fibre value as a nominal strength fitted with a Weibull distribution. These values describe
+\href{https://repository.rice.edu/bitstreams/1ef50c64-cd74-400c-b8d7-747066d18988/download\#page=58}{Taylor's updated thesis chapter} reports a nominal Weibull
+strength of $4.2\pm0.15$~GPa for 17 specimens from one spool. The maximum
+observed strength was 4.57~GPa (Fig.~4.5). These values describe
 different specimens and test conditions. They establish no general upper
 limit for fibres.
 
@@ -1410,7 +1448,9 @@ Could interactions below the atomic scale enhance bulk tensile strength? Testing
 interactions of quarks and gluons. Its coupling depends on the energy scale. At
 the Z boson mass, the
 \href{https://pdg.lbl.gov/2024/reviews/rpp2024-rev-qcd.pdf\#page=39}{Particle
-Data Group} gives $\alpha_s(m_Z^2)=0.1180\pm0.0009$ (Eq.\ 9.25). This value
+Data Group} gives $\alpha_s(m_Z^2)=0.1180\pm0.0009$ (Eq.\ 9.25). The PDG takes
+separate unweighted means of the two central values and of their uncertainties
+in Eqs.~9.23--9.24. This value
 cannot be extrapolated unchanged to low energies.
 
 \textbf{Quark matter.} At zero chemical potential,
@@ -1434,7 +1474,8 @@ establishes that such matter exists or can serve as a structural material.
 \textbf{Relevance to materials.} A coupling constant alone cannot predict a
 material's tensile strength. In particular, dividing a QCD coupling by the
 \href{https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf\#page=45}{electromagnetic
-fine-structure constant} gives no basis for a hundredfold increase in strength.
+fine-structure constant} (about $7.3\times10^{-3}$ at low energy)
+gives no basis for a hundredfold increase in strength.
 No QCD study cited here specifies how the proposed material would carry a tensile
 load~\cite{Witten1984,Bodmer1971}.
 
@@ -1481,11 +1522,12 @@ stress-energy definition, formation history, and desired observable effect.
 
 Bobrick and Martire give an Earth-mass shell of radius 10 m as an example of a small
 clock-rate change. The mass is an illustrative input~\cite{BobrickMartire2021}.
-Pfenning and Ford use a different geometry, a sampling assumption and a thin-wall
-approximation. Their quoted bound for a 100 m radius is
-$E/c^2\lesssim-6.2\times10^{62}\,v_b$ kg ($|E|\gtrsim5.6\times10^{79}\,v_b$ J),
-where speed $v_b$ is measured in units of $c$. Neither result defines a universal
-target density~\cite{PfenningFord1997}.
+Pfenning and Ford use a different geometry. For $R=100$ m and $v_b=1$, Eq. (28) in SI
+units gives $E/c^2=-c^2(R^2/\Delta+\Delta/12)/(12G)$. Using the unrounded thickness limit
+from Eq. (22) gives $E/c^2\lesssim-9.5\times10^{62}$ kg ($|E|\gtrsim8.5\times10^{79}$ J).
+With the 100 Planck lengths of Eq. (23) we obtain about $-6.9\times10^{62}$ kg. The
+published gram value in Eq. (29) converts to $-6.2\times10^{62}$ kg. The three
+coefficients agree only in scale. None is a local energy density.~\cite{PfenningFord1997}
 
 \textbf{Assessment:} Strongly curved published examples can have fantastically
 large and/or negative source requirements, but no single number applies to all
@@ -1508,8 +1550,7 @@ scientifically defined.}
 \toprule
 \parbox[t]{0.25\textwidth}{\strut Requirement or claim\strut} & \parbox[t]{0.36\textwidth}{\strut Current evidence\strut} & \parbox[t]{0.31\textwidth}{\strut Appropriate classification\strut} \\
 \midrule
-\parbox[t]{0.25\textwidth}{\strut Quantum-inequality wall bound in Pfenning--Ford\strut} & \parbox[t]{0.36\textwidth}{\strut Derived for a specific idealized
-  profile; order a few hundred Planck lengths for $v\sim c$\strut} & \parbox[t]{0.31\textwidth}{\strut Model-dependent
+\parbox[t]{0.25\textwidth}{\strut Quantum-inequality wall bound in Pfenning--Ford\strut} & \parbox[t]{0.36\textwidth}{\strut Order 100 Planck lengths at sampling fraction 0.1 and unit dimensionless speed\strut} & \parbox[t]{0.31\textwidth}{\strut Model-dependent
   semiclassical constraint, not a lithography target\strut} \\
 \parbox[t]{0.25\textwidth}{\strut Macroscopic negative stress-energy\strut} & \parbox[t]{0.36\textwidth}{\strut Ideal Casimir plates give
   $-\SI{4.33}{J/m^{3}}$ at \SI{100}{nm}; no freely configurable macroscopic source
@@ -2279,6 +2320,7 @@ from the 2018 DIA letter.}
 \end{tabular}
 \end{table*}
 
+\clearpage
 \section{Confidence Level Definitions}\label{app:confidence}
 
 The authors define three confidence levels and the verification markers.
@@ -2377,6 +2419,9 @@ propulsion proposal.
 \section{Auxiliary evidence}\label{app:auxiliary-audit}
 \input{auxiliary-audit.tex}
 
+\section{Quantitative checks}\label{app:quantitative-audit}
+\input{quantitative-audit.tex}
+
 %% ACKNOWLEDGMENTS
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{acknowledgments}
@@ -2385,7 +2430,7 @@ of serious scientific inquiry into unidentified aerial phenomena. No classified
 information was used in its preparation. The analysis draws upon publicly
 available peer-reviewed literature, declassified government documents, and
 open-source intelligence. Access limits are recorded in
-Appendices~\ref{app:source-audit} and~\ref{app:auxiliary-audit}.
+Appendices~\ref{app:source-audit} and~\ref{app:auxiliary-audit}. Appendix~\ref{app:quantitative-audit} gives the calculations and their limits.
 The authors' unpublished notes could not be independently checked.
 They supply illustrative inputs only in
 Secs.~\ref{sec:lfsht}--\ref{sec:missing-time}.

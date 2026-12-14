@@ -36,6 +36,7 @@
 | Question / 問題 | Where to start / 從這裡讀 |
 |---|---|
 | Auxiliary evidence / 輔助來源審核 | [English](docs/en/auxiliary-audit.md) / [繁體中文](docs/zh-TW/auxiliary-audit.md) · Appendix G |
+| Quantitative checks / 定量資料驗算 | [English](docs/en/quantitative-audit.md) / [繁體中文](docs/zh-TW/quantitative-audit.md) · Appendix H |
 | What did each source establish? / 逐篇引文審核 | [English](docs/en/source-audit.md) / [繁體中文](docs/zh-TW/source-audit.md) · Appendix F |
 | What can the observations establish? / 觀測能支持哪些結論？ | [Case comparison](docs/en/full-text.md#cases) / [案例比較](docs/zh-TW/full-text.md#cases) · §§2.2, 2.8 |
 | What would count against a model? / 怎樣的結果能排除模型？ | Appendix E / 附錄 E |
@@ -118,10 +119,15 @@ Edit [the audit records](references/source-audit.json) and run the following com
 
     python3 scripts/source_audit.py --write
     python3 scripts/auxiliary_audit.py --write
+    python3 scripts/quantitative_audit.py --write
 
 [Appendix G](docs/en/auxiliary-audit.md) records the 49 auxiliary IDs in draft 7ad8f1c. Edit [the auxiliary assessments](references/auxiliary-audit.json) to update these guides. Replacement sources are identified separately from original citations.
 
 [附錄 G](docs/zh-TW/auxiliary-audit.md)逐一審查 7ad8f1c 的 49 個輔助來源 ID，分開標示原始引用與後補依據。更新[輔助來源判讀](references/auxiliary-audit.json)後執行上列指令。
+
+[Appendix H](docs/en/quantitative-audit.md) separates 29 recalculations from 11 source-only checks. The 12 partially supported records retain explicit assumptions. Edit English derivations in the [statistics](data/statistics) and translations and source locations in the [quantitative audit](references/quantitative-audit.json). Run the last command above to rebuild all three editions.
+
+[附錄 H](docs/zh-TW/quantitative-audit.md)列出 29 筆重算、11 筆僅核對原文的紀錄。12 筆部分支持的算例另列外加假設。英文推導存於[統計資料](data/statistics)，中文翻譯與來源位置存於[定量審核紀錄](references/quantitative-audit.json)。更新後執行上方最後一行指令，同步重建三版附錄。
 
 The maintained Markdown documents use stable inline note IDs such as `[ref-058]` and `[KJ-3]`. These labels are note identifiers, not bibliography item numbers.
 
@@ -213,9 +219,10 @@ Run from the repository root with Python 3.11. CI runs unit tests, offline check
 | Scope / 範圍 | Check / 驗證 |
 |---|---|
 | §2.2 | Symmetric descent, Gaussian mode and timing sensitivity / 對稱加減速、常態輸入眾數與時間敏感度 |
-| §§2, 6 | Temperature, dynamic pressure, density ratio and illustrative wall-specific strength / 溫度、動壓、密度比及管壁比強度算例 |
-| §4 | Specific energies, ocean extrapolation and four NIF target gains / 比能量、海洋總量外推與四次標靶增益 |
-| §§3.4, 7.2 | Ideal plate density and mass–energy conversion / 理想平行板能量密度與質能換算 |
+| §2 | Sound speed, solar deflection, temperature, density and dynamic pressure / 音速、太陽光偏折、溫度、密度與動壓 |
+| §6 | Wall stress, strength, modulus, sample range and couplings / 管壁應力、強度、模數、樣本範圍與耦合常數 |
+| §4 | Specific energies, mass defect, NIF gains, ocean inventory, half-life and cutoff integral / 比能量、質量差、標靶增益、海洋總量、半衰期與截斷積分 |
+| §§3.4, 7.2 | Ideal plate density, wall thickness, integral and mass–energy conversion / 理想平行板能量密度、泡壁厚度、積分與質能換算 |
 | §§9.3, 9.8–9.9 | Axis, centre, asymptotic surface term and SI dimensions / 運動軸、中心、遠場表面項與量綱 |
 | Editions / 各版 | Selected values and equations across Markdown, JSON and LaTeX, plus citations and author metadata / 關鍵數值、公式、引文和作者資料 |
 

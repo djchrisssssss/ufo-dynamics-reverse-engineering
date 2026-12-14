@@ -30,7 +30,7 @@ def normalized(text: str) -> str:
     text = text.replace(r"{\sim}", r"\sim").replace("{,}", ",").replace("{-}", "-").replace("−", "-")
     text = text.replace("±", r"\pm").replace("–", "--")
     text = text.replace(r"\,", " ").replace("~", " ").replace("$", "")
-    text = re.sub(r"\\SI\{([\d.]+)\}\{(J/m\^\{3\}|MeV|nm)\}", r"\1 \2", text)
+    text = re.sub(r"\\SI\{([\d.]+)\}\{(J/m\^\{3\}|MeV|nm|m/s|MPa|arcsec)\}", r"\1 \2", text)
     return text.replace("J/m^{3}", "J/m³").replace("**", "")
 
 
@@ -50,7 +50,7 @@ def check_edition(name, raw, expected, peak, errors):
     if energy_rows(raw) != model.energy_comparison():
         errors.append(f"{name} §4.1 specific energies or chemical ratios disagree")
     cutoff = next((p for p in raw.split("\n\n") if "10.1103/RevModPhys.61.1" in p), "")
-    for value in (r"\Lambda^4/(16\pi^2)", r"2\times10^{71}", r"10^{-47}", "118"):
+    for value in (r"\Lambda^4/(16\pi^2)", r"2\times10^{71}", r"10^{-47}", "118.35", r"2.4353\times10^{18}", r"2.2274\times10^{71}"):
         if value not in cutoff:
             errors.append(f"{name} missing §4.6 cutoff example {value}")
     text = normalized(raw)
@@ -87,8 +87,22 @@ def check_edition(name, raw, expected, peak, errors):
         ("§4 D-T Q-value", r"\b17\.589\s*MeV", 1),
         ("§4 D-T mass", r"\b5\.030\s*u\b", 1),
         ("§4 D-T reaction energy", r"\b17\.6\s*MeV", 1),
-        ("§7.2 mass equivalent", r"-6\.2\\times10\^\{62\}", 2),
-        ("§7.2 integrated energy", r"5\.6\\times10\^\{79\}", 1),
+        ("§2 sound speed", r"(?<![\d.])343\s*m/s", 1),
+        ("§2 deflection", r"(?<![\d.])1\.751\s*(?:″|arcsec)", 1),
+        ("§2 ideal air", r"1\.20496\b", 1),
+        ("§2 water pressure", r"4\.99\s*MPa", 1),
+        ("§3 Eq. (22) coefficient", r"73\.29\b", 1),
+        ("§6 graphite thickness", r"0\.335\s*nm", 1),
+        ("§6 fitted modulus", r"1\.05\s*\\pm\s*0\.08\s*TPa", 1),
+        ("§6 PDG combination", r"0\.1180\s*\\pm\s*0\.0009", 1),
+        ("§3 wall limit", r"1\.2\\times10\^\{-33\}", 1),
+        ("§7.2 mass equivalent", r"-9\.5\\times10\^\{62\}", 1),
+        ("§7.2 rounded wall", r"-6\.9\\times10\^\{62\}", 1),
+        ("§7.2 published gram value", r"-6\.2\\times10\^\{62\}", 1),
+        ("§7.2 integrated energy", r"8\.5\\times10\^\{79\}", 1),
+        ("§4 D-T mass defect", r"0\.01888289\s*u", 1),
+        ("§4 D-T atomic mass check", r"17\.5893\s*MeV", 1),
+        ("§6 outer-wall stress", r"62\.73\s*GPa", 1),
     ]
     for label, pattern, count in anchors:
         actual = len(re.findall(pattern, text))
@@ -97,6 +111,8 @@ def check_edition(name, raw, expected, peak, errors):
 
     compact = re.sub(r"[\s&]", "", text)
     for label, formula in [
+        ("§3 wall thickness", r"\Delta\lesssim(3/4)\sqrt{3/\pi}v_bL_\mathrm{P}/\alpha^2"),
+        ("§7.2 integrated mass", r"E/c^2=-c^2(R^2/\Delta+\Delta/12)/(12G)"),
         ("§3.4 plate formula", r"u=-\pi^2\hbarc/(720a^4)"),
         ("§9.3 density and axis", r"\rho_E=-\frac{c^2v_s^2}{32\piG}\frac{y^2+z^2}{r_s^2}\left(\frac{df}{dr_s}\right)^2\le0"),
         ("§9.8 even profile", r"f(\chi)=\frac{\tanh[\Sigma(\chi+1)]-\tanh[\Sigma(\chi-1)]}{2\tanh\Sigma}"),
@@ -117,33 +133,28 @@ def check_edition(name, raw, expected, peak, errors):
 def check_records(root, expected, errors):
     stats = {s["id"]: s for path in (root / "data/statistics").glob("*.json")
              for s in json.loads(path.read_text())["statistics"]}
-    checks = {
-        "s02-001": (5370, "g (modal model estimate)"),
-        "s02-013": (expected, "g"),
-        "s03-002": (round(model.casimir(), 8), "J/m^3"),
-        "s03-003": (-6.2e62, "kg mass-equivalent per unit v_b (v_b in units of c)"),
-        "s03-004": ("not defined", "model-dependent"),
-        **model.auxiliary_values(),
-        "s04-015": (2e71, "GeV^4 (natural units)"),
-        "s04-016": (">118", "decimal places"),
-        "s04-007": (17.6, "MeV"),
-        "s04-008": (model.target_gains()[0], "dimensionless (target gain)"),
-        "s04-009": (model.target_gains()[-1], "dimensionless (target gain)"),
-        "s04-010": (330, "MJ (approximate)"),
-    }
+    calculated = model.recomputed_values()
+    reported = model.SOURCE_VALUES
+    if calculated.keys() & reported.keys() or calculated["s02-013"][0] != expected:
+        errors.append("Inconsistent calculation inventory or duration table")
+    active = {sid for sid, s in stats.items() if not s.get("withdrawn")}
+    if active != calculated.keys() | reported.keys():
+        errors.append("Every active statistic needs exactly one quantitative check")
+    checks = {**reported, **calculated}
     for sid, (value, unit) in checks.items():
         stat = stats.get(sid, {})
+        method = "recomputed" if sid in calculated else "source_checked"
+        if stat.get("calculation_status") != method:
+            errors.append(f"{sid} expected calculation_status {method}")
         if stat.get("value") != value or stat.get("unit") != unit:
             errors.append(f"{sid} expected {value} {unit}, got {stat.get('value')} {stat.get('unit')}")
     mass = stats.get("s03-003", {}).get("value")
-    if isinstance(mass, (int, float)) and f"{abs(mass) * model.C**2:.1e}" != "5.6e+79":
+    joules = abs(model.wall_mass_kg(model.wall_limit_m())) * model.C**2
+    if isinstance(mass, (int, float)) and f"{abs(mass) * model.C**2:.1e}" != f"{joules:.1e}":
         errors.append("§7.2 incorrect conversion of mass equivalent to joules")
     for sid in ("s02-004", "s02-008", "s02-012", "s03-004", "s04-013"):
         if not stats.get(sid, {}).get("withdrawn"):
             errors.append(f"{sid} must stay withdrawn")
-    recomputed = {s for s, row in stats.items() if row.get("calculation_status") == "recomputed"}
-    if recomputed != {"s02-013", "s03-002", "s04-008", "s04-009", *model.auxiliary_values()}:
-        errors.append("Update the implemented recalculations and their status together")
 
 
 def check_metadata(root, texts, errors):

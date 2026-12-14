@@ -16,10 +16,10 @@
       "verification_status": "speculative",
       "source_cross_checked": true,
       "source_support": "supported",
-      "calculation_status": "not_checked",
+      "calculation_status": "source_checked",
       "withdrawn": false,
       "verified": false,
-      "verification_note": "Source and model inputs checked against Knuth et al. The result is not an official DoD measurement, and the paper states that acceleration cannot be known without detailed radar data. Retained only as a low-confidence, model-dependent scenario."
+      "verification_note": "The published Monte Carlo mode is 5,370 (+1,430/−820) g. As a separate check assume independent Gaussian inputs D = 8,530 ± 90 m and T = 0.78 ± 0.08 s. For A = 4D/(g₀T²), g₀ = 9.80665 m/s², weight both time roots by |T|/(2A) and integrate over D (512 midpoints across ±9σ). The density peaks near 5,383.5 g ≈ 5,380 g. This cannot recover the original random draws or verify a radar track."
     },
     {
       "id": "s02-002",
@@ -38,10 +38,10 @@
       "verification_status": "verified",
       "source_cross_checked": true,
       "source_support": "supported",
-      "calculation_status": "not_applicable",
+      "calculation_status": "source_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "The table distinguishes acceleration axes. The discussion of protective suits on p. 12 does not establish a general protected tolerance limit."
+      "verification_note": "NASA reports inability to lift the head at sustained +9 g along the x axis. This is a tabulated effect under a specific loading direction and duration. The table supplies no individual data to estimate a general tolerance threshold."
     },
     {
       "id": "s02-003",
@@ -60,10 +60,10 @@
       "verification_status": "verified",
       "source_cross_checked": true,
       "source_support": "supported",
-      "calculation_status": "not_applicable",
+      "calculation_status": "source_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "This is a test condition. The cited review documents variation with orientation, support and pulse characteristics. It establishes no universal safe acceleration."
+      "verification_note": "The NASA review lists 10, 15, 20 and 25 g as peak settings in 146 restrained impact tests with 58 volunteers and lateral support. The 20 g setting is a protocol input. Without individual acceleration traces we cannot reconstruct the pulses or infer a safe limit."
     },
     {
       "id": "s02-004",
@@ -94,10 +94,10 @@
       "verification_status": "verified",
       "source_cross_checked": true,
       "source_support": "supported",
-      "calculation_status": "not_checked",
+      "calculation_status": "source_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Published in Physical Review Letters. CNES/ONERA mission. Result: eta = [-1.5 +/- 2.3(stat) +/- 1.5(syst)] x 10^-15, consistent with zero violation."
+      "verification_note": "The published dimensionless η(Ti,Pt) = [−1.5 ± 2.3 (statistical, 1σ) ± 1.5 (systematic)] × 10⁻¹⁵. The 10⁻¹⁵ denotes the precision scale. The systematic term is an upper bound, so we keep the errors separate. No independent fit to mission data."
     },
     {
       "id": "s02-006",
@@ -116,10 +116,10 @@
       "verification_status": "verified",
       "source_cross_checked": true,
       "source_support": "supported",
-      "calculation_status": "not_applicable",
+      "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "The example uses the stated air temperature. It supplies no flight trajectory or ground-level sound prediction."
+      "verification_note": "For small adiabatic disturbances in dry ideal air at 20 °C (293.15 K), use γ = 1.40, R = 8.31 J/(mol K) and M = 0.02897 kg/mol. Then √(γRT/M) ≈ 343.11 m/s → 343 m/s. This local speed alone cannot predict an audible boom."
     },
     {
       "id": "s02-007",
@@ -141,7 +141,7 @@
       "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Converting (3000 − 32) × 5/9 gives 1648.9 °C, rounded to 1650 °C. This is not a temperature assigned to a particular Mach number."
+      "verification_note": "NASA gives an upper external surface temperature of 3,000 °F on reentry. Recomputing only the conversion gives (3,000 − 32) × 5/9 ≈ 1,648.9 °C → 1,650 °C to the nearest ten. No flight heating model or speed at the peak follows."
     },
     {
       "id": "s02-008",
@@ -169,13 +169,13 @@
       "source": "Dyson, F. W., Eddington, A. S., & Davidson, C. (1920). A Determination of the Deflection of Light by the Sun's Gravitational Field, from Observations Made at the Total Eclipse of May 29, 1919. Philosophical Transactions of the Royal Society A, 220, 291-333. https://doi.org/10.1098/rsta.1920.0009",
       "context": "Approximate solar-limb prediction quoted in the 1920 report, p. 331. The preferred Sobral and Príncipe estimates were 1.98 and 1.61 arcseconds. The observations are distinct from the prediction.",
       "confidence": "high",
-      "verification_status": "verified",
+      "verification_status": "theoretical",
       "source_cross_checked": true,
       "source_support": "supported",
-      "calculation_status": "not_checked",
+      "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Dyson et al., pp. 331–332, report the theoretical comparison and downweight the separate Sobral astrograph estimate. Gilmore and Tausch-Pebody, Table 1, discuss the measurement uncertainties."
+      "verification_note": "For a static spherical Sun in the weak field, set b = 6.957 × 10⁸ m and GM = 1.3271244 × 10²⁰ m³/s² (nominal IAU values), c = 299,792,458 m/s. The leading deflection 4GM/(c²b) in radians times 648,000/π gives 1.75119″ → 1.75″. This checks the prediction without remeasuring eclipse plates."
     },
     {
       "id": "s02-010",
@@ -197,7 +197,7 @@
       "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "The authors obtain 998/1.20 ≈ 832, rounded to about 830. The air density and ratio are assumptions and calculations in this paper, not entries in the water table."
+      "verification_note": "At 20 °C NIST gives 0.998202 g/cm³ for air-free water, or 998.202 kg/m³ ≈ 998 kg/m³. For dry ideal air at 1 atm use pM/(RT) = 101,325 Pa × 0.02897 kg/mol ÷ (8.31 J/(mol K) × 293.15 K) ≈ 1.20496 kg/m³. The rounded inputs give 998/1.20 ≈ 831.67 → 830 at two significant figures. The ratio depends on the air model."
     },
     {
       "id": "s02-011",
@@ -219,7 +219,7 @@
       "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "NASA gives the equation. The authors specify the velocity and apply it to water. Dynamic pressure alone does not determine water-entry loads or failure."
+      "verification_note": "NASA supplies q = ρv²/2. We choose separate uniform flows at 100 m/s with the rounded densities in s02-010. Water gives 998 × 100²/2 = 4,990,000 Pa = 4.99 MPa ≈ 5 MPa. Air gives 1.20 × 100²/2 = 6,000 Pa. At equal speed the ratio is the density ratio. Water-entry loads also depend on geometry and transients."
     },
     {
       "id": "s02-012",
@@ -263,7 +263,7 @@
       "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": false,
-      "verification_note": "Knuth et al. Fig. 3B supplies the input model and the sampled mode in s02-001. The table here uses direct substitution. The 2.0 s scenario is hypothetical and provides no measured lower bound."
+      "verification_note": "Assume rest to rest, constant acceleration then equal braking over two equal times. The first half gives d/2 = a(t/2)²/2, hence a/g₀ = 4d/(g₀t²) with d = 8,530 m and g₀ = 9.80665 m/s². At 0.78, 1.0, 1.5 and 2.0 s the magnitudes round to 5,719, 3,479, 1,546 and 870 g. Only 0.78 s is the reported central input. The others are hypothetical. The signed mean is zero and no occupant load is measured."
     }
   ]
 }
