@@ -7,7 +7,7 @@
     {
       "id": "s04-001",
       "metric": "Chemical combustion specific energy (H₂-O₂)",
-      "value": 1.4e7,
+      "value": 14000000.0,
       "unit": "J/kg",
       "date": null,
       "source": {
@@ -29,7 +29,7 @@
     {
       "id": "s04-002",
       "metric": "Uranium-235 fission specific energy",
-      "value": 8.2e13,
+      "value": 82000000000000.0,
       "unit": "J/kg",
       "date": null,
       "source": {
@@ -51,29 +51,29 @@
     {
       "id": "s04-003",
       "metric": "Deuterium-tritium fusion specific energy",
-      "value": 3.37e14,
+      "value": 337000000000000.0,
       "unit": "J/kg",
       "date": null,
       "source": {
-        "name": "Nuclear physics data tables",
-        "url": "https://www.nndc.bnl.gov/",
+        "name": "IAEA Technical Reports Series 357, D-T Q-value",
+        "url": "https://nds.iaea.org/publications/tecdocs/technical-reports-series-357.pdf#page=59",
         "doi": null,
-        "accessed": "2026-03-20"
+        "accessed": "2026-12-14"
       },
-      "context": "Approximately 2.4 × 10^7 times the listed hydrogen-oxygen value. D-T is the most experimentally accessible high-yield fusion reaction, not the highest-specific-energy known process; the same file lists matter-antimatter annihilation at 9e16 J/kg. Reactor gain, efficiency, breeding, shielding, mass, and heat rejection determine usable system performance.",
+      "context": "Approximately 2.4 × 10^7 times the listed hydrogen-oxygen value. Reactor gain, efficiency, breeding, shielding, mass, and heat rejection determine usable system performance.",
       "confidence": "high",
       "verification_status": "verified",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
-      "calculation_status": "not_checked",
+      "source_support": "partial",
+      "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Specific energy calculated from the measured D-T reaction Q-value (17.589 MeV) and combined reactant mass (5.030 u), giving 3.37e14 J/kg. NIF ignition verifies target gain in an inertial-confinement experiment, not a compact power plant."
+      "verification_note": "Divide 17.589 MeV by the combined mass of one D and one T atom (NIST, https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=1). The IAEA table supplies the reaction energy only."
     },
     {
       "id": "s04-004",
       "metric": "Deuterium-deuterium fusion specific energy",
-      "value": 8.7e13,
+      "value": 87000000000000.0,
       "unit": "J/kg",
       "date": null,
       "source": {
@@ -82,7 +82,7 @@
         "doi": null,
         "accessed": "2026-03-20"
       },
-      "context": "Eliminates tritium supply bottleneck but requires ~10× higher plasma temperature (~10⁹ K vs ~10⁸ K).",
+      "context": "In Winterberg’s ignition model the D-D temperature estimate is about ten times the D-T estimate. The ratio depends on the ignition criterion and plasma conditions.",
       "confidence": "high",
       "verification_status": "verified",
       "source_cross_checked": true,
@@ -95,7 +95,7 @@
     {
       "id": "s04-005",
       "metric": "Proton-boron-11 aneutronic fusion specific energy",
-      "value": 7.0e13,
+      "value": 70000000000000.0,
       "unit": "J/kg",
       "date": null,
       "source": {
@@ -117,7 +117,7 @@
     {
       "id": "s04-006",
       "metric": "Matter-antimatter annihilation specific energy",
-      "value": 9e16,
+      "value": 9e+16,
       "unit": "J/kg",
       "date": null,
       "source": {
@@ -143,20 +143,20 @@
       "unit": "MeV",
       "date": null,
       "source": {
-        "name": "Nuclear physics data tables",
-        "url": "https://www.nndc.bnl.gov/",
+        "name": "IAEA Technical Reports Series 357, D-T Q-value",
+        "url": "https://nds.iaea.org/publications/tecdocs/technical-reports-series-357.pdf#page=59",
         "doi": null,
-        "accessed": "2026-03-20"
+        "accessed": "2026-12-14"
       },
       "context": "3.5 MeV to alpha particle, 14.1 MeV to neutron (80% of energy carried by neutron).",
       "confidence": "high",
       "verification_status": "verified",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
+      "source_support": "supported",
       "calculation_status": "not_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Extensively measured in nuclear physics experiments"
+      "verification_note": "The IAEA Q-value of 17.589 MeV rounds to 17.6 MeV."
     },
     {
       "id": "s04-008",
@@ -165,20 +165,20 @@
       "unit": "dimensionless (target gain)",
       "date": "2022-12-05",
       "source": {
-        "name": "Lawrence Livermore National Laboratory",
-        "url": "https://www.llnl.gov/news/national-ignition-facility-achieves-fusion-ignition",
+        "name": "LLNL, Achieving Fusion Ignition",
+        "url": "https://lmf.llnl.gov/science/achieving-fusion-ignition",
         "doi": null,
-        "accessed": "2026-03-20"
+        "accessed": "2026-12-14"
       },
       "context": "First scientific breakeven: 2.05 MJ laser input → 3.15 MJ fusion output. Wall-plug gain still far below 1 (~300 MJ electrical input).",
       "confidence": "high",
       "verification_status": "verified",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
-      "calculation_status": "not_checked",
+      "source_support": "supported",
+      "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "LLNL official announcement; independently confirmed by DOE"
+      "verification_note": "Recomputed target gain from the LLNL shot entry. The denominator excludes the electrical cost of the laser."
     },
     {
       "id": "s04-009",
@@ -187,42 +187,42 @@
       "unit": "dimensionless (target gain)",
       "date": "2025-04-07",
       "source": {
-        "name": "Lawrence Livermore National Laboratory",
-        "url": "https://lasers.llnl.gov/science/achieving-fusion-ignition",
+        "name": "LLNL, Achieving Fusion Ignition",
+        "url": "https://lmf.llnl.gov/science/achieving-fusion-ignition",
         "doi": null,
-        "accessed": "2026-08-02"
+        "accessed": "2026-12-14"
       },
-      "context": "2.08 MJ laser input produced 8.6 MJ fusion output on April 7, 2025, for target gain 4.13. LLNL reported eleven ignition experiments through June 20, 2026; this shot remains the record listed on its ignition page. Wall-plug gain remains far below unity.",
+      "context": "On 7 April 2025 LLNL reported 8.6 MJ fusion output (uncertainty 0.45 MJ) from 2.08 MJ delivered to the target, for a gain of 4.13.",
       "confidence": "high",
       "verification_status": "verified",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
-      "calculation_status": "not_checked",
+      "source_support": "supported",
+      "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Checked against LLNL's official ignition achievements page on 2026-08-02. Target gain must not be described as facility or electric breakeven."
+      "verification_note": "Recomputed target gain from the LLNL shot entry. The denominator excludes the electrical cost of the laser."
     },
     {
       "id": "s04-010",
-      "metric": "NIF laser system electrical consumption",
-      "value": 300,
+      "metric": "NIF energy delivered by the power conditioning system to flashlamps per shot",
+      "value": 330,
       "unit": "MJ (approximate)",
-      "date": "2022",
+      "date": null,
       "source": {
-        "name": "NIF Technical Overview",
-        "url": "https://lasers.llnl.gov/about/what-is-nif",
+        "name": "LLNL Power Conditioning System",
+        "url": "https://lmf.llnl.gov/about/how-nif-works/power-conditioning-system",
         "doi": null,
-        "accessed": "2026-03-20"
+        "accessed": "2026-12-14"
       },
-      "context": "~300 MJ electrical → ~2 MJ laser delivered to target. Wall-plug efficiency ~0.7%.",
+      "context": "Nearly 330 MJ delivered per shot. Approximately 400 MJ is stored. These are equipment figures, not the total wall input to a particular shot.",
       "confidence": "high",
       "verification_status": "verified",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
+      "source_support": "supported",
       "calculation_status": "not_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "NIF technical documentation"
+      "verification_note": "LLNL, Power Conditioning System, first two paragraphs."
     },
     {
       "id": "s04-011",

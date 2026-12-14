@@ -9,16 +9,22 @@
 5. [iter] ITER — Magnetic confinement fusion pathway
 6. [cfs-sparc] CFS — HTS magnet breakthrough
 7. [src-040] Green, K. "Anomalous Acute and Subacute Field Effects on Human Biological Tissues." DIRD #26.
-8. [src-007] Fell & Heisenberg 2021 / [src-062] Fuchs et al. 2024 — Superluminal positive-energy claim and a proposed constant-velocity shell, subject to the critique below
+8. [src-007] Fell & Heisenberg 2021 / [src-062] Fuchs et al. 2024 — Local WEC violations and a proposed shell tested with finitely many observers
 
 9. [src-074] Barzegar, H., Buchert, T. & Vigneron, Q. "General formalism, classification, and demystification of the current warp-drive spacetimes." [arXiv:2602.16495v1](https://arxiv.org/abs/2602.16495v1) (2026), pp. 21, 27.
+
+## Laboratory analogues
+
+- [src-017] Lähteenmäki et al. (2013). DCE in a modulated microwave cavity.
+- [src-026] Pendry, Schurig and Smith (2006). Coordinate transformations for electromagnetic fields.
+- [src-021] Steinhauer (2016). Correlations across an acoustic horizon in a condensate.
 
 ## Key Unknowns
 
 | Unknown | Significance | Related Sources |
 |---------|-------------|-----------------|
 | Physically realizable controlled target stress-energy? | Source, formation, conservation and stability unresolved | src-014, src-015, src-002 |
-| Positive-energy warp-type transport? | Constant-velocity subluminal shell known; no positive-energy accelerating or superluminal solution; modified gravity open | src-004, src-005, src-007, src-062 |
+| Positive-energy warp-type transport? | Numerical tests leave transport and acceleration open | src-004, src-005, src-007, src-062, src-074 |
 | Actual UAP EM spectrum? | Underdetermined hypotheses | src-031, src-040 |
 | Explicit metric-specific energy budget? | No geometry-independent fusion-to-warp ratio | src-001, src-002, nif-ignition |
 

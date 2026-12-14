@@ -2,11 +2,13 @@
 
 **DOI:** [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270)
 **Report Date:** 2026-12-14
-**Auditor:** Automated consistency checks + source-critical manual review
+**Auditor:** Automated consistency checks and AI-assisted source review
 
 ---
 
 ## 1. Overview
+
+[Appendix F](source-audit.md) assesses the 75 numbered references as cited in the earlier draft. The tables here count 45 numerical records after correction. Some use auxiliary sources. The two sets have different units and denominators.
 
 This report documents data provenance, source quality, reproducibility checks, and known limitations for quantitative claims in the UAP Physics Assessment. A source being located does not by itself validate the physical claim made from it.
 
@@ -18,7 +20,7 @@ This report documents data provenance, source quality, reproducibility checks, a
 | Statistical records | 45 |
 | Active / withdrawn | 44 / 1 |
 | Active records with a source check on file | 44/44 |
-| Recomputed values or tables in this revision | 2 |
+| Recomputed values or tables in this revision | 5 |
 | Historical audit flags (2026-11-07) | 42/45 |
 | Tracked URLs in source registry | 34 |
 | Reachable (HTTP 2xx/3xx with content) during 2026-11-07 automated spot check | 19/34 |
@@ -48,12 +50,12 @@ Each record identifies a citable source. Provenance category and claim support a
 
 - `source_cross_checked` records a documented source check. The prior audit flagged 42 records. Checking the Knuth et al. citation for the two Nimitz entries brings the active count to 44. The retired `verified` field preserves the November flags only.
 - `source_support` records how well the source supports the specific claim in this review. A historical check alone leaves the result `not_assessed`.
-- `calculation_status` tracks direct recalculation of the value or table in this revision. The two entries marked `recomputed` are the Nimitz time sensitivity table and the ideal-plate Casimir energy density. `not_checked` leaves other calculations open, including those discussed in historical notes.
+- `calculation_status` covers the Nimitz time sweep, ideal Casimir density, D–T specific energy and the December 2022 and April 2025 target gains. Five records are marked as recomputed. The remaining active records have no recalculation flag.
 - `verification_status` records the authors' evidence classification, separate from confidence. `withdrawn` excludes a record from active totals and retains the reason in `verification_note`.
 
 | Supported | Partial | Unsupported | Not assessed |
 |-----------|---------|-------------|--------------|
-| 1 | 1 | 0 | 42 |
+| 16 | 3 | 0 | 25 |
 
 [Knuth et al., Figure 3B](https://www.mdpi.com/1099-4300/21/10/939) supports the reported model mode in `s02-001`. It supplies the inputs for `s02-013`, whose alternative times are the authors’ sensitivity scenarios. Both entries refer to the same reported descent. Neither provides an independent radar measurement.
 
@@ -88,14 +90,14 @@ The confidence table includes historical records. The high confidence for `s03-0
 ### Section 4: Energy Sources
 
 - The discrepancy factor in `s04-016` depends on the cutoff convention. Its classification is theoretical with moderate confidence.
-- NIF record data come from LLNL's official ignition page: the April 7, 2025 shot remains the 8.6 MJ / target-gain 4.13 record; LLNL reported 11 ignition shots through June 20, 2026. Target gain is not wall-plug gain.
-- Energy densities from standard nuclear physics data tables (NNDC/BNL)
+- [LLNL’s shot record](https://lmf.llnl.gov/science/achieving-fusion-ignition) gives 8.6 MJ from 2.08 MJ in April 2025. The 4.13 target gain excludes the laser system’s electrical input.
+- D–T specific energy uses the IAEA reaction energy and NIST isotope masses in Section 4.
 - Vacuum energy density is theoretical (QFT calculation with Planck-scale cutoff)
 
 ### Section 6: Advanced Materials
 
 - The ideal strength estimate E/10 is a theoretical scale, with moderate confidence. It does not specify a measured breaking stress.
-- CNT ~80 GPa from Bai et al. (2018) in Nature Nanotechnology, for centimetre-long bundles on a wall-area basis (≈43 GPa engineering strength)
+- Bai et al. report about 80 GPa on a tube-wall area basis and 43 GPa engineering strength for centimetre-long bundles. Supplementary Table S7 specifies the packing correction. [Taylor et al.](https://doi.org/10.1016/j.carbon.2020.07.058) report 4.2 GPa for a specific solution-spun fibre.
 - Individual structure-defined SWCNTs: 25–66 GPa (Takakura et al. 2019); the former "up to 85%" defect-reduction figure does not appear in that paper and was removed
 - Graphene 130 GPa from Lee et al. (2008) in Science
 - The former comparison between the QCD coupling and macroscopic material strength was removed because dimensionless, scale-dependent couplings are not tensile-strength multipliers
@@ -117,7 +119,7 @@ The confidence table includes historical records. The high confidence for `s03-0
 ## 6. DIRD Collection Verification
 
 - **37 DIRDs** (1,473 pages) released by DIA under FOIA on March 25, 2022 (FOIA-00159-2018); marked UNCLASSIFIED//FOR OFFICIAL USE ONLY and withheld in part (e.g., author names) under exemptions (b)(3) and (b)(6)
-- **Entry #38** on the DIA list is the SECRET/NOFORN version of the high-energy laser weapons DIRD (#23) and has not been released
+- [DIA’s 2018 letter](https://documents.theblackvault.com/documents/dia/dia-aatip-reports.pdf) lists 38 entries. Appendix C uses the file order in the public archive and numbers the additional entry 38. The letter uses a different order. The [March 2022 response](https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/FOIA%2000159-2018.pdf) covers only 37 records.
 - Collection mirrors checked on November 7, 2026:
   - The Black Vault directory: HTTP 200
   - The Black Vault ZIP archive: HTTP 200
@@ -127,7 +129,7 @@ The confidence table includes historical records. The high confidence for `s03-0
 
 ## 7. Confidence Assessment Methodology
 
-Following ICD 203 (Intelligence Community Directive 203, "Analytic Standards"):
+ICD 203 §D.6.e(2) distinguishes likelihood from confidence. The authors define the three confidence levels below and the manuscript’s verification tags.
 
 | Level | Definition |
 |-------|-----------|
@@ -148,7 +150,7 @@ Verification status markers:
 1. **Automated HTTP checks are observational** — Valid official or DOI endpoints may return HTTP 403, 429, or transient errors to scripts. Required CI validates persisted registry data offline; live checks run separately.
 2. **DIRD content verification** — Individual DIRD technical claims are not independently validated; DIRDs are commissioned analyses rather than peer-reviewed evidence.
 3. **Metadata status is not empirical replication** — The historical denominator includes the withdrawn ratio. Current source-check coverage also provides no empirical confirmation.
-4. **NIF data currency** — Fusion progress changes rapidly. The stated record was checked against LLNL information available on 2026-08-02.
+4. **NIF scope** — We compare four named shots. The LLNL record was revisited on 2026-12-14.
 5. **USS Nimitz acceleration** — Detailed radar tracks are not public; the quoted acceleration is a model result from reported inputs, not a calibrated measurement.
 6. **Subscription sources** — Some DOI-linked papers require journal subscriptions for full access.
 7. **Registry coverage** — The URL registry is a spot-check artifact, not a guarantee that every cited source remains browser-accessible from every region or network.

@@ -365,7 +365,8 @@ def validate_reference_ids(errors: list[str]) -> None:
                 f"source-registry source_id {source_id} is missing from references/bibliography.json"
             )
 
-    known_ids = set(bibliography_ids) | registry_ids
+    note_map = load_json("references/note-map.json")
+    known_ids = set(bibliography_ids) | registry_ids | set(note_map["auxiliary_sources"])
     section_union: dict[str, set[str]] = {
         source_id: set() for source_id in bibliography_ids
     }
@@ -394,7 +395,6 @@ def validate_reference_ids(errors: list[str]) -> None:
                         f"{path.relative_to(ROOT)}:{line_number} cites {reference_id} but bibliography sections_cited does not include {section_id}"
                     )
 
-    note_map = load_json("references/note-map.json")
     for source_id, sections in note_map_source_sections(note_map).items():
         if source_id in section_union:
             section_union[source_id].update(sections)
@@ -1166,9 +1166,12 @@ def main() -> int:
         # The CLI runs scripts/ directly. Discovery tests import this file from the repo root.
         if __name__ == "__main__" and not __package__:
             from validate_science import validate_science
+            from source_audit import run as validate_source_audit
         else:
             from scripts.validate_science import validate_science
+            from scripts.source_audit import run as validate_source_audit
         errors.extend(validate_science(ROOT))
+        errors.extend(validate_source_audit(ROOT))
 
     if args.check_urls:
         summary = check_urls(args.url_timeout, args.enforce_url_status, errors)

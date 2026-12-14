@@ -32,6 +32,7 @@ UFO-dynamics-reverse-engineering/
 │       ├── energy-density-comparison.csv
 │       └── materials-gap-analysis.csv
 ├── references/
+│   ├── source-audit.json             # Evidence for each use in the reviewed draft
 │   ├── bibliography.json             # Master bibliography (75 sources)
 │   ├── source-registry.json          # URL verification registry
 │   ├── note-map.json                 # ref-*/KJ-* note IDs → src-* + auxiliary IDs
@@ -53,6 +54,7 @@ UFO-dynamics-reverse-engineering/
 │   ├── science.py                    # Kinematics, Casimir and profile calculations
 │   ├── plot_models.py                # Reproduce the two shared figures
 │   ├── verify_symbolic.py            # SymPy identities and dimensions
+│   ├── source_audit.py               # Generate or check both reading guides and Appendix F
 │   ├── validate_science.py           # Edition, data and metadata consistency
 │   └── validate_repository.py        # Repository validator
 ├── tests/
@@ -83,6 +85,7 @@ UFO-dynamics-reverse-engineering/
 
 ### Reference Files
 - Per-section: `sNN-references.md`
+- For evidence revisions, edit references/source-audit.json and run python3 scripts/source_audit.py --write. Preserve the historical note IDs for the reviewed commit. The repository validator checks all three outputs.
 - Master: `bibliography.json` (JSON), `references.bib` (BibTeX)
 
 ### Timeline/Comparison Files

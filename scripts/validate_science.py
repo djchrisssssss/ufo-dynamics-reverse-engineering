@@ -40,6 +40,17 @@ def check_edition(name, raw, expected, peak, errors):
     if table != rows:
         errors.append(f"{name} §2.2 time / leg acceleration: {table!r}, expected {rows!r}")
 
+    shots = re.findall(
+        r"^\|?\s*((?:Dec|Jul|Feb|Apr) 20\d\d|20\d\d 年 \d+ 月)\s*[|&]\s*"
+        r"([\d.]+)\s*[|&]\s*([\d.]+)\s*[|&]\s*([\d.]+)\s*(?:\||\\\\)\s*$",
+        text, re.MULTILINE,
+    )
+    dates = (["2022 年 12 月", "2023 年 7 月", "2024 年 2 月", "2025 年 4 月"]
+             if "zh-TW" in name else ["Dec 2022", "Jul 2023", "Feb 2024", "Apr 2025"])
+    predicted = [(d, f"{laser:.2f}", str(output), str(gain))
+                 for d, (laser, output), gain in zip(dates, model.NIF_SHOTS, model.target_gains())]
+    if shots != predicted:
+        errors.append(f"{name} §4 NIF shot data or target gain disagrees with LLNL")
     # Counts cover repeated claims, including the §7 table and Key Judgments.
     # Patterns deliberately include the physical unit or neighbouring uncertainty.
     plate_value = f"{model.casimir():.2f}"
@@ -54,6 +65,8 @@ def check_edition(name, raw, expected, peak, errors):
         ("GoFast wind correction", r"\b5--92\s*mph\b", 1),
         ("§3.4 ideal plate separation", r"a\s*=\s*100\s*nm", 1),
         ("§3.4/§7 Casimir density", r"(?<![+-])" + re.escape(plate_value) + r"\s*J/m³", 2),
+        ("§4 D-T Q-value", r"\b17\.589\s*MeV", 1),
+        ("§4 D-T mass", r"\b5\.030\s*u\b", 1),
         ("§4 D-T reaction energy", r"\b17\.6\s*MeV", 1),
         ("§7.2 mass equivalent", r"-6\.2\\times10\^\{62\}", 2),
         ("§7.2 integrated energy", r"5\.6\\times10\^\{79\}", 1),
@@ -91,8 +104,11 @@ def check_records(root, expected, errors):
         "s03-002": (round(model.casimir(), 8), "J/m^3"),
         "s03-003": (-6.2e62, "kg mass-equivalent per unit v_b (v_b in units of c)"),
         "s03-004": ("not defined", "model-dependent"),
-        "s04-003": (3.37e14, "J/kg"),
+        "s04-003": (float(f"{model.dt_specific_energy():.3g}"), "J/kg"),
         "s04-007": (17.6, "MeV"),
+        "s04-008": (model.target_gains()[0], "dimensionless (target gain)"),
+        "s04-009": (model.target_gains()[-1], "dimensionless (target gain)"),
+        "s04-010": (330, "MJ (approximate)"),
     }
     for sid, (value, unit) in checks.items():
         stat = stats.get(sid, {})
@@ -104,7 +120,7 @@ def check_records(root, expected, errors):
     if not stats.get("s03-004", {}).get("withdrawn"):
         errors.append("s03-004 must stay withdrawn")
     recomputed = {s for s, row in stats.items() if row.get("calculation_status") == "recomputed"}
-    if recomputed != {"s02-013", "s03-002"}:
+    if recomputed != {"s02-013", "s03-002", "s04-003", "s04-008", "s04-009"}:
         errors.append("Update the implemented recalculations and their status together")
 
 

@@ -35,6 +35,7 @@
 
 | Question / 問題 | Where to start / 從這裡讀 |
 |---|---|
+| What did each source establish? / 逐篇引文審核 | [English](docs/en/source-audit.md) / [繁體中文](docs/zh-TW/source-audit.md) · Appendix F |
 | What can the observations establish? / 觀測能支持哪些結論？ | [Case comparison](docs/en/full-text.md#cases) / [案例比較](docs/zh-TW/full-text.md#cases) · §§2.2, 2.8 |
 | What would count against a model? / 怎樣的結果能排除模型？ | Appendix E / 附錄 E |
 | What is original and still exploratory? / 哪些是待驗證的原創假說？ | §§9.7–9.10 · Field-shell extension / 分層殼層模型 |
@@ -54,11 +55,11 @@
 
 ## Abstract / 摘要
 
-A source-critical physics assessment of reported UFO/UAP flight characteristics. It evaluates whether candidate mechanisms — including Alcubierre warp metrics, nuclear fusion, quantum-field effects, and metamaterials — are quantitatively compatible with the "Five Observables" taxonomy. No reported UAP behavior is directly excluded by a known conservation law or no-go theorem. That is a statement of physical admissibility, not of occurrence or feasibility: public UAP data are generally too poorly calibrated to establish the claimed kinematics, and mathematically valid warp metrics are not known to be physically realizable. Compact power, materials, and thermal management are engineering gaps. The central unresolved problem — realizing and controlling the required stress-energy distribution — is open physics rather than engineering, and it is not a separate conversion of energy into curvature.
+A source-critical physics assessment of reported UFO/UAP flight characteristics. It evaluates whether candidate mechanisms — including Alcubierre warp metrics, nuclear fusion, quantum-field effects, and metamaterials — are quantitatively compatible with the "Five Observables" taxonomy. In our assessment, no reported UAP behavior examined here is directly excluded by a known conservation law or no-go theorem. That is a statement of physical admissibility, not of occurrence or feasibility: public UAP data are generally too poorly calibrated to establish the claimed kinematics, and mathematically valid warp metrics are not known to be physically realizable. Compact power, materials, and thermal management are engineering gaps. The central unresolved problem — realizing and controlling the required stress-energy distribution — is open physics rather than engineering, and it is not a separate conversion of energy into curvature.
 
-以來源批判與物理量化為基礎，評估已報告之 UFO/UAP 飛行特徵，以及阿乎庫比耶曲速度規、核融合、量子場效應與超穎材料等候選機制。已報告之 UAP 行為，沒有任何一項為已知之守恆律或不可行定理所直接排除。此為物理上是否容許之陳述，而非對其是否發生或是否可行之陳述：公開 UAP 資料通常缺乏足以建立所稱運動學之校準與中介資料；數學上成立之曲速度規亦不等於物理上可實現。緊湊型動力、材料與熱管理屬工程落差。核心未解問題是如何實現並控制所需之應力—能量分布；此為未解之物理問題而非工程問題，亦非另有一個「能量轉換成曲率」之交互作用。
+以來源批判與物理量化為基礎，評估已報告之 UFO/UAP 飛行特徵，以及阿乎庫比耶曲速度規、核融合、量子場效應與超穎材料等候選機制。依本文評估，在本次檢視的 UAP 通報行為中，沒有任何一項為已知之守恆律或不可行定理所直接排除。此為物理上是否容許之陳述，而非對其是否發生或是否可行之陳述：公開 UAP 資料通常缺乏足以建立所稱運動學之校準與中介資料；數學上成立之曲速度規亦不等於物理上可實現。緊湊型動力、材料與熱管理屬工程落差。核心未解問題是如何實現並控制所需之應力—能量分布；此為未解之物理問題而非工程問題，亦非另有一個「能量轉換成曲率」之交互作用。
 
-> This is an independent scientific assessment. No classified information was used. All sources are publicly available, except one unpublished author-compiled narrative summary used only as phenomenological input in Section 9.7–9.10.
+> This is an independent scientific assessment. No classified information was used. Access limits appear in Appendix F. An unpublished author compilation informs the exploratory model in Sections 9.7–9.10 only.
 
 ---
 
@@ -87,7 +88,7 @@ Claims such as instantaneous acceleration, transmedium travel, and absence of so
 | 7 | Integrated Model | 整合模型 | Requirements map; constraint classification |
 | 8 | Intelligence Gaps | 情報缺口 | Research priorities; definitive evidence criteria |
 | 9 | Mathematical Foundations | 數學與相對論基礎 | Proper acceleration; oblate shell geometry; tidal and EM constraints |
-| A–E | Appendices | 附錄 | Glossary; equations; DIRD list; confidence definitions; falsification criteria |
+| A–F | Appendices | 附錄 | Glossary; equations; DIRD list; confidence definitions; falsification criteria; source audit |
 
 ---
 
@@ -105,6 +106,16 @@ Claims such as instantaneous acceleration, transmedium travel, and absence of so
 | `references/per-section/` | Per-section reference documentation | 各節參考文獻 |
 
 ## How to Trace Citations / 如何查找引用
+
+[Appendix F](docs/en/source-audit.md) links each source to the relevant passages, access limits, assessment and citation changes. It evaluates the uses in draft 9ba7c35. Source support in the statistical records is assessed separately after revision. The legacy `verified` flag in the bibliography does not establish support for a claim.
+
+[附錄 F](docs/zh-TW/source-audit.md)逐筆列出原文連結、可讀範圍、判讀與引用異動。審核以 9ba7c35 的引用為準。統計資料的來源支持程度則按修訂後的紀錄另行評估。書目既有的 `verified` 欄位不能用來推斷原文支持某項主張。
+
+Edit [the audit records](references/source-audit.json) and run the following command to regenerate the English, Traditional Chinese and LaTeX editions. CI checks coverage and synchronization. An editor must still inspect the source and judge the claim.
+
+更新[審核紀錄](references/source-audit.json)後以同一指令重建中英文與 LaTeX 附錄。CI 檢查完整性和同步狀態，判斷引文能否支持主張仍需閱讀原文。
+
+    python3 scripts/source_audit.py --write
 
 The maintained Markdown documents use stable inline note IDs such as `[ref-058]` and `[KJ-3]`. These labels are note identifiers, not bibliography item numbers.
 
@@ -154,10 +165,10 @@ Example:
 
 - [ODNI Preliminary Assessment (2021)](https://www.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf)
 - [ODNI 2022 Annual Report](https://www.dni.gov/files/ODNI/documents/assessments/Unclassified-2022-Annual-Report-UAP.pdf)
-- [AARO Historical Record Vol I (2024)](https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR-2024-0175-HISTORICAL-RECORD-REPORT-VOLUME-I-2024.PDF)
+- [AARO Historical Record Vol I (2024)](https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR-2024-0263-AARO-HISTORICAL-RECORD-REPORT-VOLUME-1-2024.PDF)
 - [ICD 203 Analytic Standards](https://www.dni.gov/files/documents/ICD/ICD-203.pdf)
 - [DIRD Collection (Black Vault FOIA)](https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/)
-- [DIRD Master List (FAS)](https://irp.fas.org/dia/aatip-list.pdf)
+- [DIA congressional letter and inventory (2018)](https://documents.theblackvault.com/documents/dia/dia-aatip-reports.pdf)
 
 ---
 
@@ -196,6 +207,7 @@ Run from the repository root with Python 3.11. CI runs unit tests, offline check
 | Scope / 範圍 | Check / 驗證 |
 |---|---|
 | §2.2 | Symmetric descent, Gaussian mode and timing sensitivity / 對稱加減速、常態輸入眾數與時間敏感度 |
+| §4 | D–T specific energy and four NIF target gains / 氘氚比能量與四次標靶增益 |
 | §§3.4, 7.2 | Ideal plate density and mass–energy conversion / 理想平行板能量密度與質能換算 |
 | §§9.3, 9.8–9.9 | Axis, centre, asymptotic surface term and SI dimensions / 運動軸、中心、遠場表面項與量綱 |
 | Editions / 各版 | Selected values and equations across Markdown, JSON and LaTeX, plus citations and author metadata / 關鍵數值、公式、引文和作者資料 |

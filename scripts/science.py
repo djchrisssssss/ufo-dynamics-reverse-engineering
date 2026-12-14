@@ -65,6 +65,20 @@ def casimir(gap_m: float = GAP) -> float:
     return -math.pi**2 * HBAR * C / (720 * gap_m**4)
 
 
+# Selected LLNL shots in §4, ordered by date, in MJ (target input, yield).
+NIF_SHOTS = ((2.05, 3.15), (2.05, 3.88), (2.20, 5.2), (2.08, 8.6))
+
+
+def dt_specific_energy() -> float:
+    """IAEA Q-value in MeV, NIST combined D + T atomic mass in u. Result in J/kg."""
+    return 17.589 * 1.602176634e-13 / ((2.01410177812 + 3.0160492779) * 1.66053906892e-27)
+
+
+def target_gains() -> list[float]:
+    """Fusion yield / laser energy delivered to target. No facility input in denominator."""
+    return [round(output / laser, 2) for laser, output in NIF_SHOTS]
+
+
 def profile(chi: float, sharpness: float) -> float:
     """Even dimensionless taper used in §9.8."""
     if sharpness <= 0:
@@ -102,6 +116,8 @@ if __name__ == "__main__":
         "independent_gaussian_mode_g": mode_g(),
         "ideal_100_nm_J_m3": casimir(),
         "s03_003_mass_to_abs_J_at_unit_speed": 6.2e62 * C**2,
+        "dt_J_per_kg": dt_specific_energy(),
+        "nif_target_gains": target_gains(),
         "shell_centre": profile(0, 6),
         "axis_wall_factor": wall_factor(1, 0, 0, 6),
         "equator_wall_factor": wall_factor(0, 1, 0, 6),

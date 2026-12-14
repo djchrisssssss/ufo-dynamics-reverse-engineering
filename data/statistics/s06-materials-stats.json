@@ -14,21 +14,21 @@
         "name": "Takakura, A. et al. Strength of carbon nanotubes depends on their chemical structures. Nature Communications 10, 3040 (2019) — cites the 100–200 GPa theoretical range",
         "url": "https://doi.org/10.1038/s41467-019-10959-7",
         "doi": "10.1038/s41467-019-10959-7",
-        "accessed": "2026-11-07"
+        "accessed": "2026-12-14"
       },
-      "context": "Range depends on chirality, diameter, and defect density of individual nanotubes.",
+      "context": "Predicted intrinsic strength of ideal single-walled tubes.",
       "confidence": "high",
       "verification_status": "theoretical",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
+      "source_support": "supported",
       "calculation_status": "not_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Theoretical limit; individual tube measurements approach this range"
+      "verification_note": "Takakura et al., abstract. The theoretical range is distinct from their measured 25–66 GPa."
     },
     {
       "id": "s06-002",
-      "metric": "Carbon nanotube experimental tensile strength",
+      "metric": "Tensile strength of centimetre-long carbon nanotube bundles",
       "value": 80,
       "unit": "GPa",
       "date": "2018",
@@ -36,17 +36,17 @@
         "name": "Bai, Y. et al. Nature Nanotechnology 13, 589 (2018)",
         "url": "https://doi.org/10.1038/s41565-018-0141-z",
         "doi": "10.1038/s41565-018-0141-z",
-        "accessed": "2026-03-20"
+        "accessed": "2026-12-14"
       },
-      "context": "Achieved in centimetre-long CNT bundles (wall-area basis; 43 GPa engineering). Highest reported for multi-tube bundles; individual MWCNT shells have reached ~100 GPa (Peng et al. 2008).",
+      "context": "Bai et al. report 80 GPa for the bundle, corresponding to 43 GPa engineering tensile strength.",
       "confidence": "high",
       "verification_status": "verified",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
+      "source_support": "supported",
       "calculation_status": "not_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Peer-reviewed publication in Nature Nanotechnology"
+      "verification_note": "Bai et al., abstract. The two figures use different conventions for stress and are not independent tests."
     },
     {
       "id": "s06-003",
@@ -58,17 +58,17 @@
         "name": "Takakura, A. et al. Strength of carbon nanotubes depends on their chemical structures. Nature Communications 10, 3040 (2019)",
         "url": "https://doi.org/10.1038/s41467-019-10959-7",
         "doi": "10.1038/s41467-019-10959-7",
-        "accessed": "2026-11-07"
+        "accessed": "2026-12-14"
       },
-      "context": "Among the stiffest known materials. The ideal-strength estimate of order E/10 gives ~100 GPa; this is an order-of-magnitude estimate, not a strict upper bound.",
+      "context": "Young's modulus inferred from an estimated strain, not a direct measurement of tensile strength.",
       "confidence": "high",
       "verification_status": "verified",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
+      "source_support": "supported",
       "calculation_status": "not_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Widely reproduced across multiple independent measurements"
+      "verification_note": "Takakura et al., discussion of the strain estimate of about 5% and Young's modulus of about 1 TPa."
     },
     {
       "id": "s06-004",
@@ -102,17 +102,17 @@
         "name": "Lee, C. et al. Science 321, 385 (2008)",
         "url": "https://doi.org/10.1126/science.1157996",
         "doi": "10.1126/science.1157996",
-        "accessed": "2026-03-20"
+        "accessed": "2026-12-14"
       },
-      "context": "Measured by AFM nanoindentation of suspended monolayer graphene membranes.",
+      "context": "Intrinsic breaking strength of suspended monolayer graphene inferred from nanoindentation.",
       "confidence": "high",
       "verification_status": "verified",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
+      "source_support": "supported",
       "calculation_status": "not_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Peer-reviewed in Science; widely reproduced"
+      "verification_note": "Lee et al., pp. 385–388. The measured 42 N/m corresponds to about 130 GPa using 0.335 nm nominal thickness."
     },
     {
       "id": "s06-006",
@@ -124,17 +124,17 @@
         "name": "Lee, C. et al. Science 321, 385 (2008)",
         "url": "https://doi.org/10.1126/science.1157996",
         "doi": "10.1126/science.1157996",
-        "accessed": "2026-03-20"
+        "accessed": "2026-12-14"
       },
-      "context": "Stiffest known 2D material. Consistent with CNT measurements (same sp² carbon bonding).",
+      "context": "Equivalent Young's modulus of monolayer graphene using the layer spacing in graphite as a nominal thickness.",
       "confidence": "high",
       "verification_status": "verified",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
+      "source_support": "supported",
       "calculation_status": "not_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Peer-reviewed in Science"
+      "verification_note": "Lee et al., pp. 385–388. The measured in-plane stiffness of 340 N/m corresponds to about 1 TPa using 0.335 nm."
     },
     {
       "id": "s06-007",
@@ -160,25 +160,25 @@
     },
     {
       "id": "s06-008",
-      "metric": "Macroscale CNT fiber tensile strength",
-      "value": "few",
+      "metric": "Tensile strength of a solution-spun carbon nanotube fibre",
+      "value": 4.2,
       "unit": "GPa",
-      "date": "2018",
+      "date": "2021",
       "source": {
-        "name": "Bai, Y. et al. Nature Nanotechnology 13, 589-595 (2018) — single-bundle vs. macroscale fiber comparison",
-        "url": "https://doi.org/10.1038/s41565-018-0141-z",
-        "doi": "10.1038/s41565-018-0141-z",
-        "accessed": "2026-06-12"
+        "name": "Taylor, L. W. et al. Carbon 171, 689–694 (2021)",
+        "url": "https://doi.org/10.1016/j.carbon.2020.07.058",
+        "doi": "10.1016/j.carbon.2020.07.058",
+        "accessed": "2026-12-14"
       },
-      "context": "Gap between centimetre-long bundles (~80 GPa) and macroscale fibres (~few GPa) due to defects, weak inter-tube shear, processing.",
+      "context": "Sample-specific result for a solution-spun fibre made from high-purity carbon nanotubes.",
       "confidence": "high",
       "verification_status": "verified",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
+      "source_support": "supported",
       "calculation_status": "not_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Widely reported in materials science literature"
+      "verification_note": "Taylor et al., abstract. This replaces an unsupported generic ceiling formerly attributed to Bai et al., who studied centimetre-long bundles."
     },
     {
       "id": "s06-009",
@@ -190,13 +190,13 @@
         "name": "Takakura, A. et al. Strength of carbon nanotubes depends on their chemical structures. Nature Communications 10, 3040 (2019)",
         "url": "https://doi.org/10.1038/s41467-019-10959-7",
         "doi": "10.1038/s41467-019-10959-7",
-        "accessed": "2026-06-12"
+        "accessed": "2026-12-14"
       },
       "context": "Strength depends primarily on chiral structure; defects concentrate stress. Measured values fall well below the 100–200 GPa ideal predictions.",
       "confidence": "high",
       "verification_status": "verified",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
+      "source_support": "supported",
       "calculation_status": "not_checked",
       "withdrawn": false,
       "verified": true,

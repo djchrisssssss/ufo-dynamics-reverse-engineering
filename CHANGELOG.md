@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Source review — 2026-12-14
+
+- Document the claim, source location and limitations for all 75 numbered entries in draft 9ba7c35. Access included 66 original passages, four excerpts or supplements, two abstracts and three catalogue or contents records.
+- Correct attribution and distinguish model assumptions, primary results, background and unverified accounts in both languages and LaTeX.
+- Generate Appendix F and both reading guides from the same review file. Check coverage, citation keys, edition drift, D–T specific energy and four NIF target gains offline.
+- Data migration for s04-010. This field now records approximate energy delivered to flashlamps in MJ. It no longer estimates facility energy input per shot.
+
 ### Model and reproducibility revision — 2026-12-14
 
 - Preserve the Aomi Labs byline and the distinction between physical admissibility, evidence and feasibility. The draft cites the series DOI. Version and release date are deferred until publication.

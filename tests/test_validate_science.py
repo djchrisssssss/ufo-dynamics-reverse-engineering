@@ -25,6 +25,10 @@ class ModelTests(unittest.TestCase):
         self.assertAlmostEqual(model.casimir(), -4.33375257, places=8)
         self.assertAlmostEqual(model.casimir(200e-9), model.casimir() / 16)
 
+    def test_reactant_specific_energy_and_target_ratios(self):
+        self.assertAlmostEqual(model.dt_specific_energy() / 1e14, 3.3738161857, places=9)
+        self.assertEqual(model.target_gains(), [1.54, 1.89, 2.36, 4.13])
+
     def test_profile_and_spherical_density(self):
         for sigma in (1, 6):
             self.assertAlmostEqual(model.profile(0, sigma), 1)
@@ -66,6 +70,12 @@ class ManuscriptTests(unittest.TestCase):
         self.assert_rejected(zh, "−4.33 J/m³", "−4.33 J/m²", "Casimir")
         self.assert_rejected(tex, r"\rho_E = -\frac", r"\rho_E = \frac", "density and axis")
         self.assert_rejected(en, "3.37 × 10¹⁴ J/kg", "3.37 × 10¹⁴ J/g", "specific energy")
+
+    def test_target_gain_error_in_each_edition(self):
+        for rel in EDITIONS:
+            with self.subTest(edition=rel):
+                sep = "  & " if rel.endswith(".tex") else " | "
+                self.assert_rejected(rel, "8.6" + sep + "4.13", "8.6" + sep + "41.3", "NIF shot")
 
     def test_tenfold_error_in_json_density(self):
         with tempfile.TemporaryDirectory() as tmp:
