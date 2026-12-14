@@ -1,17 +1,21 @@
-# UFO 動力學之逆向工程
+# UFO 動力學的逆向工程
 
 *——以物理學為基礎的不明空中現象評估*
 
-**Reverse Engineering the Dynamics of UFOs**
+**Reverse Engineering the Dynamics of UFO**
 
 ---
 
 ## 作者
 
 **Kris Lai**
-- Email: kriss@scallop.io
+- Email: contact@aomilabs.com
 - ORCID: [0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826)
-- 機構：[Scallop Labs](https://www.scallop.io/)
+- 機構：[Aomi Labs](https://aomilabs.com/)
+
+**Andrei Tihoc**
+- Email: a@aomilabs.com
+- 機構：[Aomi Labs](https://aomilabs.com/)
 
 **DOI：** [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270) \
 **日期：** 2026 年 3 月 \
@@ -1314,7 +1318,7 @@ $$E = mc^2$$
 
 ## 著作權聲明書
 
-本人，署名作者，茲聲明：
+我們，署名作者，茲聲明：
 
 1. 本文件為獨立科學分析之原創著作，是與 AI 工具（Claude（Anthropic）、Codex、GPT-5.4）協作完成。
 2. 編製過程中未使用任何機密、專有或受限資訊。
@@ -1323,8 +1327,8 @@ $$E = mc^2$$
 5. 驗證標記（[已驗證]、[理論性]、[推測性]、[評估性]）準確反映截至情報截止日期各項主張之證據狀態。
 6. 所有科學判斷、評估及結論均為人類作者之意見；AI 僅作為研究及排版助理。
 
-**作者：** Kris Lai \
-**ORCID：** [0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826) \
+**作者：** Kris Lai、Andrei Tihoc \
+**ORCID（Kris Lai）：** [0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826) \
 **日期：** 2026 年 3 月 \
 **DOI：** [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270)
 

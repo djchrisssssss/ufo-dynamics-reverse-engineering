@@ -64,6 +64,7 @@ UFO-dynamics-reverse-engineering/
 ├── CLAUDE.md                         # This file
 ├── CITATION.cff                      # Machine-readable citation
 ├── CHANGELOG.md                      # Version history
+├── LICENSE                           # CC BY 4.0 notice
 └── README.md                         # Project overview (bilingual)
 ```
 

@@ -1,15 +1,19 @@
-# Reverse Engineering the Dynamics of UFOs
+# Reverse Engineering the Dynamics of UFO
 
 *— A Physics-Based Assessment of Unidentified Aerial Phenomena*
 
 ---
 
-## Author
+## Authors
 
 **Kris Lai**
-- Email: kriss@scallop.io
+- Email: contact@aomilabs.com
 - ORCID: [0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826)
-- Affiliation: [Scallop Labs](https://www.scallop.io/)
+- Affiliation: [Aomi Labs](https://aomilabs.com/)
+
+**Andrei Tihoc**
+- Email: a@aomilabs.com
+- Affiliation: [Aomi Labs](https://aomilabs.com/)
 
 **DOI:** [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270) \
 **Date:** March 2026 \
@@ -1280,7 +1284,7 @@ List numbers equal src IDs except #53 = src-054 and #54 = src-053.
 
 ## AI Collaboration & Data Verification
 
-This document was produced through a structured collaboration between the human author and multiple AI systems, including **Claude** (Anthropic), **Codex**, and **GPT-5.4**. Claude Opus 4 and Claude Sonnet 4 primarily supported literature synthesis, structure, and translation; Codex and GPT-5.4 assisted repository optimization, validation, metadata consistency checks, and disclosure/reporting refinements. The AI contribution included:
+This document was produced through a structured collaboration between the human authors and multiple AI systems, including **Claude** (Anthropic), **Codex**, and **GPT-5.4**. Claude Opus 4 and Claude Sonnet 4 primarily supported literature synthesis, structure, and translation; Codex and GPT-5.4 assisted repository optimization, validation, metadata consistency checks, and disclosure/reporting refinements. The AI contribution included:
 
 - **Literature synthesis**: Organizing and cross-referencing 71 bibliography sources across peer-reviewed articles, government documents, DIRDs, and books.
 - **Equation typesetting**: Formatting mathematical expressions in both Markdown (GitHub-compatible) and LaTeX (REVTeX 4-2).
@@ -1289,7 +1293,7 @@ This document was produced through a structured collaboration between the human 
 - **Optimization and verification support**: Tightening validation workflows, synchronizing publication metadata, auditing live URLs, and refining AI disclosure sections.
 - **Translation**: Producing the Traditional Chinese (繁體中文) parallel text.
 
-**All scientific judgments, physical assessments, confidence ratings, and conclusions are solely those of the human author.** The AI did not independently generate any physics claims; it served as a research assistant for organization, formatting, and cross-referencing.
+**All scientific judgments, physical assessments, confidence ratings, and conclusions are solely those of the human authors.** The AI did not independently generate any physics claims; it served as a research assistant for organization, formatting, and cross-referencing.
 
 ### Data Verification
 
@@ -1312,17 +1316,17 @@ You are free to share and adapt this material for any purpose, provided appropri
 
 ## Certificate of Authorship
 
-I, the undersigned author, certify that:
+We, the undersigned authors, certify that:
 
 1. This document is an original work of independent scientific analysis produced in collaboration with AI tools (Claude (Anthropic), Codex, GPT-5.4).
 2. No classified, proprietary, or restricted information was used in its preparation.
 3. All sources are publicly available and cited in the bibliography, except one unpublished author-compiled narrative summary used only as phenomenological input in Section 9.7–9.10.
 4. Mathematical derivations and physical arguments have been checked against peer-reviewed literature.
 5. Verification markers ([VERIFIED], [THEORETICAL], [SPECULATIVE], [ASSESSED]) accurately reflect the evidential status of each claim as of the intelligence cutoff date.
-6. All scientific judgments, assessments, and conclusions are those of the human author; the AI served as a research and formatting assistant.
+6. All scientific judgments, assessments, and conclusions are those of the human authors; the AI served as a research and formatting assistant.
 
-**Author:** Kris Lai \
-**ORCID:** [0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826) \
+**Authors:** Kris Lai, Andrei Tihoc \
+**ORCID (Kris Lai):** [0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826) \
 **Date:** March 2026 \
 **DOI:** [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270)
 

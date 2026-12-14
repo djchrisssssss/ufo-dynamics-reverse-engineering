@@ -1,8 +1,8 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19138270.svg)](https://doi.org/10.5281/zenodo.19138270)
 
-# Reverse Engineering the Dynamics of UFOs
+# Reverse Engineering the Dynamics of UFO
 
-**UFO 動力學之逆向工程**
+**UFO 動力學的逆向工程**
 
 *— A Physics-Based Assessment of Unidentified Aerial Phenomena*
 
@@ -14,16 +14,16 @@
 
 ---
 
-## Author / 作者
+## Authors / 作者
 
 **Kris Lai**
-- Email: kriss@scallop.io
+- Email: contact@aomilabs.com
 - ORCID: [0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826)
-- Affiliation: [Scallop Labs](https://www.scallop.io/)
+- Affiliation: [Aomi Labs](https://aomilabs.com/)
 
-## Contributors / 貢獻者
-
-- **Andrei Tihoc** — andrewt@scallop.io
+**Andrei Tihoc**
+- Email: a@aomilabs.com
+- Affiliation: [Aomi Labs](https://aomilabs.com/)
 
 ---
 
@@ -214,6 +214,7 @@ UFO-dynamics-reverse-engineering/
 ├── CLAUDE.md
 ├── CITATION.cff
 ├── CHANGELOG.md
+├── LICENSE                          # CC BY 4.0
 └── README.md
 ```
 
@@ -221,7 +222,7 @@ UFO-dynamics-reverse-engineering/
 
 ## AI Collaboration & Data Verification / AI 協作與資料驗證
 
-This project was produced through a structured collaboration between the human author and multiple AI systems, including **Claude** (Anthropic), **Codex**, and **GPT-5.4**. Claude Opus 4 and Claude Sonnet 4 supported literature synthesis, structure, and translation; Codex and GPT-5.4 assisted repository optimization, validation, metadata consistency checks, and disclosure/reporting refinements. AI contributions included:
+This project was produced through a structured collaboration between the human authors and multiple AI systems, including **Claude** (Anthropic), **Codex**, and **GPT-5.4**. Claude Opus 4 and Claude Sonnet 4 supported literature synthesis, structure, and translation; Codex and GPT-5.4 assisted repository optimization, validation, metadata consistency checks, and disclosure/reporting refinements. AI contributions included:
 
 本專案是由人類作者與多個 AI 系統進行結構化協作所產出，包括 **Claude**（Anthropic）、**Codex** 與 **GPT-5.4**。其中 Claude Opus 4 與 Claude Sonnet 4 主要協助文獻綜整、結構編排與翻譯；Codex 與 GPT-5.4 則協助 repo 優化、驗證流程、metadata 一致性檢查，以及 AI 揭露與報告修訂。AI 之貢獻包括：
 
@@ -234,7 +235,7 @@ This project was produced through a structured collaboration between the human a
 | Optimization & verification / 優化與驗證 | Repository cleanup, validation hardening, metadata consistency, disclosure updates / repo 整理、驗證補強、metadata 一致性與揭露更新 |
 | Translation / 翻譯 | Full Traditional Chinese parallel text / 繁體中文全文翻譯 |
 
-**All scientific judgments, assessments, and conclusions are solely those of the human author.**
+**All scientific judgments, assessments, and conclusions are solely those of the human authors.**
 
 **所有科學判斷、評估及結論均為人類作者之獨立意見。**
 
@@ -248,14 +249,14 @@ This project was produced through a structured collaboration between the human a
 
 ### APA
 
-Lai, K. (2026). *Reverse Engineering the Dynamics of UFOs: A Physics-Based Assessment of Unidentified Aerial Phenomena* (Version 1.2.7). DOI: [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270).
+Lai, K., & Tihoc, A. (2026). *Reverse Engineering the Dynamics of UFO: A Physics-Based Assessment of Unidentified Aerial Phenomena* (Version 1.2.7). DOI: [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270).
 
 ### BibTeX
 
 ```bibtex
 @misc{Lai_UFO_2026,
-  title     = {Reverse Engineering the Dynamics of UFOs: A Physics-Based Assessment of Unidentified Aerial Phenomena},
-  author    = {Lai, Kris},
+  title     = {Reverse Engineering the Dynamics of UFO: A Physics-Based Assessment of Unidentified Aerial Phenomena},
+  author    = {Lai, Kris and Tihoc, Andrei},
   year      = {2026},
   version   = {1.2.7},
   note      = {UNCLASSIFIED --- Open Source Analysis},

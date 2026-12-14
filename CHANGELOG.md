@@ -32,6 +32,11 @@ Scientific-validation audit (five referee-style reviews of physics, numbers, cit
 - **Statistics schema**: closed objects (`additionalProperties: false`); `confidence`, `verification_status`, `verification_note` required; ID pattern `^(s0[1-9]|sA[1-4])`.
 - **CI**: actions pinned by SHA; the required job runs unit tests plus offline validation; live URL audit moved to the weekly `url-audit.yml`; `requirements.txt` pins `jsonschema==4.25.1`; the LaTeX job fails on undefined citations or references.
 - **Docs**: README and CLAUDE.md project structure, validation commands and section table updated; Zenodo keyword "warp bubble morphology" removed, and removed from `CITATION.cff`.
+- **Title**: main title is now "Reverse Engineering the Dynamics of UFO" (was "…of UFOs"); zh-TW title is 「UFO 動力學的逆向工程」 (was 「…之逆向工程」). The subtitle is unchanged. Synced in README, both full texts, `latex/main.tex`, `CITATION.cff` and `.zenodo.json`.
+- **Authorship**: affiliation changed from Scallop Labs to Aomi Labs; Andrei Tihoc, previously listed as a contributor, is now a co-author. Contact addresses updated. The AI-collaboration statement and the Certificate of Authorship now refer to the authors in the plural.
+
+### Added
+- `LICENSE` file stating CC BY 4.0, matching the licence already declared in the README, full texts and `CITATION.cff`.
 
 ## [1.2.7] — 2026-06-13
 
