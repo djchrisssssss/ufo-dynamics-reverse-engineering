@@ -32,7 +32,8 @@ UFO-dynamics-reverse-engineering/
 │       ├── energy-density-comparison.csv
 │       └── materials-gap-analysis.csv
 ├── references/
-│   ├── bibliography.json             # Master bibliography (71 sources)
+│   ├── source-audit.json             # Evidence for each use in the reviewed draft
+│   ├── bibliography.json             # Master bibliography (75 sources)
 │   ├── source-registry.json          # URL verification registry
 │   ├── note-map.json                 # ref-*/KJ-* note IDs → src-* + auxiliary IDs
 │   └── per-section/                  # Per-section reference lists
@@ -47,23 +48,31 @@ UFO-dynamics-reverse-engineering/
 │       └── s09-references.md
 ├── latex/
 │   ├── main.tex                      # REVTeX 4-2 formatted paper
-│   ├── references.bib                # BibTeX bibliography (71 entries)
-│   └── figures/                      # Placeholder for diagrams
+│   ├── references.bib                # BibTeX bibliography (75 entries)
+│   └── figures/                      # Shared quantitative figures
 ├── scripts/
+│   ├── science.py                    # Kinematics, Casimir and profile calculations
+│   ├── plot_models.py                # Reproduce the two shared figures
+│   ├── verify_symbolic.py            # SymPy identities and dimensions
+│   ├── source_audit.py               # Generate or check both reading guides and Appendix F
+│   ├── validate_science.py           # Edition, data and metadata consistency
 │   └── validate_repository.py        # Repository validator
 ├── tests/
+│   ├── test_validate_science.py      # Numerical and manuscript mutation tests
 │   └── test_validate_repository.py   # Validator unit tests
 ├── assets/
 │   └── uap-public-release-still.jpg  # README banner image
 ├── .github/workflows/
 │   ├── validate.yml                  # Required CI: unit tests + offline validation + LaTeX build
 │   └── url-audit.yml                 # Weekly live URL audit
-├── requirements.txt                  # Pinned validator dependency (jsonschema)
+├── requirements-figures.txt          # Optional plotting dependencies
+├── requirements.txt                  # Validation and symbolic dependencies
 ├── transcription.md                  # Byte-identical mirror of docs/zh-TW/transcription.md
 ├── .zenodo.json                      # Zenodo deposit metadata
 ├── CLAUDE.md                         # This file
 ├── CITATION.cff                      # Machine-readable citation
 ├── CHANGELOG.md                      # Version history
+├── LICENSE                           # CC BY 4.0 notice
 └── README.md                         # Project overview (bilingual)
 ```
 
@@ -74,8 +83,15 @@ UFO-dynamics-reverse-engineering/
 - ID format: `sNN-NNN` (section + 3-digit sequential number)
 - Sections: s01–s09 (main), sA1–sA4 (appendices A–D; Appendix E has no statistics file)
 
+### Section 9
+- Keep display expressions in Markdown and LaTeX identical, including the Appendix E rejection rule. Keep label order and both verification-report tables synchronized. Run the unit suite and scripts/verify_symbolic.py. Use scripts/section9_tensor.py to print the two independent tensor evaluations.
+- The synthetic calculations are separate from the empirical inventory. The proof uses an external rigidity theorem and assumptions documented in references/per-section/s09-references.md.
+
 ### Reference Files
 - Per-section: `sNN-references.md`
+- Appendix H uses verification_note in data/statistics and references/quantitative-audit.json for translations, locations and historical groups. Regenerate with python3 scripts/quantitative_audit.py --write. Preserve the distinction between recomputed and source_checked.
+- Appendix G covers the separate auxiliary IDs. Edit references/auxiliary-audit.json and run python3 scripts/auxiliary_audit.py --write. Changes to the live note map can affect both sets of guides.
+- For evidence revisions, edit references/source-audit.json and run python3 scripts/source_audit.py --write. Preserve the historical note IDs for the reviewed commit. The repository validator checks all three outputs.
 - Master: `bibliography.json` (JSON), `references.bib` (BibTeX)
 
 ### Timeline/Comparison Files
@@ -130,6 +146,8 @@ pdflatex main.tex
 ```bash
 python3 -m pip install -r requirements.txt
 python3 -m unittest discover -s tests
+python3 scripts/science.py
+python3 scripts/verify_symbolic.py
 python3 scripts/validate_repository.py
 python3 scripts/validate_repository.py --check-urls --enforce-url-status   # weekly url-audit.yml
 ```

@@ -6,7 +6,46 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
-Scientific-validation audit (five referee-style reviews of physics, numbers, citations, metadata and validation). Release metadata (`CITATION.cff`, `.zenodo.json`, README citation examples, LaTeX acknowledgments) still says 1.2.7 and will be bumped when this is released.
+### Section 9 consistency and falsifiability review — 2026-12-15
+
+- Derive the slice constraints, centre motion and boundary test with an explicit shift convention. Distinguish zero normal density from the weak energy condition.
+- Show that the smooth global oblate family reduces to flat geometry under the stated spacetime dominant energy condition. Separate that deduction from the open problem of matching a local patch to an exterior.
+- Add two synthetic benchmarks, a clock–tide consistency relation and a bounded-error rejection rule. No empirical records or release metadata changed.
+- Verify the three editions, all Section 9 display equations, the Appendix E rule, symbolic identities and independent four-dimensional and slice calculations. PDF equation numbers change in this working draft. Use the equation labels to track revisions.
+
+### Quantitative review — 2026-12-14
+
+- Revisit the 25 active records without a recalculation in bf93f40. Recompute 14 and check 11 against published values. Document the derivations and limits of the 12 earlier calculations with partial source support. Appendix H covers all 40 active records.
+- Separate the Pfenning–Ford calculation from their rounded intermediate and printed gram estimate. Use the exact SI Planck constant for the ideal plates. Distinguish a nanotube secant from the fitted modulus and a pre-peak stress from the peak load.
+- Add numerical, symbolic, source-value and translation checks to repository validation. Preserve the five withdrawn IDs and the historical flags.
+- **Data migration.** Accept `source_checked` in `calculation_status` for reported values. Treat `s03-001` and `s03-003` as our evaluations at dimensionless speed 1 with sampling fraction 0.1, in m and kg respectively. Earlier records used the paper’s rounded estimates. The final stored digit in `s03-002` changes. Read `s06-003` as an illustrative secant modulus.
+
+### Auxiliary evidence review — 2026-12-14
+
+- Trace all 49 auxiliary IDs from draft 7ad8f1c in Appendix G. Separate 25 identifiable sources from 20 replacement references and four records without inspectable evidence. The manuscript and reading guides distinguish new evidence from the original attribution.
+- Limit human acceleration, plasma, materials and radiation claims to the cited conditions. Recalculate the seven energy comparisons and document the mass basis. Define the historical cosmological constant example using Weinberg’s own cutoff.
+- Withdraw s02-004, s02-008, s02-012 and s04-013. Keep their IDs, historical flags and reasons. Retire inline notes ref-021, ref-032, ref-043 and ref-135 without renumbering other notes.
+- Data migration. Read the metric and unit alongside the value. In particular s04-015 is now the illustrative one-field term in natural units, s04-016 the required decimal precision of cancellation, s06-004 a wall-specific example and s06-010 the coupling at the Z mass. Do not compare these directly with the earlier fields.
+- Run the new offline evidence checks in repository validation. The two appendix generators can be run independently.
+
+### Source review — 2026-12-14
+
+- Document the claim, source location and limitations for all 75 numbered entries in draft 9ba7c35. Access included 66 original passages, four excerpts or supplements, two abstracts and three catalogue or contents records.
+- Correct attribution and distinguish model assumptions, primary results, background and unverified accounts in both languages and LaTeX.
+- Generate Appendix F and both reading guides from the same review file. Check coverage, citation keys, edition drift, D–T specific energy and four NIF target gains offline.
+- Data migration for s04-010. This field now records approximate energy delivered to flashlamps in MJ. It no longer estimates facility energy input per shot.
+
+### Model and reproducibility revision — 2026-12-14
+
+- Preserve the Aomi Labs byline and the distinction between physical admissibility, evidence and feasibility. The draft cites the series DOI. Version and release date are deferred until publication.
+- Compare cases separately, distinguish the published mode from direct substitution and quadrature, and specify what a missing signal can exclude.
+- Qualify energy-condition claims, correct the on-axis sign and central regularity, and distinguish an exploratory profile from a sourced geometry with an exterior solution. Add four references (src-072 through src-075).
+- Share quantitative figures across English, Traditional Chinese and LaTeX. Add equation, units, numerical parity, metadata and regression checks.
+- Data migration: keep the historical verified flag for existing readers. Use source_cross_checked, source_support, calculation_status, verification_status and withdrawn for new analyses. The s02-013 value is now a map from seconds to whole g. See the schema and verification reports for the remaining changes.
+
+### Prior scientific audit
+
+Scientific-validation audit (five referee-style reviews of physics, numbers, citations, metadata and validation). The following changes build on that audit.
 
 ### Fixed — physics and numbers
 - **Section 3 (s03-001…004)**: Pfenning–Ford's model-dependent wall bound (~1.6 × 10⁻³³ m for v_b ~ c) replaces the "Planck-length" wall; ideal-plate Casimir density at 100 nm corrected to −4.33 J/m³; the 100 m example is −6.2 × 10⁶² kg mass-equivalent per unit v_b; the 10⁶⁸ Casimir-to-warp ratio is withdrawn (s03-004 "not defined", `verified: false`); P&F dates set to 1997-07.
@@ -33,6 +72,11 @@ Scientific-validation audit (five referee-style reviews of physics, numbers, cit
 - **Statistics schema**: closed objects (`additionalProperties: false`); `confidence`, `verification_status`, `verification_note` required; ID pattern `^(s0[1-9]|sA[1-4])`.
 - **CI**: actions pinned by SHA; the required job runs unit tests plus offline validation; live URL audit moved to the weekly `url-audit.yml`; `requirements.txt` pins `jsonschema==4.25.1`; the LaTeX job fails on undefined citations or references.
 - **Docs**: README and CLAUDE.md project structure, validation commands and section table updated; Zenodo keyword "warp bubble morphology" removed, and removed from `CITATION.cff`.
+- **Title**: main title is now "Reverse Engineering the Dynamics of UFO" (was "…of UFOs"); zh-TW title is 「UFO 動力學的逆向工程」 (was 「…之逆向工程」). The subtitle is unchanged. Synced in README, both full texts, `latex/main.tex`, `CITATION.cff` and `.zenodo.json`.
+- **Authorship**: affiliation changed from Scallop Labs to Aomi Labs; Andrei Tihoc, previously listed as a contributor, is now a co-author. Contact addresses updated. The AI-collaboration statement and the Certificate of Authorship now refer to the authors in the plural.
+
+### Added
+- `LICENSE` file stating CC BY 4.0, matching the licence already declared in the README, full texts and `CITATION.cff`.
 
 ## [1.2.7] — 2026-06-13
 

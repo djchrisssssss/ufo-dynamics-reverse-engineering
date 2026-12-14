@@ -5,20 +5,28 @@
 1. [src-016] Wilson et al. 2011 — Laboratory superconducting-circuit DCE; not a warp proxy
 2. [src-004] Lentz 2021 / [src-005] Santiago, Schuster & Visser 2022 — Open question on positive-energy warp
 3. [src-031] ODNI 2021 — Sensor data quality gaps documented
-4. [nif-ignition] NIF — Compact fusion as enabling technology
+4. [nif-ignition] LLNL, December 2022 target gain only
 5. [iter] ITER — Magnetic confinement fusion pathway
 6. [cfs-sparc] CFS — HTS magnet breakthrough
 7. [src-040] Green, K. "Anomalous Acute and Subacute Field Effects on Human Biological Tissues." DIRD #26.
-8. [src-007] Fell & Heisenberg 2021 / [src-062] Fuchs et al. 2024 — Superluminal positive-energy claim versus constant-velocity subluminal positive-energy shell
+8. [src-007] Fell & Heisenberg 2021 / [src-062] Fuchs et al. 2024 — Local WEC violations and a proposed shell tested with finitely many observers
+
+9. [src-074] Barzegar, H., Buchert, T. & Vigneron, Q. "General formalism, classification, and demystification of the current warp-drive spacetimes." [arXiv:2602.16495v1](https://arxiv.org/abs/2602.16495v1) (2026), pp. 21, 27.
+
+## Laboratory analogues
+
+- [src-017] Lähteenmäki et al. (2013). DCE in a modulated microwave cavity.
+- [src-026] Pendry, Schurig and Smith (2006). Coordinate transformations for electromagnetic fields.
+- [src-021] Steinhauer (2016). Correlations across an acoustic horizon in a condensate.
 
 ## Key Unknowns
 
 | Unknown | Significance | Related Sources |
 |---------|-------------|-----------------|
 | Physically realizable controlled target stress-energy? | Source, formation, conservation and stability unresolved | src-014, src-015, src-002 |
-| Positive-energy warp-type transport? | Constant-velocity subluminal shell known; no positive-energy accelerating or superluminal solution; modified gravity open | src-004, src-005, src-007, src-062 |
+| Positive-energy warp-type transport? | Numerical tests leave transport and acceleration open | src-004, src-005, src-007, src-062, src-074 |
 | Actual UAP EM spectrum? | Underdetermined hypotheses | src-031, src-040 |
-| Explicit metric-specific energy budget? | No geometry-independent fusion-to-warp ratio | src-001, src-002, nif-ignition |
+| Explicit metric-specific energy budget? | No geometry-independent fusion-to-warp ratio | src-001, src-002 |
 
 ## Definitive Evidence Criteria
 
@@ -33,5 +41,5 @@
 ## Notes
 
 - Synchronized calibrated multi-sensor collection with full metadata is the highest priority; THz is one optional band, not a privileged warp signature.
-- Analog-gravity systems test their stated analog dynamics, not Einstein-equation sourcing or propulsion.
+- [Barceló et al., PDF p. 125](https://arxiv.org/pdf/gr-qc/0505065v4#page=125) explain why a condensate cannot be assumed to satisfy the Einstein equations.
 - Modified gravity theories (f(R), scalar-tensor) may relax warp energy conditions — active research area.

@@ -31,6 +31,10 @@ def statistic(section: str, statistic_id: str) -> dict[str, object]:
         "source": "Test source",
         "confidence": "high",
         "verification_status": "verified",
+        "source_cross_checked": True,
+        "source_support": "not_assessed",
+        "calculation_status": "not_checked",
+        "withdrawn": False,
         "verified": True,
         "verification_note": "Test verification",
     }
@@ -50,7 +54,7 @@ def statistics_document(
 class StatisticsValidationTests(unittest.TestCase):
     def run_statistics_validation(
         self, filename: str, document: dict[str, object]
-    ) -> tuple[list[str], dict[str, int]]:
+    ) -> tuple[list[str], dict[str, object]]:
         with tempfile.TemporaryDirectory() as temporary_directory:
             root = Path(temporary_directory)
             schema_path = root / "data" / "schemas" / "statistics-schema.json"
@@ -96,20 +100,62 @@ class StatisticsValidationTests(unittest.TestCase):
         self.assertTrue(any("filename implies s02" in error for error in errors), errors)
         self.assertTrue(any("duplicate statistic id s03-001" in error for error in errors), errors)
 
-    def test_unverified_records_must_be_low_confidence_or_withdrawn(self) -> None:
-        low = statistic("s02", "s02-001")
-        low.update({"verified": False, "confidence": "low"})
+    def test_source_check_is_independent_of_confidence_and_empirical_status(self) -> None:
+        model = statistic("s02", "s02-001")
+        model.update(verified=False, source_support="supported",
+                     confidence="low", verification_status="speculative")
         withdrawn = statistic("s02", "s02-002")
-        withdrawn.update({"verified": False, "value": "not defined"})
-        unexplained = statistic("s02", "s02-003")
-        unexplained.update({"verified": False})
+        withdrawn.update(verified=False, withdrawn=True, value="not defined",
+                         source_cross_checked=False, source_support="not_applicable",
+                         calculation_status="not_applicable")
+        new = statistic("s02", "s02-003")
+        del new["verified"]  # New work does not retroactively change the November denominator.
         errors, summary = self.run_statistics_validation(
-            "s02-observables-stats.json",
-            statistics_document("s02", [low, withdrawn, unexplained]),
+            "s02-stats.json", statistics_document("s02", [model, withdrawn, new])
         )
-        self.assertEqual(summary["low_unverified_points"], 1)
+        self.assertEqual(errors, [])
+        self.assertEqual(summary["legacy_total"], 2)
+        self.assertEqual(summary["active_points"], 2)
+        self.assertEqual(summary["source_cross_checked_points"], 2)
         self.assertEqual(summary["withdrawn_points"], 1)
-        self.assertTrue(any("unverified statistics" in error for error in errors), errors)
+        self.assertEqual(summary["support_counts"]["supported"], 1)
+
+    def test_rejects_contradictory_provenance(self) -> None:
+        for change, expected in [
+            ({"source_support": "partial", "source_cross_checked": False}, "source support"),
+            ({"value": "not defined"}, "withdrawal flag"),
+            ({"withdrawn": True, "value": "not defined"}, "not_applicable"),
+            ({"source_support": "not_applicable"}, "active sources"),
+            ({"calculation_status": "verified"}, "schema error"),
+            ({"date": "theoretical"}, "schema error"),
+            ({"date": "2026-02-29"}, "schema error"),
+            ({"value": {"0.78": 5719}}, "schema error"),
+        ]:
+            with self.subTest(change=change):
+                record = statistic("s02", "s02-001")
+                record.update(change)
+                errors, _ = self.run_statistics_validation(
+                    "s02-stats.json", statistics_document("s02", [record])
+                )
+                self.assertTrue(any(expected in e for e in errors), errors)
+
+    def test_case_study_and_theoretical_labels(self) -> None:
+        records = {
+            row["id"]: row
+            for path in (REPOSITORY_ROOT / "data/statistics").glob("*.json")
+            for row in json.loads(path.read_text())["statistics"]
+        }
+        for key in ("s02-001", "s02-013"):
+            self.assertTrue(records[key]["source_cross_checked"])
+            self.assertFalse(records[key]["verified"])
+            self.assertEqual(records[key]["confidence"], "low")
+        self.assertEqual(records["s02-001"]["source_support"], "supported")
+        self.assertEqual(records["s02-013"]["source_support"], "partial")
+        self.assertTrue(records["s03-004"]["withdrawn"])
+        for key in ("s03-002", "s04-016", "s06-007"):
+            self.assertEqual(records[key]["verification_status"], "theoretical")
+        for key in ("s02-013", "s03-002"):
+            self.assertEqual(records[key]["calculation_status"], "recomputed")
 
     def test_rejects_out_of_range_section(self) -> None:
         document = statistics_document("s99", [statistic("s99", "s99-001")])
@@ -426,6 +472,20 @@ class ReferenceValidationTests(unittest.TestCase):
         self.assertTrue(any("entry Orphan matches no bibliography source" in error for error in errors), errors)
         self.assertFalse(any("src-002" in error for error in errors), errors)
 
+    def test_rejects_reference_order_and_category_drift(self) -> None:
+        # Identical totals can conceal incorrect numbering in rendered Markdown.
+        source = validator.read_text("docs/en/full-text.md")
+        for changed, message in [
+            (source.replace("62. [PR]", "ZZ. [PR]").replace("63. [PR]", "62. [PR]")
+             .replace("ZZ. [PR]", "63. [PR]"), "expected a single reference 62"),
+            (source.replace("53. [PRE]", "53. [BOOK]").replace("54. [BOOK]", "54. [PRE]"),
+             "category differs from its source ID"),
+        ]:
+            with self.subTest(message=message), mock.patch.object(validator, "read_text", return_value=changed):
+                errors = []
+                validator.validate_reference_list_inventory(errors)
+                self.assertTrue(any(message in e for e in errors), errors)
+
     def test_current_latex_inventory_is_consistent(self) -> None:
         total_sources = len(validator.load_json("references/bibliography.json")["sources"])
         errors: list[str] = []
@@ -462,34 +522,36 @@ class PerSectionReferenceTests(unittest.TestCase):
 
 
 class DocumentationExpectationTests(unittest.TestCase):
-    def test_verified_count_wording_matches_audit_statement(self) -> None:
-        expectations = validator.build_doc_expectations(
-            {"total_sources": 71, "books": 7},
-            {"total_urls": 34},
-            {
-                "total_points": 45,
-                "verified_points": 42,
-                "low_unverified_points": 2,
-                "withdrawn_points": 1,
-                "confidence_by_section": {},
-            },
-        )
-        self.assertIn(
-            "42 of 45 quantitative records are marked as source-cross-checked in repository metadata",
-            expectations["README.md"],
-        )
-        self.assertIn(
-            "45 筆定量紀錄中，有 42 筆在 repo metadata 中標記為已完成來源交叉檢查",
-            expectations["README.md"],
-        )
-        self.assertIn(
-            "two model-dependent estimates are retained as low-confidence analysis",
-            expectations[".zenodo.json"],
-        )
-        self.assertIn("| Books / Monographs | 7 | 9.9% |", expectations["docs/en/verification-report.md"])
-        self.assertFalse(
-            any("independently cross-checked" in snippet for snippets in expectations.values() for snippet in snippets)
-        )
+    def test_historical_flags_and_all_sections_are_checked_in_both_reports(self) -> None:
+        errors = []
+        stats = validator.validate_statistics(errors)
+        bibliography = validator.validate_bibliography(errors)
+        registry = validator.validate_source_registry(errors)
+        self.assertEqual(errors, [])
+        # Vary the category mix so a hard-coded publication count or percentage fails.
+        bibliography["total_sources"] = 8
+        bibliography["categories"] = Counter(peer_reviewed=3, preprint=5)
+        expected = validator.build_doc_expectations(bibliography, registry, stats)
+        for lang in ("en", "zh-TW"):
+            report = expected[f"docs/{lang}/verification-report.md"]
+            self.assertTrue(any("42/45" in snippet for snippet in report))
+            checks = f"{stats['source_cross_checked_points']}/{stats['active_points']}"
+            self.assertTrue(any(checks in snippet for snippet in report))
+            self.assertTrue(any("| 3 | 37.5% |" in snippet for snippet in report))
+            self.assertTrue(any("| 5 | 62.5% |" in snippet for snippet in report))
+            for section in ("s02", "s03", "s04", "s06"):
+                self.assertTrue(any(f"| {section} |" in snippet for snippet in report))
+
+    def test_detects_confidence_distribution_drift_outside_section_two(self) -> None:
+        errors = []
+        stats = validator.validate_statistics(errors)
+        bibliography = validator.validate_bibliography(errors)
+        registry = validator.validate_source_registry(errors)
+        stats["confidence_by_section"]["s06"].update(high=-1, low=1)
+        validator.validate_docs(bibliography, registry, stats, errors)
+        for lang in ("en", "zh-TW"):
+            self.assertTrue(any(f"docs/{lang}/verification-report.md" in e and "s06" in e
+                                for e in errors), errors)
 
     def test_withdrawn_claim_tokens_are_rejected(self) -> None:
         documents = {
@@ -504,6 +566,16 @@ class DocumentationExpectationTests(unittest.TestCase):
 
 
 class RepositorySmokeTests(unittest.TestCase):
+    def test_main_propagates_scientific_validation_errors(self) -> None:
+        stderr = io.StringIO()
+        with mock.patch.object(sys, "argv", ["validate_repository.py"]), mock.patch(
+            "scripts.validate_science.validate_science", return_value=["numeric drift"]
+        ) as check, contextlib.redirect_stderr(stderr):
+            status = validator.main()
+        check.assert_called_once_with(REPOSITORY_ROOT)
+        self.assertEqual(status, 1)
+        self.assertIn("numeric drift", stderr.getvalue())
+
     def test_validator_main_passes_on_repository(self) -> None:
         stdout, stderr = io.StringIO(), io.StringIO()
         with mock.patch.object(sys, "argv", ["validate_repository.py"]), contextlib.redirect_stdout(

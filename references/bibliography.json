@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "total_sources": 71,
-    "last_updated": "2026-11-07",
+    "total_sources": 75,
+    "last_updated": "2026-12-14",
     "categories": {
-      "peer_reviewed": 42,
-      "government": 9,
+      "peer_reviewed": 44,
+      "government": 10,
       "dird": 12,
       "book": 7,
-      "preprint": 1
+      "preprint": 2
     },
     "further_reading": ["src-012", "src-035", "src-052"],
     "further_reading_note": "Listed in the reference list as background but not mapped to any inline note: src-012 (LIGO) and src-052 (Kaku) are not discussed in the text; src-035 (ICD 203) is named in the estimative-language and verification-marker passages without an inline note."
@@ -165,7 +165,7 @@
       "date": "2022",
       "url": "https://doi.org/10.1103/PhysRevLett.129.121102",
       "doi": "10.1103/PhysRevLett.129.121102",
-      "sections_cited": ["s02", "s09"],
+      "sections_cited": ["s02"],
       "verified": true,
       "last_checked": "2026-11-07"
     },
@@ -381,7 +381,7 @@
       "date": "2021",
       "url": "https://www.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
       "doi": null,
-      "sections_cited": ["s01", "s08"],
+      "sections_cited": ["s01", "s05", "s08"],
       "verified": true,
       "last_checked": "2026-03-20"
     },
@@ -403,7 +403,7 @@
       "title": "Report on the Historical Record of U.S. Government Involvement with Unidentified Anomalous Phenomena (UAP), Volume I",
       "authors": ["All-domain Anomaly Resolution Office"],
       "date": "2024",
-      "url": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR-2024-0175-HISTORICAL-RECORD-REPORT-VOLUME-I-2024.PDF",
+      "url": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR-2024-0263-AARO-HISTORICAL-RECORD-REPORT-VOLUME-1-2024.PDF",
       "doi": null,
       "sections_cited": ["s01"],
       "verified": true,
@@ -413,7 +413,7 @@
       "id": "src-034",
       "type": "government",
       "title": "Synopsis: Analysis of a Metallic Specimen",
-      "authors": ["All-domain Anomaly Resolution Office", "Oak Ridge National Laboratory"],
+      "authors": ["Oak Ridge National Laboratory"],
       "date": "2024",
       "url": "https://www.aaro.mil/Portals/136/PDFs/Information%20Papers/ORNL-Synopsis_Analysis_of_a_Metallic_Specimen.pdf",
       "doi": null,
@@ -437,9 +437,9 @@
       "id": "src-036",
       "type": "dird",
       "title": "DIRD #13: Warp Drive, Dark Energy, and the Manipulation of Extra Dimensions",
-      "authors": ["Richard Obousy", "Eric W. Davis"],
+      "authors": ["Richard K. Obousy", "Eric W. Davis"],
       "date": "2010",
-      "url": "https://irp.fas.org/dia/aatip/dird13.pdf",
+      "url": "https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_13-DIRD_Warp_Drive_Dark_energy_and_the_Manipulation_of_Extra_Dimensions.pdf",
       "doi": null,
       "sections_cited": ["s01", "s03"],
       "verified": true,
@@ -451,7 +451,7 @@
       "title": "DIRD #15: Advanced Space Propulsion Based on Vacuum (Spacetime Metric) Engineering",
       "authors": ["Harold E. Puthoff"],
       "date": "2010",
-      "url": "https://irp.fas.org/dia/aatip/dird15.pdf",
+      "url": "https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_15-DIRD_Advanced_Space_Propulsion_Based_on_Vacuum_Spacetime_Metric_Engineer.pdf",
       "doi": null,
       "sections_cited": ["s01", "s03"],
       "verified": true,
@@ -463,7 +463,7 @@
       "title": "DIRD #18: Traversable Wormholes, Stargates, and Negative Energy",
       "authors": ["Eric W. Davis"],
       "date": "2010",
-      "url": "https://irp.fas.org/dia/aatip/dird18.pdf",
+      "url": "https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_18-DIRD_Traversible_Wormholes_Stargates_and_Negative_Energy.pdf",
       "doi": null,
       "sections_cited": ["s01", "s03"],
       "verified": true,
@@ -475,7 +475,7 @@
       "title": "DIRD #11: Advanced Nuclear Propulsion for Manned Deep Space Missions",
       "authors": ["Friedwardt Winterberg"],
       "date": "2010",
-      "url": "https://irp.fas.org/dia/aatip/dird11.pdf",
+      "url": "https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_11-DIRD_Advanced_Nuclear_Propulsion_for_Manned_Deep_Space_Missions.pdf",
       "doi": null,
       "sections_cited": ["s01", "s04"],
       "verified": true,
@@ -487,7 +487,7 @@
       "title": "DIRD #26: Anomalous Acute and Subacute Field Effects on Human Biological Tissues",
       "authors": ["Kit Green"],
       "date": "2010",
-      "url": "https://irp.fas.org/dia/aatip/dird26.pdf",
+      "url": "https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_26-DIRD_Anomalous_Acute_and_Subacute_Field_Effects_on_Human_Biological_Tissues.pdf",
       "doi": null,
       "sections_cited": ["s02", "s05", "s08", "s09"],
       "verified": true,
@@ -499,7 +499,7 @@
       "title": "DIRD #07: Invisibility Cloaking — Theory and Experiments",
       "authors": ["Ulf Leonhardt"],
       "date": "2010",
-      "url": "https://irp.fas.org/dia/aatip/dird07.pdf",
+      "url": "https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_07-DIRD_Invisibility_Cloaking-Theory_and_Experiments.pdf",
       "doi": null,
       "sections_cited": ["s01"],
       "verified": true,
@@ -511,7 +511,7 @@
       "title": "DIRD #09: Inertial Electrostatic Confinement Fusion",
       "authors": ["George H. Miley"],
       "date": "2010",
-      "url": "https://irp.fas.org/dia/aatip/dird09.pdf",
+      "url": "https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_09-DIRD_Inertial_Electrostatic_Confinement_Fusion.pdf",
       "doi": null,
       "sections_cited": ["s04"],
       "verified": true,
@@ -523,7 +523,7 @@
       "title": "DIRD #22: Metamaterials for Aerospace Applications",
       "authors": ["Gennady Shvets"],
       "date": "2010",
-      "url": "https://irp.fas.org/dia/aatip/dird22.pdf",
+      "url": "https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_22_Metamaterials_for_Aerospace_Applications.pdf",
       "doi": null,
       "sections_cited": ["s06"],
       "verified": true,
@@ -535,7 +535,7 @@
       "title": "DIRD #19: Antigravity for Aerospace Applications",
       "authors": ["Eric W. Davis"],
       "date": "2010",
-      "url": "https://irp.fas.org/dia/aatip/dird19.pdf",
+      "url": "https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_19-DIRD_Antigravity_for_Aerospace_Applications.pdf",
       "doi": null,
       "sections_cited": ["s01"],
       "verified": true,
@@ -547,7 +547,7 @@
       "title": "DIRD #24: Concepts for Extracting Energy from the Quantum Vacuum",
       "authors": ["Eric W. Davis"],
       "date": "2010",
-      "url": "https://irp.fas.org/dia/aatip/dird24.pdf",
+      "url": "https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_24-DIRD_Concepts_for_Extracting_Energy_from_the_Quantum_Vacuum.pdf",
       "doi": null,
       "sections_cited": ["s03", "s04"],
       "verified": true,
@@ -558,8 +558,8 @@
       "type": "dird",
       "title": "DIRD #36: Quantum Tomography of Negative Energy States in the Vacuum",
       "authors": ["Eric W. Davis"],
-      "date": "2010",
-      "url": "https://irp.fas.org/dia/aatip/dird36.pdf",
+      "date": "2011",
+      "url": "https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_36-DIRD_Quantum_Tomography_of_Negative_Energy_States_in_the_Vacuum.pdf",
       "doi": null,
       "sections_cited": ["s03", "s04"],
       "verified": true,
@@ -571,7 +571,7 @@
       "title": "DIRD #30: Aneutronic Fusion Propulsion",
       "authors": ["V. Teofilo"],
       "date": "2010",
-      "url": "https://irp.fas.org/dia/aatip/dird30.pdf",
+      "url": "https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_30-DIRD_Aneutronic_Fusion_Propulsion.pdf",
       "doi": null,
       "sections_cited": ["s04"],
       "verified": true,
@@ -669,7 +669,7 @@
       "date": "2019",
       "url": "https://doi.org/10.3390/e21100939",
       "doi": "10.3390/e21100939",
-      "sections_cited": ["s02"],
+      "sections_cited": ["s02", "s05"],
       "verified": true,
       "last_checked": "2026-03-22"
     },
@@ -847,7 +847,7 @@
       "date": "2006",
       "url": "https://doi.org/10.1126/science.1133628",
       "doi": "10.1126/science.1133628",
-      "sections_cited": ["s06"],
+      "sections_cited": ["s02", "s06"],
       "verified": true,
       "last_checked": "2026-11-07"
     },
@@ -874,6 +874,81 @@
       "sections_cited": ["s09"],
       "verified": true,
       "last_checked": "2026-11-07"
+    },
+    {
+      "id": "src-072",
+      "type": "peer_reviewed",
+      "title": "Microbial growth at hyperaccelerations up to 403,627 × g",
+      "authors": [
+        "Shigeru Deguchi",
+        "Hirokazu Shimoshige",
+        "Mikiko Tsudome",
+        "Sada-atsu Mukai",
+        "Robert W. Corkery",
+        "Susumu Ito",
+        "Koki Horikoshi"
+      ],
+      "date": "2011",
+      "url": "https://doi.org/10.1073/pnas.1018027108",
+      "doi": "10.1073/pnas.1018027108",
+      "sections_cited": [
+        "s02"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "src-073",
+      "type": "government",
+      "title": "Go Fast",
+      "authors": [
+        "All-domain Anomaly Resolution Office"
+      ],
+      "date": "2025",
+      "url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf",
+      "doi": null,
+      "sections_cited": [
+        "s02"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "src-074",
+      "type": "preprint",
+      "title": "General formalism, classification, and demystification of the current warp-drive spacetimes",
+      "authors": [
+        "Hamed Barzegar",
+        "Thomas Buchert",
+        "Quentin Vigneron"
+      ],
+      "date": "2026",
+      "url": "https://doi.org/10.48550/arXiv.2602.16495",
+      "doi": "10.48550/arXiv.2602.16495",
+      "sections_cited": [
+        "s03",
+        "s08",
+        "s09"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "src-075",
+      "type": "peer_reviewed",
+      "title": "Equality in the Spacetime Positive Mass Theorem",
+      "authors": [
+        "Lan-Hsuan Huang",
+        "Dan A. Lee"
+      ],
+      "date": "2020",
+      "url": "https://doi.org/10.1007/s00220-019-03619-w",
+      "doi": "10.1007/s00220-019-03619-w",
+      "sections_cited": [
+        "s09"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-14"
     }
   ]
 }

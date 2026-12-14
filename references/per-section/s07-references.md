@@ -28,4 +28,4 @@ This section synthesizes references from all preceding sections. Key sources:
 
 - A mathematical metric is not evidence that its required stress-energy is physically realizable.
 - GR requires no separate energy-to-curvature interaction; the missing task is source realization, formation, control, and stability.
-- Semiconductor and superconductor histories do not establish that energy-condition or quantum-inequality constraints are engineerable.
+- [Bardeen (1956)](https://www.nobelprize.org/uploads/2018/06/bardeen-lecture.pdf) and [Bednorz and Müller](https://www.nobelprize.org/uploads/2018/06/bednorz-muller-lecture.pdf) describe experiments in their own fields. The limits of the analogy are our assessment.
