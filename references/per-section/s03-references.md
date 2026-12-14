@@ -22,9 +22,9 @@
    - arXiv: https://arxiv.org/abs/1306.0533
 10. [src-014] Casimir, H.B.G. "On the attraction between two perfectly conducting plates." *Proc. KNAW* 51, 793 (1948).
 11. [src-015] Lamoreaux, S.K. "Demonstration of the Casimir Force." *PRL* 78, 5 (1997).
-12. [src-037] Puthoff, H. "Advanced Space Propulsion Based on Vacuum Engineering." DIRD #15.
+12. [src-037] Puthoff, H. "Advanced Space Propulsion Based on Vacuum (Spacetime Metric) Engineering." DIRD #15.
 13. [src-038] Davis, E. "Traversable Wormholes, Stargates, and Negative Energy." DIRD #18.
-14. [src-036] Obousy, R. & Davis, E. "Warp Drive, Dark Energy, and Extra Dimensions." DIRD #13.
+14. [src-036] Obousy, R.K. & Davis, E. "Warp Drive, Dark Energy, and the Manipulation of Extra Dimensions." DIRD #13.
 15. [src-066] Clark, C., Hiscock, W.A. & Larson, S.L. "Null geodesics in the Alcubierre warp-drive spacetime: the view from the bridge." *CQG* 16, 3965 (1999).
    - DOI: https://doi.org/10.1088/0264-9381/16/12/313
    - arXiv: https://arxiv.org/abs/gr-qc/9907019
@@ -43,18 +43,20 @@
 22. [src-068] Olum, K.D. "Superluminal travel requires negative energies." *PRL* 81, 3567 (1998).
    - DOI: https://doi.org/10.1103/PhysRevLett.81.3567
 
+23. [src-074] Barzegar, H., Buchert, T. & Vigneron, Q. "General formalism, classification, and demystification of the current warp-drive spacetimes." [arXiv:2602.16495v1](https://arxiv.org/abs/2602.16495v1) (2026), pp. 21, 27.
+
 ## Data Points Referenced
 
 | ID | Metric | Value | Source |
 |----|--------|-------|--------|
-| s03-001 | Pfenning-Ford example wall bound | ~1.6 × 10⁻³³ m for $v_b\sim c$; model-dependent | src-002 |
+| s03-001 | Linear wall upper scale at unit speed | ~1.2 × 10⁻³³ m from Eq. (22), ~1.6 × 10⁻³³ m with Eq. (23) rounding | src-002 |
 | s03-002 | Ideal parallel-plate Casimir energy density | −4.33375 J/m³ at 100 nm | src-014; experiment context src-015 |
-| s03-003 | Pfenning-Ford 100 m example | $E/c^2\sim-6.2\times10^{62}\,v_b$ kg ($v_b$ in units of $c$) | src-002 |
+| s03-003 | Signed bound at unit speed for 100 m radius | −9.5 × 10⁶² kg from Eqs. (22), (28). Eq. (29) quotes −6.2 × 10⁶² kg | src-002 |
 | s03-004 | Universal Casimir-to-warp density gap | Not defined; geometries and dimensions are unmatched | Assessment |
 
 ## Notes
 
-- The Santiago–Schuster–Visser (2022) rebuttal of Lentz (2021) and Fell–Heisenberg (2021) is significant: it showed that checking energy conditions only for co-moving Eulerian observers is insufficient.
-- Bobrick & Martire construct a continuous family of material-shell metrics; their Earth-mass/10 m example is not a universal lower bound and the shell still requires propulsion.
+- Santiago, Schuster and Visser address nontrivial Natário-class flows. Fell and Heisenberg themselves report local WEC violations in [§3.2 of v4](https://arxiv.org/pdf/2104.06488v4#page=14).
+- Bobrick and Martire use an Earth mass as an example. Santiago et al., Appendix A, contest the spherical model under its assumed fluid and boundary conditions.
 - A generic Alcubierre metric does not provide an impermeable matter boundary. Matter interaction and apparent morphology require explicit particle/null-geodesic calculations.
 - The ER=EPR conjecture remains unproven and provides no pathway to macroscopic traversable wormholes.

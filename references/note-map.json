@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "last_updated": "2026-11-07",
-    "description": "Maps canonical Markdown note IDs to bibliography-backed src IDs and auxiliary source identifiers.",
+    "last_updated": "2026-12-14",
+    "description": "Maps current note IDs to bibliography and auxiliary records. Retired auxiliary IDs remain for the draft comparison in Appendix G.",
     "total_notes": 138,
     "total_key_judgments": 12,
-    "total_auxiliary_sources": 46
+    "total_auxiliary_sources": 49
   },
   "auxiliary_sources": {
     "nyt-aatip-2017": {
@@ -14,8 +14,8 @@
     },
     "dird-index": {
       "type": "index",
-      "title": "AATIP DIRD Master List",
-      "url": "https://irp.fas.org/dia/aatip-list.pdf"
+      "title": "DIA letter to Congress, 9 January 2018, attachment list (FOIA-0033-2019)",
+      "url": "https://documents.theblackvault.com/documents/dia/dia-aatip-reports.pdf"
     },
     "dird-collection": {
       "type": "archive",
@@ -24,65 +24,70 @@
     },
     "nasa-ochmo-tb-024": {
       "type": "technical_brief",
-      "title": "NASA OCHMO Technical Brief OCHMO-TB-024: Acceleration"
+      "title": "NASA OCHMO Technical Brief OCHMO-TB-024: Acceleration",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/07/acceleration-technical-brief-ochmo.pdf#page=11"
     },
     "human-acceleration-literature": {
-      "type": "background",
-      "title": "Human acceleration tolerance and crash survivability literature"
+      "type": "reference",
+      "title": "Lawrence et al., NASA/TM-2008-215198, pp. 5–6, summary of Stapp and Taylor (1964)",
+      "url": "https://ntrs.nasa.gov/api/citations/20080018587/downloads/20080018587.pdf#page=9"
     },
     "hibex-program-records": {
       "type": "program_record",
-      "title": "US Army HIBEX interceptor program acceleration records"
+      "title": "Withdrawn structural comparison"
     },
     "standard-atmosphere": {
       "type": "reference",
-      "title": "Standard atmosphere reference values for sea-level speed of sound"
+      "title": "OpenStax, University Physics Vol. 1, §17.2, discussion following Table 17.1 and air example",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound"
     },
     "nasa-shuttle-thermal-data": {
-      "type": "technical_reference",
-      "title": "NASA Space Shuttle reentry thermal protection data"
+      "type": "reference",
+      "title": "NASA Kennedy Space Center, FS-2000-06-29-KSC, p. 1, opening paragraph",
+      "url": "https://www3.nasa.gov/centers/kennedy/pdf/91372main_tps.pdf"
     },
     "reentry-plasma-literature": {
-      "type": "background",
-      "title": "Atmospheric reentry plasma sheath and hypersonic EM signature literature"
+      "type": "reference",
+      "title": "NASA, 5 Years Ago: Orion Flies its First Mission, discussion of Entry Interface",
+      "url": "https://www.nasa.gov/history/5-years-ago-orion-flies-its-first-mission/"
     },
     "dod-stealth-program-records": {
       "type": "program_record",
-      "title": "DoD and open-source records on F-117 radar cross-section performance"
-    },
-    "microwave-cloaking-literature": {
-      "type": "background",
-      "title": "Microwave-frequency metamaterial cloaking demonstration literature"
+      "title": "Withdrawn visibility comparison"
     },
     "fluid-dynamics-constants": {
       "type": "reference",
-      "title": "Standard fluid density and dynamic pressure reference values"
+      "title": "NASA Glenn, Density Effects, definition of dynamic pressure",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/density-effects/"
     },
     "supercavitation-literature": {
-      "type": "background",
-      "title": "Supercavitation hydrodynamics literature"
+      "type": "reference",
+      "title": "McGehee and Johnson, NASA Memorandum 5-9-59L, summary and PDF p. 11",
+      "url": "https://ntrs.nasa.gov/api/citations/19980228054/downloads/19980228054.pdf#page=11"
     },
     "russian-shkval-spec": {
       "type": "program_record",
-      "title": "Publicly reported VA-111 Shkval performance specifications"
+      "title": "Withdrawn underwater comparison"
     },
     "standard-thermochemistry-and-nuclear-data": {
       "type": "reference",
-      "title": "Standard thermochemistry and nuclear reaction energy reference data"
+      "title": "NIST Chemistry WebBook, Water, molecular weight and gas-phase formation enthalpy",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?Name=water&cTC=on&cTG=on"
     },
     "fusion-plasma-physics": {
-      "type": "background",
-      "title": "Fusion plasma physics and Lawson criterion literature"
+      "type": "reference",
+      "title": "Wurzel and Hsu, Eq. (16) and Tables II and III, pp. 8, 9 and 11",
+      "url": "https://arxiv.org/pdf/2105.10954#page=8"
     },
     "nif-ignition": {
       "type": "lab_release",
-      "title": "National Ignition Facility Achieves Fusion Ignition",
-      "url": "https://www.llnl.gov/news/national-ignition-facility-achieves-fusion-ignition"
+      "title": "Lawrence Livermore National Laboratory achieves fusion ignition",
+      "url": "https://www.llnl.gov/article/49306/national-ignition-facility-achieves-fusion-ignition"
     },
     "iter": {
       "type": "program_site",
       "title": "ITER Organization official project information",
-      "url": "https://www.iter.org/"
+      "url": "https://www.iter.org/sites/default/files/media/2026-01/vol.1_ch.04_role_and_distinctive_feature_dv4qgd_v2_0.pdf#page=21"
     },
     "cfs-sparc": {
       "type": "program_site",
@@ -90,36 +95,34 @@
       "url": "https://www.cfs.energy/"
     },
     "candu-reactor-data": {
-      "type": "industry_reference",
-      "title": "CANDU reactor tritium production and handling data"
+      "type": "reference",
+      "title": "Canadian Nuclear Safety Commission, INFO-0766, §1.1",
+      "url": "https://www.cnsc-ccsn.gc.ca/eng/nuclear-safety-security/science-research-health/health/tritium/standards-and-guidelines-for-tritium-in-drinking-water/"
     },
     "oceanographic-deuterium-data": {
       "type": "reference",
-      "title": "Oceanographic deuterium abundance reference data"
+      "title": "ITER FAQ, Will fusion run out of fuel?",
+      "url": "https://www.iter.org/faqs"
     },
     "heavy-water-production": {
-      "type": "industry_reference",
-      "title": "Industrial heavy-water production references"
+      "type": "reference",
+      "title": "DP-400, History of Heavy Water Manufacture, PDF p. 14",
+      "url": "https://digital.library.unt.edu/ark%3A/67531/metadc1020123/m2/1/high_res_d/4229686.pdf#page=14"
     },
     "heavy-water-history": {
-      "type": "historical_reference",
-      "title": "Historical references on heavy water in the Manhattan Project and Norwegian sabotage operations"
+      "type": "reference",
+      "title": "US Department of Energy, Linking Legacies, Appendix B, PDF p. 157",
+      "url": "https://www.energy.gov/sites/prod/files/2014/03/f8/Linking_Legacies.pdf#page=157"
     },
     "hero-aeolipile-history": {
-      "type": "historical_reference",
-      "title": "Historical references on Hero of Alexandria's aeolipile"
+      "type": "reference",
+      "title": "Hero of Alexandria, Pneumatics, English translation, §50 and Fig. 50",
+      "url": "https://www.gutenberg.org/files/77400/77400-h/77400-h.htm"
     },
     "thz-sensor-literature": {
-      "type": "background",
-      "title": "Terahertz generation, detection, and sensor gap literature"
-    },
-    "emp-effects-literature": {
-      "type": "background",
-      "title": "Electromagnetic pulse and high-power microwave effects literature"
-    },
-    "champ-program": {
-      "type": "program_record",
-      "title": "Counter-electronics High Power Microwave Advanced Missile Project (CHAMP)"
+      "type": "reference",
+      "title": "Neu and Schmuttenmaer (2018), J. Appl. Phys. 124, 231101, §§I and V",
+      "url": "https://thz.yale.edu/sites/default/files/tutorial.pdf"
     },
     "takakura-cnt-2019": {
       "type": "peer_reviewed_aux",
@@ -127,49 +130,55 @@
       "url": "https://doi.org/10.1038/s41467-019-10959-7"
     },
     "materials-strength-theory": {
-      "type": "background",
-      "title": "Theoretical materials-strength limit literature (ultimate strength ~E/10)"
-    },
-    "betterton-kroll-process": {
-      "type": "background",
-      "title": "Betterton–Kroll debismuthizing process (Kroll, 1920s; Betterton, 1930s)"
+      "type": "reference",
+      "title": "Nie et al. (2019), Approaching diamond’s theoretical elasticity and strength limits, Introduction, first paragraph and stress–strain discussion",
+      "url": "https://www.nature.com/articles/s41467-019-13378-w"
     },
     "qcd-reference": {
-      "type": "background",
-      "title": "Quantum chromodynamics reference literature"
+      "type": "reference",
+      "title": "Particle Data Group (2024), Quantum Chromodynamics, §§9.1–9.1.1, Eq. (9.25), PDF pp. 1–3 and 39",
+      "url": "https://pdg.lbl.gov/2024/reviews/rpp2024-rev-qcd.pdf#page=39"
     },
     "qgp-collider-literature": {
-      "type": "background",
-      "title": "RHIC/LHC quark-gluon plasma experimental literature"
+      "type": "reference",
+      "title": "CERN, ATLAS observes top quarks in lead–lead collisions (15 Nov 2024), paragraph on QGP lifetime",
+      "url": "https://home.cern/atlas-observes-top-quarks-lead-lead-collisions/"
     },
     "semiconductor-history": {
-      "type": "historical_reference",
-      "title": "Historical references on semiconductor theory, transistor, and integrated circuit development"
+      "type": "reference",
+      "title": "Bardeen, Semiconductor research leading to the point contact transistor (1956 Nobel Lecture), PDF p. 1",
+      "url": "https://www.nobelprize.org/uploads/2018/06/bardeen-lecture.pdf"
     },
     "hts-history": {
-      "type": "historical_reference",
-      "title": "Historical references on superconductivity, high-temperature superconductors, and HTS magnets"
+      "type": "reference",
+      "title": "Bednorz and Müller, Perovskite-type oxides (1987 Nobel Lecture), PDF pp. 1 and 9–10, Fig. 1.5",
+      "url": "https://www.nobelprize.org/uploads/2018/06/bednorz-muller-lecture.pdf"
     },
     "shalaev-optical-metamaterials-2007": {
       "type": "peer_reviewed_aux",
       "title": "Optical negative-index metamaterials",
-      "authors": ["Vladimir M. Shalaev"],
+      "authors": [
+        "Vladimir M. Shalaev"
+      ],
       "date": "2007",
       "url": "https://doi.org/10.1038/nphoton.2006.49",
       "doi": "10.1038/nphoton.2006.49"
     },
     "analog-gravity-literature": {
-      "type": "background",
-      "title": "Analog gravity and metamaterial curved-spacetime simulation literature"
+      "type": "reference",
+      "title": "Barceló, Liberati and Visser, Analogue gravity, arXiv v4 (2024), PDF pp. 10–11, 125",
+      "url": "https://arxiv.org/pdf/gr-qc/0505065v4#page=125"
     },
     "abduction-schema-corpus-2026": {
       "type": "research_note",
-      "title": "Primary-source-weighted synthesis of recurring abduction and craft descriptors (user-supplied corpus, 2026-03-27)"
+      "title": "Unpublished author notes on reported motifs, March 2026"
     },
     "weinberg-1989": {
       "type": "peer_reviewed_aux",
       "title": "The cosmological constant problem",
-      "authors": ["S. Weinberg"],
+      "authors": [
+        "S. Weinberg"
+      ],
       "date": "1989",
       "url": "https://doi.org/10.1103/RevModPhys.61.1",
       "doi": "10.1103/RevModPhys.61.1"
@@ -177,7 +186,9 @@
     "icnirp-2020-rf": {
       "type": "guideline",
       "title": "ICNIRP guidelines for limiting exposure to electromagnetic fields (100 kHz to 300 GHz)",
-      "authors": ["International Commission on Non-Ionizing Radiation Protection"],
+      "authors": [
+        "International Commission on Non-Ionizing Radiation Protection"
+      ],
       "date": "2020",
       "url": "https://doi.org/10.1097/HP.0000000000001210",
       "doi": "10.1097/HP.0000000000001210"
@@ -185,7 +196,9 @@
     "icnirp-2010-lf": {
       "type": "guideline",
       "title": "ICNIRP guidelines for limiting exposure to time-varying electric and magnetic fields (1 Hz to 100 kHz)",
-      "authors": ["International Commission on Non-Ionizing Radiation Protection"],
+      "authors": [
+        "International Commission on Non-Ionizing Radiation Protection"
+      ],
       "date": "2010",
       "url": "https://doi.org/10.1097/HP.0b013e3181f06c86",
       "doi": "10.1097/HP.0b013e3181f06c86"
@@ -193,7 +206,13 @@
     "valentine-optical-cloak-2009": {
       "type": "peer_reviewed_aux",
       "title": "An optical cloak made of dielectrics",
-      "authors": ["J. Valentine", "J. Li", "T. Zentgraf", "G. Bartal", "X. Zhang"],
+      "authors": [
+        "J. Valentine",
+        "J. Li",
+        "T. Zentgraf",
+        "G. Bartal",
+        "X. Zhang"
+      ],
       "date": "2009",
       "url": "https://doi.org/10.1038/nmat2461",
       "doi": "10.1038/nmat2461"
@@ -201,7 +220,13 @@
     "ergin-optical-cloak-2010": {
       "type": "peer_reviewed_aux",
       "title": "Three-dimensional invisibility cloak at optical wavelengths",
-      "authors": ["T. Ergin", "N. Stenger", "P. Brenner", "J. B. Pendry", "M. Wegener"],
+      "authors": [
+        "T. Ergin",
+        "N. Stenger",
+        "P. Brenner",
+        "J. B. Pendry",
+        "M. Wegener"
+      ],
       "date": "2010",
       "url": "https://doi.org/10.1126/science.1186351",
       "doi": "10.1126/science.1186351"
@@ -209,7 +234,9 @@
     "orowan-1949": {
       "type": "peer_reviewed_aux",
       "title": "Fracture and strength of solids",
-      "authors": ["E. Orowan"],
+      "authors": [
+        "E. Orowan"
+      ],
       "date": "1949",
       "url": "https://doi.org/10.1088/0034-4885/12/1/309",
       "doi": "10.1088/0034-4885/12/1/309"
@@ -217,7 +244,13 @@
     "aoki-2006": {
       "type": "peer_reviewed_aux",
       "title": "The order of the quantum chromodynamics transition predicted by the standard model of particle physics",
-      "authors": ["Y. Aoki", "G. Endrődi", "Z. Fodor", "S. D. Katz", "K. K. Szabó"],
+      "authors": [
+        "Y. Aoki",
+        "G. Endrődi",
+        "Z. Fodor",
+        "S. D. Katz",
+        "K. K. Szabó"
+      ],
       "date": "2006",
       "url": "https://doi.org/10.1038/nature05120",
       "doi": "10.1038/nature05120"
@@ -225,15 +258,54 @@
     "bazavov-2019": {
       "type": "peer_reviewed_aux",
       "title": "Chiral crossover in QCD at zero and non-zero chemical potentials",
-      "authors": ["A. Bazavov", "HotQCD Collaboration"],
+      "authors": [
+        "A. Bazavov",
+        "HotQCD Collaboration"
+      ],
       "date": "2019",
       "url": "https://doi.org/10.1016/j.physletb.2019.05.013",
       "doi": "10.1016/j.physletb.2019.05.013"
     },
     "aaro-ornl-supplement-2024": {
       "type": "government_aux",
-      "title": "Supplement to Oak Ridge National Laboratory's Analysis of a Metallic Specimen (AARO, July 2024; Black Vault mirror)",
+      "title": "AARO supplement to the ORNL analysis of a metallic specimen, July 2024",
       "url": "https://documents2.theblackvault.com/documents/dod/AAROs_Supplement_to_ORNLs_Analysis_of_a_Metallic_Specimen.pdf"
+    },
+    "taylor-cnt-fibre-2021": {
+      "type": "journal_letter",
+      "title": "Improved properties, increased production, and the path to broad adoption of carbon nanotube fibers",
+      "url": "https://doi.org/10.1016/j.carbon.2020.07.058",
+      "doi": "10.1016/j.carbon.2020.07.058"
+    },
+    "dird-13-title": {
+      "type": "title_page",
+      "title": "DIA-08-1004-001, alternate copy, PDF page 2",
+      "url": "https://documents.theblackvault.com/documents/Warp_Drive_Dark_Energy_1525479960070_41686974_ver1.0.pdf"
+    },
+    "dird-foia-response": {
+      "type": "letter",
+      "title": "DIA response to FOIA-00159-2018, 25 March 2022",
+      "url": "https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/FOIA%2000159-2018.pdf"
+    },
+    "iaea-dt-q": {
+      "type": "reference",
+      "title": "IAEA Technical Reports Series 357, D-T reaction Q-value",
+      "url": "https://nds.iaea.org/records/a8fmf-nx198/files/technical-reports-series-357.pdf?download=1#page=59"
+    },
+    "nist-hydrogen": {
+      "type": "reference",
+      "title": "NIST isotopic masses of hydrogen",
+      "url": "https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=1"
+    },
+    "nif-power": {
+      "type": "lab_site",
+      "title": "LLNL Power Conditioning System",
+      "url": "https://lmf.llnl.gov/about/how-nif-works/power-conditioning-system"
+    },
+    "elizondo-five-2019": {
+      "type": "interview",
+      "title": "HISTORY, Unidentified: The 5 Observables (2019)",
+      "url": "https://www.youtube.com/watch?v=sstBSuXIW0I"
     }
   },
   "notes": {
@@ -270,7 +342,8 @@
     "ref-014": {
       "section": "s01",
       "src_ids": [
-        "src-033"
+        "src-033",
+        "src-032"
       ],
       "auxiliary_ids": []
     },
@@ -286,7 +359,8 @@
         "src-039"
       ],
       "auxiliary_ids": [
-        "dird-index"
+        "dird-index",
+        "dird-13-title"
       ]
     },
     "ref-016": {
@@ -294,13 +368,23 @@
       "src_ids": [],
       "auxiliary_ids": [
         "dird-collection",
-        "dird-index"
+        "dird-index",
+        "dird-foia-response"
       ]
     },
     "ref-017": {
       "section": "s02",
       "src_ids": [
         "src-054"
+      ],
+      "auxiliary_ids": [
+        "elizondo-five-2019"
+      ]
+    },
+    "ref-018": {
+      "section": "s02",
+      "src_ids": [
+        "src-055"
       ],
       "auxiliary_ids": []
     },
@@ -312,15 +396,6 @@
       "auxiliary_ids": []
     },
     "ref-018b": {
-      "section": "s02",
-      "src_ids": [
-        "src-055"
-      ],
-      "auxiliary_ids": [
-        "hibex-program-records"
-      ]
-    },
-    "ref-018": {
       "section": "s02",
       "src_ids": [
         "src-055"
@@ -341,12 +416,12 @@
         "human-acceleration-literature"
       ]
     },
-    "ref-021": {
+    "ref-020a": {
       "section": "s02",
-      "src_ids": [],
-      "auxiliary_ids": [
-        "hibex-program-records"
-      ]
+      "src_ids": [
+        "src-072"
+      ],
+      "auxiliary_ids": []
     },
     "ref-022": {
       "section": "s02",
@@ -382,7 +457,6 @@
     "ref-026": {
       "section": "s02",
       "src_ids": [
-        "src-013",
         "src-048",
         "src-049",
         "src-055"
@@ -426,13 +500,6 @@
         "reentry-plasma-literature"
       ]
     },
-    "ref-032": {
-      "section": "s02",
-      "src_ids": [],
-      "auxiliary_ids": [
-        "dod-stealth-program-records"
-      ]
-    },
     "ref-033": {
       "section": "s02",
       "src_ids": [
@@ -443,17 +510,15 @@
     "ref-034": {
       "section": "s02",
       "src_ids": [
-        "src-026"
+        "src-069"
       ],
-      "auxiliary_ids": [
-        "microwave-cloaking-literature"
-      ]
+      "auxiliary_ids": []
     },
     "ref-035": {
       "section": "s02",
       "src_ids": [
         "src-010",
-        "src-048"
+        "src-049"
       ],
       "auxiliary_ids": []
     },
@@ -476,15 +541,15 @@
     "ref-038": {
       "section": "s02",
       "src_ids": [
-        "src-010"
+        "src-010",
+        "src-011"
       ],
       "auxiliary_ids": []
     },
     "ref-039": {
       "section": "s02",
       "src_ids": [
-        "src-010",
-        "src-048"
+        "src-049"
       ],
       "auxiliary_ids": []
     },
@@ -508,13 +573,6 @@
       "src_ids": [],
       "auxiliary_ids": [
         "supercavitation-literature"
-      ]
-    },
-    "ref-043": {
-      "section": "s02",
-      "src_ids": [],
-      "auxiliary_ids": [
-        "russian-shkval-spec"
       ]
     },
     "ref-044": {
@@ -558,10 +616,14 @@
       "section": "s02",
       "src_ids": [
         "src-001",
-        "src-050",
-        "src-056",
-        "src-057",
-        "src-058"
+        "src-050"
+      ],
+      "auxiliary_ids": []
+    },
+    "ref-045e": {
+      "section": "s02",
+      "src_ids": [
+        "src-073"
       ],
       "auxiliary_ids": []
     },
@@ -656,6 +718,13 @@
       "section": "s03",
       "src_ids": [
         "src-062"
+      ],
+      "auxiliary_ids": []
+    },
+    "ref-055b": {
+      "section": "s03",
+      "src_ids": [
+        "src-074"
       ],
       "auxiliary_ids": []
     },
@@ -760,8 +829,7 @@
       "section": "s03",
       "src_ids": [
         "src-008",
-        "src-009",
-        "src-051"
+        "src-009"
       ],
       "auxiliary_ids": []
     },
@@ -778,19 +846,21 @@
     "ref-069": {
       "section": "s04",
       "src_ids": [
-        "src-039"
+        "src-047"
       ],
       "auxiliary_ids": [
-        "standard-thermochemistry-and-nuclear-data"
+        "standard-thermochemistry-and-nuclear-data",
+        "iaea-dt-q",
+        "nist-hydrogen"
       ]
     },
     "ref-070": {
       "section": "s04",
       "src_ids": [
-        "src-039"
+        "src-047"
       ],
       "auxiliary_ids": [
-        "standard-thermochemistry-and-nuclear-data"
+        "iaea-dt-q"
       ]
     },
     "ref-071": {
@@ -813,7 +883,7 @@
       "section": "s04",
       "src_ids": [],
       "auxiliary_ids": [
-        "nif-ignition"
+        "nif-power"
       ]
     },
     "ref-074": {
@@ -828,7 +898,8 @@
       "section": "s04",
       "src_ids": [],
       "auxiliary_ids": [
-        "candu-reactor-data"
+        "candu-reactor-data",
+        "standard-thermochemistry-and-nuclear-data"
       ]
     },
     "ref-076": {
@@ -836,9 +907,7 @@
       "src_ids": [
         "src-039"
       ],
-      "auxiliary_ids": [
-        "fusion-plasma-physics"
-      ]
+      "auxiliary_ids": []
     },
     "ref-077": {
       "section": "s04",
@@ -881,10 +950,7 @@
         "src-042",
         "src-047"
       ],
-      "auxiliary_ids": [
-        "iter",
-        "cfs-sparc"
-      ]
+      "auxiliary_ids": []
     },
     "ref-083": {
       "section": "s04",
@@ -893,10 +959,7 @@
         "src-047",
         "src-059"
       ],
-      "auxiliary_ids": [
-        "iter",
-        "cfs-sparc"
-      ]
+      "auxiliary_ids": []
     },
     "ref-084": {
       "section": "s04",
@@ -922,10 +985,7 @@
         "src-047",
         "src-059"
       ],
-      "auxiliary_ids": [
-        "iter",
-        "cfs-sparc"
-      ]
+      "auxiliary_ids": []
     },
     "ref-087": {
       "section": "s05",
@@ -938,7 +998,7 @@
       "section": "s05",
       "src_ids": [
         "src-016",
-        "src-053"
+        "src-017"
       ],
       "auxiliary_ids": []
     },
@@ -947,6 +1007,7 @@
       "src_ids": [
         "src-001",
         "src-016",
+        "src-017",
         "src-053"
       ],
       "auxiliary_ids": []
@@ -961,7 +1022,8 @@
     "ref-091": {
       "section": "s05",
       "src_ids": [
-        "src-020"
+        "src-020",
+        "src-055"
       ],
       "auxiliary_ids": []
     },
@@ -976,10 +1038,6 @@
     "ref-093": {
       "section": "s05",
       "src_ids": [
-        "src-001",
-        "src-018",
-        "src-019",
-        "src-053",
         "src-065"
       ],
       "auxiliary_ids": []
@@ -1021,9 +1079,7 @@
     },
     "ref-098": {
       "section": "s05",
-      "src_ids": [
-        "src-040"
-      ],
+      "src_ids": [],
       "auxiliary_ids": [
         "icnirp-2020-rf",
         "icnirp-2010-lf"
@@ -1040,41 +1096,40 @@
     "ref-100": {
       "section": "s05",
       "src_ids": [
-        "src-040"
+        "src-031"
       ],
-      "auxiliary_ids": [
-        "emp-effects-literature"
-      ]
+      "auxiliary_ids": []
     },
     "ref-101": {
       "section": "s05",
-      "src_ids": [],
-      "auxiliary_ids": [
-        "emp-effects-literature",
-        "champ-program"
-      ]
+      "src_ids": [
+        "src-031",
+        "src-040"
+      ],
+      "auxiliary_ids": []
     },
     "ref-102": {
       "section": "s05",
       "src_ids": [
         "src-016",
+        "src-017",
         "src-053"
       ],
-      "auxiliary_ids": [
-        "emp-effects-literature"
-      ]
+      "auxiliary_ids": []
     },
     "ref-103": {
       "section": "s06",
       "src_ids": [
-        "src-022"
+        "src-022",
+        "src-043"
       ],
       "auxiliary_ids": []
     },
     "ref-104": {
       "section": "s06",
       "src_ids": [
-        "src-023"
+        "src-023",
+        "src-024"
       ],
       "auxiliary_ids": []
     },
@@ -1095,9 +1150,6 @@
     "ref-107": {
       "section": "s06",
       "src_ids": [
-        "src-024",
-        "src-026",
-        "src-043",
         "src-069",
         "src-070"
       ],
@@ -1132,7 +1184,8 @@
       "section": "s06",
       "src_ids": [],
       "auxiliary_ids": [
-        "takakura-cnt-2019"
+        "takakura-cnt-2019",
+        "taylor-cnt-fibre-2021"
       ]
     },
     "ref-112": {
@@ -1150,7 +1203,6 @@
         "src-034"
       ],
       "auxiliary_ids": [
-        "betterton-kroll-process",
         "aaro-ornl-supplement-2024"
       ]
     },
@@ -1191,7 +1243,6 @@
     "ref-118": {
       "section": "s07",
       "src_ids": [
-        "src-001",
         "src-006"
       ],
       "auxiliary_ids": []
@@ -1223,7 +1274,8 @@
       "section": "s07",
       "src_ids": [
         "src-002",
-        "src-014"
+        "src-014",
+        "src-015"
       ],
       "auxiliary_ids": []
     },
@@ -1242,7 +1294,6 @@
     "ref-122": {
       "section": "s09",
       "src_ids": [
-        "src-013",
         "src-048",
         "src-049"
       ],
@@ -1319,18 +1370,14 @@
     },
     "ref-131": {
       "section": "s09",
-      "src_ids": [
-        "src-040",
-        "src-056",
-        "src-071"
-      ],
-      "auxiliary_ids": []
+      "src_ids": [],
+      "auxiliary_ids": [
+        "abduction-schema-corpus-2026"
+      ]
     },
     "ref-132": {
       "section": "s09",
-      "src_ids": [
-        "src-056"
-      ],
+      "src_ids": [],
       "auxiliary_ids": [
         "abduction-schema-corpus-2026"
       ]
@@ -1344,6 +1391,13 @@
       ],
       "auxiliary_ids": []
     },
+    "ref-133a": {
+      "section": "s09",
+      "src_ids": [
+        "src-075"
+      ],
+      "auxiliary_ids": []
+    },
     "ref-134": {
       "section": "s09",
       "src_ids": [
@@ -1352,27 +1406,13 @@
       ],
       "auxiliary_ids": []
     },
-    "ref-135": {
-      "section": "s09",
-      "src_ids": [
-        "src-040",
-        "src-056"
-      ],
-      "auxiliary_ids": [
-        "abduction-schema-corpus-2026"
-      ]
-    },
     "ref-136": {
       "section": "s09",
       "src_ids": [
-        "src-056",
         "src-060",
-        "src-061",
-        "src-062"
+        "src-061"
       ],
-      "auxiliary_ids": [
-        "abduction-schema-corpus-2026"
-      ]
+      "auxiliary_ids": []
     }
   },
   "key_judgments": {
@@ -1399,7 +1439,9 @@
     },
     "KJ-4": {
       "src_ids": [
-        "src-013"
+        "src-013",
+        "src-048",
+        "src-049"
       ],
       "auxiliary_ids": []
     },
@@ -1408,8 +1450,9 @@
         "src-059"
       ],
       "auxiliary_ids": [
-        "standard-thermochemistry-and-nuclear-data",
-        "nif-ignition"
+        "iaea-dt-q",
+        "nist-hydrogen",
+        "nif-power"
       ]
     },
     "KJ-6": {
@@ -1423,7 +1466,10 @@
         "src-032",
         "src-040"
       ],
-      "auxiliary_ids": []
+      "auxiliary_ids": [
+        "icnirp-2020-rf",
+        "icnirp-2010-lf"
+      ]
     },
     "KJ-8": {
       "src_ids": [
@@ -1446,8 +1492,7 @@
     "KJ-10a": {
       "src_ids": [
         "src-002",
-        "src-014",
-        "src-043"
+        "src-005"
       ],
       "auxiliary_ids": [
         "iter",

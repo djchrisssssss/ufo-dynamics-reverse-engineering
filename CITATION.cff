@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: dataset
 title: "Reverse Engineering the Dynamics of UFO: A Physics-Based Assessment of Unidentified Aerial Phenomena"
-message: "If you reference this work, please cite it using the metadata from this file."
+message: "Unreleased working manuscript. Cite the exact Git commit alongside the series DOI."
 authors:
   - family-names: "Lai"
     given-names: "Kris"
@@ -12,8 +12,6 @@ authors:
     given-names: "Andrei"
     email: "a@aomilabs.com"
     affiliation: "Aomi Labs"
-date-released: "2026-06-13"
-version: "1.2.7"
 license: CC-BY-4.0
 doi: "10.5281/zenodo.19138270"
 identifiers:
@@ -44,7 +42,7 @@ abstract: >-
   A source-critical physics assessment of reported UFO/UAP flight characteristics,
   comparing the public evidence behind the Five Observables with candidate
   mechanisms including Alcubierre warp metrics, nuclear fusion, quantum-field
-  effects, and metamaterials. No reported UAP behavior is directly excluded by a
+  effects, and metamaterials. In our assessment, no reported UAP behavior examined here is directly excluded by a
   known conservation law or no-go theorem; that is a statement of physical
   admissibility, not of occurrence or feasibility. Public data do not presently
   establish the extreme kinematics used in many propulsion arguments, and

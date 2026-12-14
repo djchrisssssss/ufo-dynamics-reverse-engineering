@@ -1,7 +1,7 @@
 {
   "section": "s06",
   "title": "Advanced Materials and Structural Analysis",
-  "last_updated": "2026-11-07",
+  "last_updated": "2026-12-14",
   "data_note": "Materials data from peer-reviewed literature and official sources. QCD and electromagnetic couplings are scale-dependent parameters in different theories and must not be interpreted as a ratio of chemical-bond or macroscopic tensile strengths.",
   "statistics": [
     {
@@ -9,22 +9,26 @@
       "metric": "Carbon nanotube theoretical tensile strength",
       "value": "100–200",
       "unit": "GPa",
-      "date": "established",
+      "date": null,
       "source": {
         "name": "Takakura, A. et al. Strength of carbon nanotubes depends on their chemical structures. Nature Communications 10, 3040 (2019) — cites the 100–200 GPa theoretical range",
         "url": "https://doi.org/10.1038/s41467-019-10959-7",
         "doi": "10.1038/s41467-019-10959-7",
-        "accessed": "2026-11-07"
+        "accessed": "2026-12-14"
       },
-      "context": "Range depends on chirality, diameter, and defect density of individual nanotubes.",
+      "context": "Predicted intrinsic strength of ideal single-walled tubes.",
       "confidence": "high",
       "verification_status": "theoretical",
+      "source_cross_checked": true,
+      "source_support": "supported",
+      "calculation_status": "source_checked",
+      "withdrawn": false,
       "verified": true,
-      "verification_note": "Theoretical limit; individual tube measurements approach this range"
+      "verification_note": "The authors cite 100–200 GPa as a theoretical range for ideal single-walled tubes. At a reference modulus of 1 TPa, these stresses are 0.10–0.20 times the modulus. This comparison gives no fracture strain. We did not rerun the underlying atomistic models."
     },
     {
       "id": "s06-002",
-      "metric": "Carbon nanotube experimental tensile strength",
+      "metric": "Tensile strength of centimetre-long carbon nanotube bundles",
       "value": 80,
       "unit": "GPa",
       "date": "2018",
@@ -32,49 +36,61 @@
         "name": "Bai, Y. et al. Nature Nanotechnology 13, 589 (2018)",
         "url": "https://doi.org/10.1038/s41565-018-0141-z",
         "doi": "10.1038/s41565-018-0141-z",
-        "accessed": "2026-03-20"
+        "accessed": "2026-12-14"
       },
-      "context": "Achieved in centimetre-long CNT bundles (wall-area basis; 43 GPa engineering). Highest reported for multi-tube bundles; individual MWCNT shells have reached ~100 GPa (Peng et al. 2008).",
+      "context": "Bai et al. report 80 GPa for the bundle, corresponding to 43 GPa engineering tensile strength.",
       "confidence": "high",
       "verification_status": "verified",
+      "source_cross_checked": true,
+      "source_support": "supported",
+      "calculation_status": "source_checked",
+      "withdrawn": false,
       "verified": true,
-      "verification_note": "Peer-reviewed publication in Nature Nanotechnology"
+      "verification_note": "The abstract reports about 80 GPa by wall area and 43 GPa by engineering area. For the treated seven-tube bundle at 10.99% strain, 1247.9 nN / 15.8005 nm² = 78.98 GPa. The second printed area needs the packing correction, giving 1247.9 × 0.9069 / 26.2480 = 43.12 GPa. This is a pre-peak point. Peak tension is 1389.9 nN at 12.58%. One loading trace cannot recover the abstract values by averaging."
     },
     {
       "id": "s06-003",
-      "metric": "Carbon nanotube Young's modulus",
+      "metric": "Illustrative secant modulus of a single-walled carbon nanotube",
       "value": 1.0,
       "unit": "TPa",
-      "date": "established",
+      "date": null,
       "source": {
         "name": "Takakura, A. et al. Strength of carbon nanotubes depends on their chemical structures. Nature Communications 10, 3040 (2019)",
         "url": "https://doi.org/10.1038/s41467-019-10959-7",
         "doi": "10.1038/s41467-019-10959-7",
-        "accessed": "2026-11-07"
+        "accessed": "2026-12-14"
       },
-      "context": "Among the stiffest known materials. The ideal-strength estimate of order E/10 gives ~100 GPa; this is an order-of-magnitude estimate, not a strict upper bound.",
-      "confidence": "high",
-      "verification_status": "verified",
+      "context": "Approximate slope from the origin to the rounded fracture point with no grip slip. The authors separately fit a Young’s modulus of 1.05 ± 0.08 TPa.",
+      "confidence": "moderate",
+      "verification_status": "assessed",
+      "source_cross_checked": true,
+      "source_support": "supported",
+      "calculation_status": "recomputed",
+      "withdrawn": false,
       "verified": true,
-      "verification_note": "Widely reproduced across multiple independent measurements"
+      "verification_note": "Assume zero initial stress and no slip at the grips. The rounded fracture point gives a secant modulus of 50 GPa / 0.05 = 1000 GPa = 1.0 TPa. The authors fitted 1.05 ± 0.08 TPa for the (15,8) tube. We did not refit the curve."
     },
     {
       "id": "s06-004",
-      "metric": "Carbon nanotube specific strength",
-      "value": 48000,
+      "metric": "Illustrative outer-wall specific strength at an assumed wall density",
+      "value": 29000,
       "unit": "kN·m/kg",
-      "date": "established",
+      "date": null,
       "source": {
-        "name": "Derived: 63 GPa (Yu et al., Science 287, 637, 2000) ÷ ~1,300 kg/m³; convention-dependent",
-        "url": "https://doi.org/10.1126/science.287.5453.637",
+        "name": "Yu et al. (2000), Science 287, pp. 638–639, Table 1 and text on the outermost shell",
+        "url": "https://utw10193.utweb.utexas.edu/Archive/RuoffsPDFs/85.pdf#page=2",
         "doi": "10.1126/science.287.5453.637",
-        "accessed": "2026-11-07"
+        "accessed": "2026-12-14"
       },
-      "context": "Of order 10^4 kN·m/kg and convention-dependent: ~48,000 kN·m/kg for 63 GPa at a bulk density of ~1,300 kg/m³, or ~36,000 kN·m/kg for 80 GPa on a wall cross-section of graphitic density (~2,200 kg/m³); roughly 200–300× high-carbon steel (~154 kN·m/kg).",
+      "context": "The high end of the measured outer-wall range (63 GPa) divided by an assumed wall density of 2200 kg/m³ gives about 29,000 kN·m/kg. This example does not estimate the strength per unit mass of a whole tube or fibre.",
       "confidence": "high",
-      "verification_status": "verified",
+      "verification_status": "assessed",
+      "source_cross_checked": true,
+      "source_support": "partial",
+      "calculation_status": "recomputed",
+      "withdrawn": false,
       "verified": true,
-      "verification_note": "Calculated from a measured tensile strength and an assumed density; the result depends on the strength cross-section and density convention."
+      "verification_note": "Assign the load and mass to the outer wall alone. Using area πDt, 1340 nN / (π × 20 nm × 0.34 nm) = 62.73 GPa, reported as 63 GPa. Assume wall density 2200 kg/m³. Then 63 × 10⁹ / 2200 / 1000 = 28,636 kN·m/kg, about 29,000. Yu supplies the stress. The density assumption and exclusion of inner walls limit this illustration to the outer wall."
     },
     {
       "id": "s06-005",
@@ -86,13 +102,17 @@
         "name": "Lee, C. et al. Science 321, 385 (2008)",
         "url": "https://doi.org/10.1126/science.1157996",
         "doi": "10.1126/science.1157996",
-        "accessed": "2026-03-20"
+        "accessed": "2026-12-14"
       },
-      "context": "Measured by AFM nanoindentation of suspended monolayer graphene membranes.",
+      "context": "Intrinsic breaking strength of suspended monolayer graphene inferred from nanoindentation.",
       "confidence": "high",
       "verification_status": "verified",
+      "source_cross_checked": true,
+      "source_support": "supported",
+      "calculation_status": "recomputed",
+      "withdrawn": false,
       "verified": true,
-      "verification_note": "Peer-reviewed in Science; widely reproduced"
+      "verification_note": "Use the nominal graphite spacing of 0.335 nm. The monolayer breaking force per width gives 42 N/m / (0.335 × 10⁻⁹ m) = 125.37 GPa, about 130 GPa to two significant figures. This converts the published indentation result to an equivalent stress."
     },
     {
       "id": "s06-006",
@@ -104,49 +124,61 @@
         "name": "Lee, C. et al. Science 321, 385 (2008)",
         "url": "https://doi.org/10.1126/science.1157996",
         "doi": "10.1126/science.1157996",
-        "accessed": "2026-03-20"
+        "accessed": "2026-12-14"
       },
-      "context": "Stiffest known 2D material. Consistent with CNT measurements (same sp² carbon bonding).",
+      "context": "Equivalent Young's modulus of monolayer graphene using the layer spacing in graphite as a nominal thickness.",
       "confidence": "high",
       "verification_status": "verified",
+      "source_cross_checked": true,
+      "source_support": "supported",
+      "calculation_status": "recomputed",
+      "withdrawn": false,
       "verified": true,
-      "verification_note": "Peer-reviewed in Science"
+      "verification_note": "Divide the in-plane stiffness by the same nominal thickness. 340 N/m / (0.335 × 10⁻⁹ m) = 1.015 TPa, about 1.0 TPa for the monolayer. This conversion uses the published stiffness without refitting the indentation data."
     },
     {
       "id": "s06-007",
-      "metric": "Ideal (theoretical) strength of a defect-free crystal (order-of-magnitude estimate)",
+      "metric": "Theoretical tensile-strength scale for crystals",
       "value": "~E/10",
       "unit": "relationship to Young's modulus",
-      "date": "established",
+      "date": null,
       "source": {
-        "name": "Orowan, E. Fracture and strength of solids. Rep. Prog. Phys. 12, 185 (1949) — ideal cohesive strength ~E/10; cf. Frenkel, Z. Phys. 37, 572 (1926) for ideal shear strength ~G/2π",
-        "url": "https://doi.org/10.1088/0034-4885/12/1/309",
-        "doi": "10.1088/0034-4885/12/1/309",
-        "accessed": "2026-11-07"
+        "name": "Nie et al. Approaching diamond’s theoretical elasticity and strength limits (2019)",
+        "url": "https://www.nature.com/articles/s41467-019-13378-w",
+        "doi": "10.1038/s41467-019-13378-w",
+        "accessed": "2026-12-14"
       },
-      "context": "An order-of-magnitude estimate set by interatomic bonding, not a strict upper bound. For sp² carbon (E ~ 1 TPa) it gives ~100 GPa, comparable to the measured intrinsic strength of defect-free graphene (~130 GPa ≈ E/8).",
-      "confidence": "high",
-      "verification_status": "verified",
+      "context": "A rough tensile-strength scale. In the same paper, first-principles calculations for diamond depend on the loading direction.",
+      "confidence": "moderate",
+      "verification_status": "theoretical",
+      "source_cross_checked": true,
+      "source_support": "supported",
+      "calculation_status": "source_checked",
+      "withdrawn": false,
       "verified": true,
-      "verification_note": "Classical order-of-magnitude estimate; graphene's measured ~E/8 shows that E/10 is not a strict limit. The previous source DOI (10.1007/BF01349680) resolved to an unrelated 1921 paper."
+      "verification_note": "The authors give E/10 as an order-of-magnitude estimate for ideal crystals. With E = 1 TPa, E/10 = 100 GPa. The example uses the published coefficient. It neither derives that coefficient nor accounts for loading direction or defects."
     },
     {
       "id": "s06-008",
-      "metric": "Macroscale CNT fiber tensile strength",
-      "value": "few",
+      "metric": "Nominal Weibull tensile strength of a solution-spun carbon nanotube fibre",
+      "value": 4.2,
       "unit": "GPa",
-      "date": "2018",
+      "date": "2021",
       "source": {
-        "name": "Bai, Y. et al. Nature Nanotechnology 13, 589-595 (2018) — single-bundle vs. macroscale fiber comparison",
-        "url": "https://doi.org/10.1038/s41565-018-0141-z",
-        "doi": "10.1038/s41565-018-0141-z",
-        "accessed": "2026-06-12"
+        "name": "Taylor, L. W. et al. Carbon 171, 689–694 (2021)",
+        "url": "https://doi.org/10.1016/j.carbon.2020.07.058",
+        "doi": "10.1016/j.carbon.2020.07.058",
+        "accessed": "2026-12-14"
       },
-      "context": "Gap between centimetre-long bundles (~80 GPa) and macroscale fibres (~few GPa) due to defects, weak inter-tube shear, processing.",
+      "context": "The updated dissertation reports 17 test specimens from the same spool. The fitted nominal value differs from the maximum recorded strength of 4.57 GPa.",
       "confidence": "high",
       "verification_status": "verified",
+      "source_cross_checked": true,
+      "source_support": "supported",
+      "calculation_status": "source_checked",
+      "withdrawn": false,
       "verified": true,
-      "verification_note": "Widely reported in materials science literature"
+      "verification_note": "The paper reports 4.2 GPa. Taylor’s updated thesis gives a nominal Weibull strength of 4.2 ± 0.15 GPa from 17 specimens on one spool, with a maximum of 4.57 GPa. The relative quoted uncertainty is 100 × 0.15 / 4.2 ≈ 3.57%. The figure gives no numerical table of all 17 failures for a fresh fit."
     },
     {
       "id": "s06-009",
@@ -158,67 +190,83 @@
         "name": "Takakura, A. et al. Strength of carbon nanotubes depends on their chemical structures. Nature Communications 10, 3040 (2019)",
         "url": "https://doi.org/10.1038/s41467-019-10959-7",
         "doi": "10.1038/s41467-019-10959-7",
-        "accessed": "2026-06-12"
+        "accessed": "2026-12-14"
       },
       "context": "Strength depends primarily on chiral structure; defects concentrate stress. Measured values fall well below the 100–200 GPa ideal predictions.",
       "confidence": "high",
       "verification_status": "verified",
+      "source_cross_checked": true,
+      "source_support": "supported",
+      "calculation_status": "recomputed",
+      "withdrawn": false,
       "verified": true,
-      "verification_note": "Checked against Takakura et al. (2019), who measured 25–66 GPa for 16 structure-defined SWCNTs. The previously listed 'up to 85%' defect-induced reduction does not appear in that paper and was removed."
+      "verification_note": "Use central values in GPa for the πdt wall area with t = 0.34 nm. The entries are 66, 59, 57, 52, 47, 45, 44, 43, 43, 43, 43, 40, 40, 37, 36, 25. The minimum is 25 for (27,5) and the maximum 66 for (13,12). The 25–66 GPa sample range excludes error bars."
     },
     {
       "id": "s06-010",
-      "metric": "Strong nuclear force coupling constant at nuclear scale",
-      "value": "~1",
+      "metric": "Strong coupling at the Z boson mass",
+      "value": "0.1180 ± 0.0009",
       "unit": "dimensionless",
-      "date": "established",
+      "date": "2023",
       "source": {
-        "name": "Particle Data Group",
-        "url": "https://pdg.lbl.gov/",
+        "name": "Particle Data Group (2024), Quantum Chromodynamics, Eq. (9.25)",
+        "url": "https://pdg.lbl.gov/2024/reviews/rpp2024-rev-qcd.pdf#page=39",
         "doi": null,
-        "accessed": "2026-03-20"
+        "accessed": "2026-12-14"
       },
-      "context": "The QCD coupling runs with renormalization scale and becomes non-perturbative near confinement. A rough order-unity value at hadronic scales cannot be divided by the electromagnetic fine-structure constant to infer bond or material strength.",
+      "context": "The PDG 2023 average reported in the 2024 review refers to the Z mass. The strong coupling depends on the renormalization scale.",
       "confidence": "high",
       "verification_status": "verified",
+      "source_cross_checked": true,
+      "source_support": "supported",
+      "calculation_status": "recomputed",
+      "withdrawn": false,
       "verified": true,
-      "verification_note": "PDG supports the running QCD coupling. The entry is a theory parameter, not a mechanical-property measurement."
+      "verification_note": "At the Z mass the PDG averages the lattice and non-lattice results without weights. (0.1184 + 0.1175) / 2 = 0.11795 rounds to 0.1180. The prescribed mean uncertainty is (0.0008 + 0.0010) / 2 = 0.0009. This reproduces only the final combination for 2023."
     },
     {
       "id": "s06-011",
       "metric": "Electromagnetic fine structure constant",
       "value": "~7.3e-3",
       "unit": "dimensionless (α ≈ 1/137)",
-      "date": "established",
+      "date": "2022",
       "source": {
-        "name": "Particle Data Group / CODATA",
-        "url": "https://pdg.lbl.gov/",
-        "doi": null,
-        "accessed": "2026-03-20"
+        "name": "CODATA recommended values of the fundamental physical constants, 2022 adjustment",
+        "url": "https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=45",
+        "doi": "10.1103/RevModPhys.97.025002",
+        "accessed": "2026-12-14"
       },
-      "context": "The fine-structure constant characterizes electromagnetic interaction strength. Its ratio to a QCD coupling at another scale is not a ratio of bond energies or tensile strengths. Nuclear binding is confined to femtometre scales and does not imply a macroscopic material 100 times stronger than chemical solids.",
+      "context": "The low-energy fine-structure constant characterizes electromagnetic coupling. Its ratio to a strong coupling at a different scale does not give a strength ratio.",
       "confidence": "high",
       "verification_status": "verified",
+      "source_cross_checked": true,
+      "source_support": "supported",
+      "calculation_status": "recomputed",
+      "withdrawn": false,
       "verified": true,
-      "verification_note": "The constant is precisely measured; the previous 100x strong-force material inference was unsupported and has been removed."
+      "verification_note": "Invert the recommended low-energy value 137.035999177(21). Its central value gives 1 / 137.035999177 ≈ 0.00729735256433, about 7.3 × 10⁻³. This checks reciprocal consistency within the same adjustment. Couplings at different scales do not predict a strength ratio."
     },
     {
       "id": "s06-012",
-      "metric": "Quark-gluon plasma existence duration in colliders",
+      "metric": "Characteristic quark–gluon plasma lifetime in heavy-ion collisions",
       "value": "~1e-23",
       "unit": "seconds",
       "date": "2024",
       "source": {
-        "name": "RHIC/BNL and LHC/CERN heavy-ion collision data",
-        "url": "https://www.bnl.gov/rhic/",
+        "name": "CERN, ATLAS observes top quarks in lead–lead collisions (15 November 2024)",
+        "url": "https://home.cern/atlas-observes-top-quarks-lead-lead-collisions/",
         "doi": null,
-        "accessed": "2026-03-20"
+        "accessed": "2026-12-14"
       },
-      "context": "QGP produced in Au-Au and Pb-Pb collisions at RHIC and LHC. Too brief for materials application.",
+      "context": "CERN gives an order-of-magnitude lifetime for quark–gluon plasma in heavy-ion collisions. Researchers study the plasma indirectly through collision products.",
       "confidence": "high",
       "verification_status": "verified",
+      "source_cross_checked": true,
+      "source_support": "supported",
+      "calculation_status": "source_checked",
+      "withdrawn": false,
       "verified": true,
-      "verification_note": "Extensively documented in RHIC and LHC experimental programs"
+      "verification_note": "CERN quotes a characteristic lifetime of about 10⁻²³ s for the quark–gluon plasma produced in heavy-ion collisions. Light travels 299792458 m/s × 10⁻²³ s ≈ 3 fm in this time. This checks the scale only. The report does not give event data to reconstruct lifetimes or establish a plasma size."
     }
   ]
 }

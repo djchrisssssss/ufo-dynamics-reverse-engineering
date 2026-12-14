@@ -24,20 +24,20 @@
 | ID | Metric | Value | Source |
 |----|--------|-------|--------|
 | s06-001 | CNT theoretical tensile strength | 100–200 GPa | Takakura et al. 2019 (auxiliary) |
-| s06-002 | CNT bundle experimental strength | ~80 GPa (wall-area basis; 43 GPa engineering) | src-027 |
-| s06-003 | CNT Young's modulus | ~1 TPa | Takakura et al. 2019 (auxiliary) |
-| s06-004 | CNT specific strength | of order 10⁴ kN·m/kg (~48,000 for 63 GPa at ~1,300 kg/m³); convention-dependent | Derived from Yu et al. 2000 |
-| s06-005 | Graphene tensile strength | ~130 GPa | src-028 |
-| s06-006 | Graphene Young's modulus | ~1 TPa | src-028 |
-| s06-007 | Ideal strength of a defect-free crystal (order of magnitude) | ~E/10 | Orowan 1949 |
-| s06-008 | Macroscale CNT fiber strength | ~few GPa | src-027 |
-| s06-009 | Structure-defined individual SWCNT strength | 25–66 GPa | Takakura et al. 2019 (auxiliary) |
-| s06-010 | Strong force coupling constant | ~1 | QCD constants |
-| s06-011 | EM force coupling constant | ~10⁻² | QED constants |
-| s06-012 | QGP duration in colliders | ~10⁻²³ s | RHIC/LHC data |
+| s06-002 | CNT bundle experimental strength | ~80 GPa (43 GPa engineering) | src-027, abstract and Supplementary Table S7 (area conventions) |
+| s06-003 | Illustrative CNT secant modulus | 50 GPa / 0.05 ≈ 1 TPa | Takakura et al. 2019, discussion of Fig. 2f and Supplementary Fig. 2 (no slip) |
+| s06-004 | Illustrative wall-specific strength | ~29,000 kN·m/kg at an assumed 2,200 kg/m³ | [Yu et al., Table 1 and text](https://utw10193.utweb.utexas.edu/Archive/RuoffsPDFs/85.pdf#page=2), tube 5, outer wall only (1,340 nN, 20 nm diameter and 0.34 nm wall) |
+| s06-005 | Graphene tensile strength | 42 N/m / 0.335 nm ≈ 130 GPa | src-028 |
+| s06-006 | Graphene Young's modulus | 340 N/m / 0.335 nm ≈ 1 TPa | src-028 |
+| s06-007 | Theoretical tensile-strength scale | ~E/10 | [Nie et al. 2019, Introduction](https://www.nature.com/articles/s41467-019-13378-w) |
+| s06-008 | Solution-spun CNT fibre, nominal Weibull strength | 4.2 GPa | [Taylor et al. 2021](https://doi.org/10.1016/j.carbon.2020.07.058) and [Taylor’s updated chapter, pp. 40–41](https://repository.rice.edu/bitstreams/1ef50c64-cd74-400c-b8d7-747066d18988/download#page=58) |
+| s06-009 | Structure-defined individual SWCNT strength | 25–66 GPa | [Takakura et al. 2019, Supplementary Table 2, p. 9](https://www.nature.com/articles/s41467-019-10959-7), 16 central values |
+| s06-010 | Strong coupling at the Z mass | 0.1180 ± 0.0009 | PDG 2024, Eqs. (9.23)–(9.25) (qcd-reference) |
+| s06-011 | Fine-structure constant | ~7.3 × 10⁻³ | [CODATA 2022](https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=45) |
+| s06-012 | Characteristic QGP lifetime in heavy-ion collisions | ~10⁻²³ s | CERN, 15 November 2024 (qgp-collider-literature) |
 
 ## Notes
 
 - "Art's Parts" specimen: ORNL assessed terrestrial manufacture with high confidence and a bismuth THz-waveguide function as highly unlikely (synopsis April 2024); AARO's July 2024 supplement assesses it as likely a mid-20th-century Mg-alloy test object, manufacturing product or byproduct. Neither document identifies it as Betterton–Kroll dross; chain of custody and original purpose remain unresolved.
-- Macroscopic strong-force-bonded materials are speculative with no known physical mechanism for extending strong interactions beyond ~10⁻¹⁵ m.
-- Optical-frequency metamaterial cloaking faces qualitative (not just quantitative) barriers: absorption loss near resonance, and passivity/causality bounds on the bandwidth and scattering reduction of any passive cloak that tighten as the object grows relative to the wavelength (src-070).
+- [Aoki et al.](https://arxiv.org/pdf/hep-lat/0611014v1) study the crossover at zero chemical potential. [Bazavov et al., Eq. (11)](https://arxiv.org/pdf/1812.08235v2#page=7) report 156.5 ± 1.5 MeV for the chiral crossover. Neither result establishes a cold-matter density threshold or a tensile strength.
+- Monticone and Alù quantify the trade-off between fractional bandwidth and scattering suppression in passive linear models (src-070, §2 and Figs. 2–3).
