@@ -15,9 +15,10 @@
 - Email: a@aomilabs.com
 - Affiliation: [Aomi Labs](https://aomilabs.com/)
 
-**DOI:** [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270) \
+**Version:** v2.0.0 · released 2026-12-15 · preprint, not peer reviewed \
+**Version DOI:** [10.5281/zenodo.25202802](https://doi.org/10.5281/zenodo.25202802) \
+**Series DOI (all versions):** [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270) \
 **Original manuscript:** March 2026 \
-**Working revision:** 2026-12-15 (unreleased) \
 **Classification:** UNCLASSIFIED — OPEN SOURCE ANALYSIS
 
 ---
@@ -1521,7 +1522,8 @@ We, the undersigned authors, certify that:
 **Authors:** Kris Lai, Andrei Tihoc \
 **ORCID (Kris Lai):** [0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826) \
 **Original manuscript:** March 2026 \
-**DOI:** [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270)
+**Version DOI:** [10.5281/zenodo.25202802](https://doi.org/10.5281/zenodo.25202802) \
+**Series DOI (all versions):** [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270)
 
 ---
 

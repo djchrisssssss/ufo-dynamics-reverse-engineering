@@ -17,9 +17,10 @@
 - Email: a@aomilabs.com
 - 機構：[Aomi Labs](https://aomilabs.com/)
 
-**DOI：** [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270) \
+**版本：** v2.0.0（2026-12-15 發行；預印本，未經同儕審查） \
+**本版 DOI：** [10.5281/zenodo.25202802](https://doi.org/10.5281/zenodo.25202802) \
+**系列 DOI（所有版本）：** [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270) \
 **初稿日期：** 2026 年 3 月 \
-**工作稿修訂：** 2026-12-15（尚未發行） \
 **分類：** 非機密 — 開源分析
 
 ---
@@ -1523,7 +1524,8 @@ $$
 **作者：** Kris Lai、Andrei Tihoc \
 **ORCID（Kris Lai）：** [0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826) \
 **初稿日期：** 2026 年 3 月 \
-**DOI：** [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270)
+**本版 DOI：** [10.5281/zenodo.25202802](https://doi.org/10.5281/zenodo.25202802) \
+**系列 DOI（所有版本）：** [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270)
 
 ---
 
