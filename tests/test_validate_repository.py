@@ -472,6 +472,20 @@ class ReferenceValidationTests(unittest.TestCase):
         self.assertTrue(any("entry Orphan matches no bibliography source" in error for error in errors), errors)
         self.assertFalse(any("src-002" in error for error in errors), errors)
 
+    def test_rejects_reference_order_and_category_drift(self) -> None:
+        # Identical totals can conceal incorrect numbering in rendered Markdown.
+        source = validator.read_text("docs/en/full-text.md")
+        for changed, message in [
+            (source.replace("62. [PR]", "ZZ. [PR]").replace("63. [PR]", "62. [PR]")
+             .replace("ZZ. [PR]", "63. [PR]"), "expected a single reference 62"),
+            (source.replace("53. [PRE]", "53. [BOOK]").replace("54. [BOOK]", "54. [PRE]"),
+             "category differs from its source ID"),
+        ]:
+            with self.subTest(message=message), mock.patch.object(validator, "read_text", return_value=changed):
+                errors = []
+                validator.validate_reference_list_inventory(errors)
+                self.assertTrue(any(message in e for e in errors), errors)
+
     def test_current_latex_inventory_is_consistent(self) -> None:
         total_sources = len(validator.load_json("references/bibliography.json")["sources"])
         errors: list[str] = []

@@ -1210,7 +1210,7 @@ The generic label “warp bubble” is not yet a sufficiently specified empirica
 
 # REFERENCES
 
-List numbers equal src IDs except #53 = src-054 and #54 = src-053.
+Numbers in this list correspond to the source IDs in [the bibliography](../../references/bibliography.json). For example, 55 is src-055. The PDF numbers citations in order of appearance.
 
 ## Peer-Reviewed Literature [PR]
 
@@ -1244,15 +1244,6 @@ List numbers equal src IDs except #53 = src-054 and #54 = src-053.
 28. [PR] Lee, C., Wei, X., Kysar, J.W. & Hone, J. "Measurement of the elastic properties and intrinsic strength of monolayer graphene." *Science* 321, 385–388 (2008). DOI: 10.1126/science.1157996
 29. [PR] Witten, E. "Cosmic separation of phases." *Physical Review D* 30, 272–285 (1984).
 30. [PR] Bodmer, A.R. "Collapsed nuclei." *Physical Review D* 4, 1601–1606 (1971).
-62. [PR] Fuchs, J., Helmerich, C., Bobrick, A., Sellers, L., Melcher, B. & Martire, G. "Constant velocity physical warp drive solution." *Classical and Quantum Gravity* 41, 095013 (2024). DOI: 10.1088/1361-6382/ad26aa
-63. [PR] Everett, A.E. & Roman, T.A. "Superluminal subway: The Krasnikov tube." *Physical Review D* 56, 2100–2108 (1997). DOI: 10.1103/PhysRevD.56.2100
-64. [PR] Hiscock, W.A. "Quantum effects in the Alcubierre warp-drive spacetime." *Classical and Quantum Gravity* 14, L183–L188 (1997). DOI: 10.1088/0264-9381/14/11/002
-65. [PR] Finazzi, S., Liberati, S. & Barceló, C. "Semiclassical instability of dynamical warp drives." *Physical Review D* 79, 124017 (2009). DOI: 10.1103/PhysRevD.79.124017
-66. [PR] Clark, C., Hiscock, W.A. & Larson, S.L. "Null geodesics in the Alcubierre warp-drive spacetime: the view from the bridge." *Classical and Quantum Gravity* 16, 3965–3972 (1999). DOI: 10.1088/0264-9381/16/12/313
-67. [PR] Müller, T. & Weiskopf, D. "Detailed study of null and timelike geodesics in the Alcubierre warp spacetime." *General Relativity and Gravitation* 44, 509–533 (2012). DOI: 10.1007/s10714-011-1289-0
-68. [PR] Olum, K.D. "Superluminal travel requires negative energies." *Physical Review Letters* 81, 3567–3570 (1998). DOI: 10.1103/PhysRevLett.81.3567
-69. [PR] Schurig, D. et al. "Metamaterial electromagnetic cloak at microwave frequencies." *Science* 314, 977–980 (2006). DOI: 10.1126/science.1133628
-70. [PR] Monticone, F. & Alù, A. "Invisibility exposed: physical bounds on passive cloaking." *Optica* 3, 718 (2016). DOI: 10.1364/OPTICA.3.000718
 
 ## Government Documents [GOV]
 
@@ -1284,15 +1275,14 @@ List numbers equal src IDs except #53 = src-054 and #54 = src-053.
 50. [BOOK] Birrell, N.D. & Davies, P.C.W. *Quantum Fields in Curved Space.* Cambridge University Press, 1982.
 51. [BOOK] Visser, M. *Lorentzian Wormholes: From Einstein to Hawking.* AIP Press, 1995.
 52. [BOOK] Kaku, M. *Physics of the Impossible.* Doubleday, 2008.
-53. [BOOK] Elizondo, L. *Imminent: Inside the Pentagon's Hunt for UFOs.* William Morrow / HarperCollins, 2024. — Participant memoir by Luis Elizondo, who states that he directed AATIP (disputed by DoD); used as a source of hypotheses, of the Five Observables framing as popularized by Elizondo, and of his account of the DIRD context — not as validation of physical observations. Treated in this assessment as a secondary participant account.
-71. [BOOK] Fowler, R.E. *The Watchers II.* Wild Flower Press, 1995.
 
 ## Preprints [PRE]
 
-54. [PRE] Schützhold, R. "Refractive index perturbations -- Unruh effect, Hawking radiation or dynamical Casimir effect?" arXiv: 1110.6064 (2011).
+53. [PRE] Schützhold, R. "Refractive index perturbations -- Unruh effect, Hawking radiation or dynamical Casimir effect?" arXiv: 1110.6064 (2011).
 
 ## Additional Sources [ADD]
 
+54. [BOOK] Elizondo, L. *Imminent: Inside the Pentagon's Hunt for UFOs.* William Morrow / HarperCollins, 2024. — Participant memoir by Luis Elizondo, who states that he directed AATIP (disputed by DoD); used as a source of hypotheses, of the Five Observables framing as popularized by Elizondo, and of his account of the DIRD context — not as validation of physical observations. Treated in this assessment as a secondary participant account.
 55. [PR] Knuth, K.H., Powell, R.M. & Reali, P.A. "Estimating Flight Characteristics of Anomalous Unidentified Aerial Vehicles." *Entropy* 21, 939 (2019). DOI: 10.3390/e21100939
 56. [GOV] NASA UAP Independent Study Team. "NASA Unidentified Anomalous Phenomena Independent Study Team Report." 2023.
 57. [GOV] UK Ministry of Defence. "Unidentified Aerial Phenomena in the UK Air Defence Region (Project Condign)." 2000. National Archives web archive edition.
@@ -1300,6 +1290,16 @@ List numbers equal src IDs except #53 = src-054 and #54 = src-053.
 59. [GOV] Lawrence Livermore National Laboratory. "Achieving Fusion Ignition." 2025.
 60. [PR] Clancy, S.A., McNally, R.J., Schacter, D.L., Lenzenweger, M.F. & Pitman, R.K. "Memory distortion in people reporting abduction by aliens." *Journal of Abnormal Psychology* 111, 455-461 (2002). DOI: 10.1037/0021-843X.111.3.455
 61. [PR] Cheyne, J.A., Rueffer, S.D. & Newby-Clark, I.R. "Hypnagogic and Hypnopompic Hallucinations during Sleep Paralysis: Neurological and Cultural Construction of the Night-Mare." *Consciousness and Cognition* 8, 319-337 (1999). DOI: 10.1006/ccog.1999.0404
+62. [PR] Fuchs, J., Helmerich, C., Bobrick, A., Sellers, L., Melcher, B. & Martire, G. "Constant velocity physical warp drive solution." *Classical and Quantum Gravity* 41, 095013 (2024). DOI: 10.1088/1361-6382/ad26aa
+63. [PR] Everett, A.E. & Roman, T.A. "Superluminal subway: The Krasnikov tube." *Physical Review D* 56, 2100–2108 (1997). DOI: 10.1103/PhysRevD.56.2100
+64. [PR] Hiscock, W.A. "Quantum effects in the Alcubierre warp-drive spacetime." *Classical and Quantum Gravity* 14, L183–L188 (1997). DOI: 10.1088/0264-9381/14/11/002
+65. [PR] Finazzi, S., Liberati, S. & Barceló, C. "Semiclassical instability of dynamical warp drives." *Physical Review D* 79, 124017 (2009). DOI: 10.1103/PhysRevD.79.124017
+66. [PR] Clark, C., Hiscock, W.A. & Larson, S.L. "Null geodesics in the Alcubierre warp-drive spacetime: the view from the bridge." *Classical and Quantum Gravity* 16, 3965–3972 (1999). DOI: 10.1088/0264-9381/16/12/313
+67. [PR] Müller, T. & Weiskopf, D. "Detailed study of null and timelike geodesics in the Alcubierre warp spacetime." *General Relativity and Gravitation* 44, 509–533 (2012). DOI: 10.1007/s10714-011-1289-0
+68. [PR] Olum, K.D. "Superluminal travel requires negative energies." *Physical Review Letters* 81, 3567–3570 (1998). DOI: 10.1103/PhysRevLett.81.3567
+69. [PR] Schurig, D. et al. "Metamaterial electromagnetic cloak at microwave frequencies." *Science* 314, 977–980 (2006). DOI: 10.1126/science.1133628
+70. [PR] Monticone, F. & Alù, A. "Invisibility exposed: physical bounds on passive cloaking." *Optica* 3, 718 (2016). DOI: 10.1364/OPTICA.3.000718
+71. [BOOK] Fowler, R.E. *The Watchers II.* Wild Flower Press, 1995.
 72. [PR] Deguchi, S. et al. "Microbial growth at hyperaccelerations up to 403,627 × g." *PNAS* 108, 7997–8002 (2011). [DOI](https://doi.org/10.1073/pnas.1018027108)
 73. [GOV] All-domain Anomaly Resolution Office. [Go Fast](https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf). Case Resolution, February 6, 2025, p. 1.
 74. [PRE] Barzegar, H., Buchert, T. & Vigneron, Q. "General formalism, classification, and demystification of the current warp-drive spacetimes." [arXiv:2602.16495v1](https://arxiv.org/abs/2602.16495v1) (2026), pp. 21, 27.

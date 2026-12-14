@@ -629,6 +629,7 @@ def validate_reference_list_inventory(errors: list[str]) -> None:
     bibliography = load_json("references/bibliography.json")
     expected_total = len(bibliography["sources"])
     expected_categories: Counter = Counter()
+    labels_by_id = {}
     for source in bibliography["sources"]:
         source_type = source["type"]
         label = REFERENCE_TYPE_LABELS.get(source_type)
@@ -638,11 +639,13 @@ def validate_reference_list_inventory(errors: list[str]) -> None:
             )
             continue
         expected_categories[label] += 1
+        labels_by_id[source["id"]] = label
 
     for relative_path in FULL_TEXT_PATHS:
         text = read_text(relative_path)
         number_counts: Counter = Counter()
         category_counts: Counter = Counter()
+        next_id = 1
 
         for line in text.splitlines():
             match = REFERENCE_LIST_ENTRY_RE.match(line)
@@ -651,6 +654,12 @@ def validate_reference_list_inventory(errors: list[str]) -> None:
             start = int(match.group(1))
             end = int(match.group(2) or start)
             label = match.group(3)
+            # GitHub renders consecutive list items by position, ignoring skipped numbers.
+            if start != next_id or start != end:
+                errors.append(f"{relative_path} expected a single reference {next_id}, found {start}-{end}")
+            if labels_by_id.get(f"src-{start:03d}") != label:
+                errors.append(f"{relative_path} reference {start} category differs from its source ID")
+            next_id = end + 1
             if end < start:
                 errors.append(
                     f"{relative_path} contains descending reference range {start}-{end}"

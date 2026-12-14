@@ -35,7 +35,7 @@
 
 | Question / 問題 | Where to start / 從這裡讀 |
 |---|---|
-| What can the observations establish? / 觀測能支持哪些結論？ | §2.2 · Nimitz, Gimbal, GoFast |
+| What can the observations establish? / 觀測能支持哪些結論？ | [Case comparison](docs/en/full-text.md#cases) / [案例比較](docs/zh-TW/full-text.md#cases) · §§2.2, 2.8 |
 | What would count against a model? / 怎樣的結果能排除模型？ | Appendix E / 附錄 E |
 | What is original and still exploratory? / 哪些是待驗證的原創假說？ | §§9.7–9.10 · Field-shell extension / 分層殼層模型 |
 | How are the numbers checked? / 如何重算數字？ | [Validation / 驗證](#validation) |
