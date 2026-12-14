@@ -1478,7 +1478,7 @@ Numbers in this list correspond to the source IDs in [the bibliography](../../re
 
 ## AI Collaboration & Data Verification
 
-This document was produced through a structured collaboration between the human authors and multiple AI systems, including **Claude** (Anthropic), **Codex**, and **GPT-5.4**. Claude Opus 4 and Claude Sonnet 4 primarily supported literature synthesis, structure, and translation; Codex and GPT-5.4 assisted repository optimization, validation, metadata consistency checks, and disclosure/reporting refinements. The AI contribution included:
+This document was produced through a structured collaboration between the human authors and multiple AI systems: GPT (GPT-5, GPT-6.3 Astra) and Claude (Opus, Fable) models, through Codex, Claude Code and OpenClaw. They supported literature synthesis, structure, translation, repository optimization, validation, metadata consistency checks, and disclosure/reporting refinements. The AI contribution included:
 
 - **Literature synthesis**: Organizing and cross-referencing 75 bibliography sources across peer-reviewed articles, government documents, DIRDs, and books.
 - **Equation typesetting**: Formatting mathematical expressions in both Markdown (GitHub-compatible) and LaTeX (REVTeX 4-2).
@@ -1512,7 +1512,7 @@ You are free to share and adapt this material for any purpose, provided appropri
 
 We, the undersigned authors, certify that:
 
-1. This document is an original work of independent scientific analysis produced in collaboration with AI tools (Claude (Anthropic), Codex, GPT-5.4).
+1. This document is an original work of independent scientific analysis produced in collaboration with AI tools: GPT (GPT-5, GPT-6.3 Astra) and Claude (Opus, Fable) models, through Codex, Claude Code and OpenClaw.
 2. No classified, proprietary, or restricted information was used in its preparation.
 3. The reviews in Appendices F and G identify the accessible evidence and gaps. An unpublished compilation informs the illustrative assumptions in Sections 9.7–9.10.
 4. The source review distinguishes published results from our calculations and conjectures. Some source passages remain inaccessible.

@@ -13,6 +13,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Authors are Kris Lai and Andrei Tihoc of Aomi Labs. The main title is "Reverse Engineering the Dynamics of UFO".
 - Version DOI 10.5281/zenodo.25202802. The series DOI 10.5281/zenodo.19138270 covers all versions.
 - The Zenodo resource type remains Preprint. The manuscript has not been peer reviewed.
+- The AI collaboration statement lists GPT (GPT-5, GPT-6.3 Astra) and Claude (Opus, Fable) models, through Codex, Claude Code and OpenClaw.
 - Release validation now requires the version, date, version DOI and both authors on every release surface.
 
 ### Section 9 consistency and falsifiability review — 2026-12-15

@@ -291,9 +291,9 @@ UFO-dynamics-reverse-engineering/
 
 ## AI Collaboration & Data Verification / AI 協作與資料驗證
 
-This project was produced through a structured collaboration between the human authors and multiple AI systems, including **Claude** (Anthropic), **Codex**, and **GPT-5.4**. Claude Opus 4 and Claude Sonnet 4 supported literature synthesis, structure, and translation; Codex and GPT-5.4 assisted repository optimization, validation, metadata consistency checks, and disclosure/reporting refinements. AI contributions included:
+This project was produced through a structured collaboration between the human authors and multiple AI systems: GPT (GPT-5, GPT-6.3 Astra) and Claude (Opus, Fable) models, through Codex, Claude Code and OpenClaw. They supported literature synthesis, structure, translation, repository optimization, validation, metadata consistency checks, and disclosure/reporting refinements. AI contributions included:
 
-本專案是由人類作者與多個 AI 系統進行結構化協作所產出，包括 **Claude**（Anthropic）、**Codex** 與 **GPT-5.4**。其中 Claude Opus 4 與 Claude Sonnet 4 主要協助文獻綜整、結構編排與翻譯；Codex 與 GPT-5.4 則協助 repo 優化、驗證流程、metadata 一致性檢查，以及 AI 揭露與報告修訂。AI 之貢獻包括：
+本專案是由人類作者與多個 AI 系統進行結構化協作所產出：GPT（GPT-5、GPT-6.3 Astra）與 Claude（Opus、Fable）模型，透過 Codex、Claude Code 與 OpenClaw。這些系統協助文獻綜整、結構編排、翻譯、repo 優化、驗證流程、metadata 一致性檢查，以及 AI 揭露與報告修訂。AI 之貢獻包括：
 
 | Contribution / 貢獻 | Description / 說明 |
 |---------------------|--------------------|
