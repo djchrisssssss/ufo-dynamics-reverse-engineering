@@ -572,9 +572,18 @@ class RepositorySmokeTests(unittest.TestCase):
             "scripts.validate_science.validate_science", return_value=["numeric drift"]
         ) as check, contextlib.redirect_stderr(stderr):
             status = validator.main()
-        check.assert_called_once_with(REPOSITORY_ROOT)
+        check.assert_called_once_with(REPOSITORY_ROOT, None)
         self.assertEqual(status, 1)
         self.assertIn("numeric drift", stderr.getvalue())
+
+    def test_main_forwards_the_release_tag(self) -> None:
+        argv = ["validate_repository.py", "--release", "v9.9.9"]
+        with mock.patch.object(sys, "argv", argv), mock.patch(
+            "scripts.validate_science.validate_science", return_value=["no release metadata"]
+        ) as check, contextlib.redirect_stderr(io.StringIO()):
+            status = validator.main()
+        check.assert_called_once_with(REPOSITORY_ROOT, "v9.9.9")
+        self.assertEqual(status, 1)
 
     def test_validator_main_passes_on_repository(self) -> None:
         stdout, stderr = io.StringIO(), io.StringIO()

@@ -240,9 +240,9 @@ Both Markdown editions and LaTeX share the same figures. To regenerate them, ins
     python3 -m pip install -r requirements-figures.txt
     python3 scripts/plot_models.py
 
-Before release, reconcile the tag, citation metadata, release date and PDF, attach the built PDF to the release, then verify the version-specific DOI separately from the concept DOI. The CI preview expires after 30 days.
+Before release, reconcile the tag, citation metadata, release date and PDF, and run `python3 scripts/validate_repository.py --release vX.Y.Z`. Attach the built PDF to the release, then verify the version-specific DOI separately from the concept DOI. The CI preview expires after 30 days.
 
-正式發行前請對齊標籤、引用資料、發行日期與 PDF，將 PDF 附於正式版本，再分開核對版本 DOI 與系列 DOI。CI 預覽檔只保留 30 天。
+正式發行前請對齊標籤、引用資料、發行日期與 PDF，並執行 `python3 scripts/validate_repository.py --release vX.Y.Z`。將 PDF 附於正式版本，再分開核對版本 DOI 與系列 DOI。CI 預覽檔只保留 30 天。
 
 ---
 

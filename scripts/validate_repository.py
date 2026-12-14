@@ -1148,6 +1148,11 @@ def main() -> int:
         action="store_true",
         help="Fail if live URL status categories do not match references/source-registry.json.",
     )
+    parser.add_argument(
+        "--release",
+        metavar="TAG",
+        help="Also require complete release metadata for this tag, for example v2.0.0.",
+    )
     args = parser.parse_args()
 
     if args.enforce_url_status and not args.check_urls:
@@ -1179,7 +1184,7 @@ def main() -> int:
             from scripts.source_audit import run as validate_source_audit
             from scripts.auxiliary_audit import run as validate_auxiliary_audit
             from scripts.quantitative_audit import run as validate_quantitative_audit
-        errors.extend(validate_science(ROOT))
+        errors.extend(validate_science(ROOT, args.release))
         errors.extend(validate_source_audit(ROOT))
         errors.extend(validate_auxiliary_audit(ROOT))
         errors.extend(validate_quantitative_audit(ROOT))

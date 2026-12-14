@@ -150,6 +150,7 @@ python3 scripts/science.py
 python3 scripts/verify_symbolic.py
 python3 scripts/validate_repository.py
 python3 scripts/validate_repository.py --check-urls --enforce-url-status   # weekly url-audit.yml
+python3 scripts/validate_repository.py --release vX.Y.Z                    # release branches and tags
 ```
 
 ## Commit Convention

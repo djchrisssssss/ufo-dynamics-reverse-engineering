@@ -38,6 +38,14 @@ jobs:
       - name: Run deterministic repository validation
         run: python scripts/validate_repository.py
 
+      - name: Require complete release metadata on tags and release branches
+        if: >-
+          (github.ref_type == 'tag' && startsWith(github.ref_name, 'v'))
+          || startsWith(github.head_ref || github.ref_name, 'release/v')
+        env:
+          RELEASE_REF: ${{ github.head_ref || github.ref_name }}
+        run: python scripts/validate_repository.py --release "${RELEASE_REF#release/}"
+
   latex:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
