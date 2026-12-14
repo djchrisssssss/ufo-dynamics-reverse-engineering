@@ -1480,7 +1480,7 @@ $$
 
 ## AI 協作與資料驗證
 
-本文件是由人類作者與多個 AI 系統進行結構化協作所產出，包括 **Claude**（Anthropic）、**Codex** 與 **GPT-5.4**。其中 Claude Opus 4 與 Claude Sonnet 4 主要協助文獻綜整、結構編排與翻譯；Codex 與 GPT-5.4 則協助 repo 優化、驗證流程、metadata 一致性檢查，以及 AI 揭露與報告修訂。AI 之貢獻包括：
+本文件是由人類作者與多個 AI 系統進行結構化協作所產出：GPT（GPT-5、GPT-6.3 Astra）與 Claude（Opus、Fable）模型，透過 Codex、Claude Code 與 OpenClaw。這些系統協助文獻綜整、結構編排、翻譯、repo 優化、驗證流程、metadata 一致性檢查，以及 AI 揭露與報告修訂。AI 之貢獻包括：
 
 - **文獻綜整**：組織並交叉比對 75 筆參考書目來源，涵蓋同儕審查論文、政府文件、DIRD 及學術專書。
 - **公式排版**：以 Markdown（GitHub 相容格式）及 LaTeX（REVTeX 4-2）格式化數學表達式。
@@ -1514,7 +1514,7 @@ $$
 
 我們，署名作者，茲聲明：
 
-1. 本文件為獨立科學分析之原創著作，是與 AI 工具（Claude（Anthropic）、Codex、GPT-5.4）協作完成。
+1. 本文件為獨立科學分析之原創著作，是與 AI 工具協作完成：GPT（GPT-5、GPT-6.3 Astra）與 Claude（Opus、Fable）模型，透過 Codex、Claude Code 與 OpenClaw。
 2. 編製過程中未使用任何機密、專有或受限資訊。
 3. 附錄 F 與 G 列出可取得的證據與缺口。未公開的彙整只用於第 9.7–9.10 節的示例假設。
 4. 引文審核分開記錄文獻結果、本文計算與假說，部分原文尚無法取得。
