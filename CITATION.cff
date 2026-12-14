@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: dataset
 title: "Reverse Engineering the Dynamics of UFO: A Physics-Based Assessment of Unidentified Aerial Phenomena"
-message: "Unreleased working manuscript. Cite the exact Git commit alongside the series DOI."
+message: "If you reference this work, please cite the paper using the preferred citation below."
 authors:
   - family-names: "Lai"
     given-names: "Kris"
@@ -13,11 +13,16 @@ authors:
     email: "a@aomilabs.com"
     affiliation: "Aomi Labs"
 license: CC-BY-4.0
+version: "2.0.0"
+date-released: "2026-12-15"
 doi: "10.5281/zenodo.19138270"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.19138270"
-    description: "Zenodo concept DOI"
+    description: "Zenodo series DOI for all versions (concept DOI)"
+  - type: doi
+    value: "10.5281/zenodo.25202802"
+    description: "Zenodo version DOI for v2.0.0"
 repository-code: "https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering"
 keywords:
   - UFO
@@ -50,3 +55,24 @@ abstract: >-
   of its required stress-energy. Compact power, materials, and thermal management
   are engineering gaps; realizing the source of a target metric is an open
   physics problem.
+preferred-citation:
+  type: generic
+  title: "Reverse Engineering the Dynamics of UFO: A Physics-Based Assessment of Unidentified Aerial Phenomena"
+  authors:
+    - family-names: "Lai"
+      given-names: "Kris"
+      orcid: "https://orcid.org/0009-0000-2223-4826"
+      affiliation: "Aomi Labs"
+    - family-names: "Tihoc"
+      given-names: "Andrei"
+      affiliation: "Aomi Labs"
+  year: 2026
+  date-released: "2026-12-15"
+  version: "2.0.0"
+  status: preprint
+  publisher:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.25202802"
+  url: "https://doi.org/10.5281/zenodo.25202802"
+  license: CC-BY-4.0
+  notes: "Preprint, not peer reviewed."

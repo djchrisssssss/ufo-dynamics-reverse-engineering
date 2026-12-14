@@ -4,7 +4,16 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [Unreleased]
+## [2.0.0] — 2026-12-15
+
+### Release
+
+- First archived version since v1.1.1. Versions 1.2.1 to 1.2.7 were repository revisions. None was deposited on Zenodo or published as a GitHub release.
+- The major version marks incompatible changes to statistics fields and units. See the data migration notes below.
+- Authors are Kris Lai and Andrei Tihoc of Aomi Labs. The main title is "Reverse Engineering the Dynamics of UFO".
+- Version DOI 10.5281/zenodo.25202802. The series DOI 10.5281/zenodo.19138270 covers all versions.
+- The Zenodo resource type remains Preprint. The manuscript has not been peer reviewed.
+- Release validation now requires the version, date, version DOI and both authors on every release surface.
 
 ### Section 9 consistency and falsifiability review — 2026-12-15
 
