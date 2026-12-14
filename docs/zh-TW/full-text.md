@@ -9,7 +9,7 @@
 ## 作者
 
 **Kris Lai**
-- Email: contact@aomilabs.com
+- Email: k@aomilabs.com
 - ORCID: [0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826)
 - 機構：[Aomi Labs](https://aomilabs.com/)
 
