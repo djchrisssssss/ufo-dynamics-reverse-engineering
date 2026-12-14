@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Section 9 consistency and falsifiability review — 2026-12-15
+
+- Derive the slice constraints, centre motion and boundary test with an explicit shift convention. Distinguish zero normal density from the weak energy condition.
+- Show that the smooth global oblate family reduces to flat geometry under the stated spacetime dominant energy condition. Separate that deduction from the open problem of matching a local patch to an exterior.
+- Add two synthetic benchmarks, a clock–tide consistency relation and a bounded-error rejection rule. No empirical records or release metadata changed.
+- Verify the three editions, all Section 9 display equations, the Appendix E rule, symbolic identities and independent four-dimensional and slice calculations. PDF equation numbers change in this working draft. Use the equation labels to track revisions.
+
 ### Quantitative review — 2026-12-14
 
 - Revisit the 25 active records without a recalculation in bf93f40. Recompute 14 and check 11 against published values. Document the derivations and limits of the 12 earlier calculations with partial source support. Appendix H covers all 40 active records.

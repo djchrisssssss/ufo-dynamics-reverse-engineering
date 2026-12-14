@@ -14,9 +14,10 @@ from pathlib import Path
 import yaml
 
 if __package__:
-    from . import science as model
+    from . import science as model, validate_section9
 else:
     import science as model
+    import validate_section9
 
 EDITIONS = ("docs/en/full-text.md", "docs/zh-TW/full-text.md", "latex/main.tex")
 TABLE = re.compile(
@@ -215,6 +216,8 @@ def validate_science(root: Path) -> list[str]:
         for figure in ("kinematics", "shell"):
             if f"figures/{figure}.png" not in raw or not (root / f"latex/figures/{figure}.png").is_file():
                 errors.append(f"{name} missing {figure} figure")
+    errors.extend(validate_section9.check(texts))
+    errors.extend(validate_section9.report_rows(root))
     en, zh, tex = texts.values()
     for label, regex in (("display equations", r"\$\$(.*?)\$\$"),
                          ("inline note order", r"\[(ref-\d+[a-z]?)\]")):

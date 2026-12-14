@@ -1,8 +1,21 @@
 """Symbolic and dimensional checks for specified models. No field-equation solver."""
 import sympy as sp
 
+if __package__:
+    from . import section9_foundations, section9_shell, section9_probes
+else:
+    import section9_foundations
+    import section9_shell
+    import section9_probes
+
 
 def verify():
+    if not __debug__:
+        raise RuntimeError("Symbolic validation requires assertions")
+    section9_foundations.verify()
+    section9_shell.verify()
+    section9_probes.verify()
+
     chi, x = sp.symbols("chi x", real=True)
     sigma, r, radius = sp.symbols("Sigma r R", positive=True)
     f = (sp.tanh(sigma*(chi+1)) - sp.tanh(sigma*(chi-1))) / (2*sp.tanh(sigma))
@@ -57,4 +70,4 @@ if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run without -O to enable symbolic assertions")
     verify()
-    print("Profile, asymptotic bound, wall and cutoff integrals, dimensions and kinematics passed.")
+    print("Section 9 geometry, projections and observables, Appendix E, integrals and SI dimensions passed.")

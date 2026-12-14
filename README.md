@@ -29,9 +29,9 @@
 
 ## Reading guide / 閱讀指引
 
-**Working revision · 2026-12-14 · unreleased.** The DOI above identifies the series. For this draft, cite the Git commit. The [archived v1.1.1](https://doi.org/10.5281/zenodo.19139870) predates these revisions.
+**Working revision · 2026-12-15 · unreleased.** The DOI above identifies the series. For this draft, cite the Git commit. The [archived v1.1.1](https://doi.org/10.5281/zenodo.19139870) predates these revisions.
 
-**2026-12-14 工作稿，尚未發行。** 頁首 DOI 指向系列。引用本稿時請註明 Git 提交版本。[封存的 v1.1.1](https://doi.org/10.5281/zenodo.19139870) 早於本次修訂。
+**2026-12-15 工作稿，尚未發行。** 頁首 DOI 指向系列。引用本稿時請註明 Git 提交版本。[封存的 v1.1.1](https://doi.org/10.5281/zenodo.19139870) 早於本次修訂。
 
 | Question / 問題 | Where to start / 從這裡讀 |
 |---|---|
@@ -41,6 +41,7 @@
 | What can the observations establish? / 觀測能支持哪些結論？ | [Case comparison](docs/en/full-text.md#cases) / [案例比較](docs/zh-TW/full-text.md#cases) · §§2.2, 2.8 |
 | What would count against a model? / 怎樣的結果能排除模型？ | Appendix E / 附錄 E |
 | What is original and still exploratory? / 哪些是待驗證的原創假說？ | §§9.7–9.10 · Field-shell extension / 分層殼層模型 |
+| Section 9 equation audit / 第 9 節逐式審核 | [English](docs/en/verification-report.md#section-9-and-appendix-e) / [繁體中文](docs/zh-TW/verification-report.md#第-9-節與附錄-e) |
 | How are the numbers checked? / 如何重算數字？ | [Validation / 驗證](#validation) |
 
 ## Documents / 文件
@@ -208,6 +209,7 @@ python3 -m pip install -r requirements.txt
 python3 -m unittest discover -s tests
 python3 scripts/science.py
 python3 scripts/verify_symbolic.py
+python3 scripts/section9_tensor.py
 python3 scripts/validate_repository.py
 python3 scripts/validate_repository.py --check-urls --enforce-url-status   # weekly url-audit.yml
 ```
@@ -223,8 +225,13 @@ Run from the repository root with Python 3.11. CI runs unit tests, offline check
 | §6 | Wall stress, strength, modulus, sample range and couplings / 管壁應力、強度、模數、樣本範圍與耦合常數 |
 | §4 | Specific energies, mass defect, NIF gains, ocean inventory, half-life and cutoff integral / 比能量、質量差、標靶增益、海洋總量、半衰期與截斷積分 |
 | §§3.4, 7.2 | Ideal plate density, wall thickness, integral and mass–energy conversion / 理想平行板能量密度、泡壁厚度、積分與質能換算 |
-| §§9.3, 9.8–9.9 | Axis, centre, asymptotic surface term and SI dimensions / 運動軸、中心、遠場表面項與量綱 |
+| §§9.1–9.8 | Normal motion, Einstein projections, shell regularity and ADM boundary terms / 法向運動、愛因斯坦張量投影、殼層正則性與 ADM 邊界項 |
+| §§9.9–9.10 and Appendix E | Tides, induction, two-clock comparison and interval rejection / 潮汐、電磁感應、雙鐘比較與區間排除 |
 | Editions / 各版 | Selected values and equations across Markdown, JSON and LaTeX, plus citations and author metadata / 關鍵數值、公式、引文和作者資料 |
+
+**Section 9 result.** For the specific smooth global oblate profile, the dominant energy condition throughout a time interval leaves only flat geometry. This deduction uses [Huang and Lee’s rigidity result](https://arxiv.org/pdf/1706.03732v3#page=2) and a local curvature calculation. It does not decide the case of a different exterior. The two numerical examples illustrate how to test a metric and give no measurements of a UAP.
+
+**第 9 節結論。** 若本文特定的平滑全域扁球剖面在一段時間內處處滿足主導能量條件，只剩平坦幾何。此推導採用 [Huang 與 Lee 的剛性結果](https://arxiv.org/pdf/1706.03732v3#page=2)及局部曲率計算，無法據此判定其他外部解。兩個數值算例僅供檢驗度規，未使用 UAP 量測資料。
 
 Both Markdown editions and LaTeX share the same figures. To regenerate them, install the optional plotting dependencies and run the commands below.
 
@@ -311,7 +318,7 @@ The 40 active records include two entries for the same Nimitz scenario. Five wit
 
 ### APA
 
-Lai, K., & Tihoc, A. (2026). *Reverse Engineering the Dynamics of UFO: A Physics-Based Assessment of Unidentified Aerial Phenomena* (Working revision, 14 December 2026). Series DOI [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270).
+Lai, K., & Tihoc, A. (2026). *Reverse Engineering the Dynamics of UFO: A Physics-Based Assessment of Unidentified Aerial Phenomena* (Working revision, 15 December 2026). Series DOI [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270).
 
 ### BibTeX
 
@@ -320,7 +327,7 @@ Lai, K., & Tihoc, A. (2026). *Reverse Engineering the Dynamics of UFO: A Physics
   title     = {Reverse Engineering the Dynamics of UFO: A Physics-Based Assessment of Unidentified Aerial Phenomena},
   author    = {Lai, Kris and Tihoc, Andrei},
   year      = {2026},
-  note      = {Working revision, 14 December 2026. Cite the exact Git commit alongside the series DOI},
+  note      = {Working revision, 15 December 2026. Cite the exact Git commit alongside the series DOI},
   doi       = {10.5281/zenodo.19138270},
   url       = {https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering}
 }

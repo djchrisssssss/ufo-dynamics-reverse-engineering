@@ -64,6 +64,9 @@ jobs:
             exit 1
           fi
 
+      - name: Check Section 9 equation numbers against both audit reports
+        run: python3 scripts/validate_section9.py latex/main.aux
+
       - name: Upload PDF artifact
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:

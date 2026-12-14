@@ -1,7 +1,7 @@
 # Data Provenance and Consistency Report
 
 **DOI:** [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270)
-**Report Date:** 2026-12-14
+**Report Date:** 2026-12-15
 **Auditor:** Automated consistency checks and AI-assisted source review
 
 ---
@@ -103,6 +103,58 @@ The confidence table includes historical records. For a withdrawn entry, confide
 - Graphene 130 GPa from Lee et al. (2008) in Science
 - The former comparison between the QCD coupling and macroscopic material strength was removed because dimensionless, scale-dependent couplings are not tensile-strength multipliers
 
+### Section 9 and Appendix E
+
+The baseline was [draft 4ff3217](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/tree/4ff3217). The revised [manuscript](full-text.md) contains 38 displayed equations in Section 9 and a decision rule in Appendix E. Numbers below refer to the revised PDF. The entries distinguish definitions, conditional derivations and open requirements. Sections 9.4 and 9.6 have no display equations. Their transport test fixes the emitter, receiver and comparison path before using a single receiver clock. A coordinate shift by itself supplies no arrival advantage.
+
+**Scope of the exclusion.** For the global profile of Section 9.8, the DEC would imply a Minkowski embedding of the initial data by [Huang and Lee, Corollary 4](https://arxiv.org/pdf/1706.03732v3#page=2). This external theorem and the [Gauss relation](https://arxiv.org/pdf/gr-qc/0703035#page=35) restrict the spatial metric at the centre. The subsequent flat-slice and pure-lapse tests leave only flat spacetime. This inference requires the full spacetime DEC throughout a time interval. It gives no exclusion of all matched exteriors or of unrelated UAP explanations.
+
+| Section | PDF equation | Derivation, check or limitation |
+|---|---|---|
+| 9.1 | 15 | Timelike normalization. Differentiation forces orthogonality of velocity and acceleration. |
+| 9.1 | 16 | The instantaneous rest frame gives a nonnegative acceleration norm. A geodesic reads zero. |
+| 9.2 | 17 | Expanding the spatial square fixes the cross-term sign. Check the inverse, determinant and unit normal. |
+| 9.2 | 18 | The shift is minus speed times profile divided by light speed. Central motion follows the normal. |
+| 9.2 | 19 | The radial profile equals one at the centre with zero slope. Its second derivative need not vanish. |
+| 9.3 | 20 | Use the Einstein equation in SI and set the cosmological constant to zero for the model. |
+| 9.3 | 21 | Use the negative Lie derivative convention for extrinsic curvature. Time derivatives are with respect to ct. |
+| 9.3 | 22 | Check the Hamiltonian and momentum projections. The flux variable has energy-density units. |
+| 9.3 | 23 | For a shift along x the longitudinal square cancels. Direct four-dimensional differentiation checks all flux components. |
+| 9.3 | 24 | Negative density needs a transverse gradient and nonzero speed. The axis and centre give zero. |
+| 9.3 | 25 | A central flux produces negative density under a sufficiently small boost of the right sign, even when the normal reads zero. |
+| 9.5 | 26 | Check the five dimensionless combinations. The curvature scalar alone cannot bound observer-dependent tides. |
+| 9.5 | 27 | An accelerating origin changes the numerator in flat space. Do not divide by zero proper acceleration. |
+| 9.7 | 28 | The core conditions are targets. Bound each deviation using the profile at the core edge. |
+| 9.7 | 29 | Projection of the lapse gradient gives normal proper acceleration. A fixed coordinate observer may differ. |
+| 9.7 | 30 | Conservation of the required tensor follows from Bianchi. The five sectors lack a closed matter model. |
+| 9.8 | 31 | The shape uses displacements in the exterior chart. Require positive axes and an oblate ratio. |
+| 9.8 | 32 | Reduce the even taper to a quotient of hyperbolic cosines. This removes the old central cusp. |
+| 9.8 | 33 | The lapse stays positive. Spatial eigenvalues interpolate between one and the eigenvalues of the identity plus h. |
+| 9.8 | 34 | Transform the shift to the moving chart. The normal stays at the centre only with the cancelling velocity. |
+| 9.8 | 35 | Contract the level-set normal with the inverse metric. Its positive squared norm selects timelike boundaries. |
+| 9.8 | 36 | Taylor expansion fixes the profile and spatial metric Hessians without dividing by the central radius. |
+| 9.8 | 37 | At zero central extrinsic curvature, six spatial components determine all six entries of symmetric h. Check full rank. |
+| 9.8 | 38 | Compute the central tidal matrix in the moving frame. Normalization contributes the inverse lapse. |
+| 9.8 | 39 | With flat slices any nonparallel shift amplitude and gradient give negative normal density. |
+| 9.8 | 40 | Exponential falloff defeats the area factor in both ADM integrals. The rigidity implication uses an external theorem. |
+| 9.8 | 41 | In the lapse-only case the spatial stresses remain. At zero density and flux the spacetime DEC forces them to vanish. |
+| 9.9 | 42 | Use a parallel orthonormal frame. The commutator convention fixes the sign of relative acceleration. |
+| 9.9 | 43 | Bound the linear response in an eigenbasis. Test a saturating direction and a blind direction. |
+| 9.9 | 44 | Division by standard gravity gives a dimensionless upper bound. A null is compatible with that bound. |
+| 9.9 | 45 | The flux rule assumes a stationary single loop and local laboratory time. |
+| 9.9 | 46 | Differentiate the sinusoidal flux. Static fields and perpendicular field-to-normal orientations give zero. |
+| 9.9 | 47 | A peak ratio needs a fixed window and calibrated positive threshold. The geometry supplies no applied waveform. |
+| 9.10 | 48 | Contract the path tangent with the four-metric. Null and spacelike paths cannot carry a clock. |
+| 9.10 | 49 | Pair the endpoints. Integrate the reference rate minus the interior rate with a specified transfer protocol. |
+| 9.10 | 50 | Eliminate coordinate duration. The finite outer clock needs its own lapse and support. |
+| 9.10 | 51 | Eliminate the central lapse between the clock and polar tide. Check the resulting gradient against direct curvature. |
+| 9.10 | 52 | Transferring a duration between the two residual terms leaves the observation unchanged. They remain unidentified. |
+| E | E1 | Reject only disjoint bounded intervals. Equality at the boundary is inconclusive. Random errors need a separate joint test. |
+
+[Foundations](../../scripts/section9_foundations.py), [shell identities](../../scripts/section9_shell.py) and [observables](../../scripts/section9_probes.py) run with the symbolic suite. The [tensor check](../../scripts/section9_tensor.py) compares second-order differences of the four-metric at 50-digit precision with analytic spatial derivatives in the moving frame. The [tests](../../tests/test_section9_tensor.py) include step halving, zero curvature and off-axis projections. The [edition check](../../scripts/validate_section9.py) compares displayed math in order, inline expressions within each subsection and derived benchmarks. CI does not prove the external rigidity theorem, solve a matter evolution problem or establish that any event occurred.
+
+The two synthetic examples have different parameters. For the translating shell in Section 9.8, the central null contraction is negative while the sampled wall density is positive. For the static model in Section 9.10, a finite clock offset implies a polar relative-acceleration gradient. Neither example contributes an empirical record to Appendix H.
+
 ---
 
 ## 5. Government Document Verification
@@ -158,4 +210,4 @@ Verification status markers:
 
 ---
 
-*Last updated: 2026-12-14*
+*Last updated: 2026-12-15*

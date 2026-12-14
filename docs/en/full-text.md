@@ -17,7 +17,7 @@
 
 **DOI:** [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270) \
 **Original manuscript:** March 2026 \
-**Working revision:** 2026-12-14 (unreleased) \
+**Working revision:** 2026-12-15 (unreleased) \
 **Classification:** UNCLASSIFIED — OPEN SOURCE ANALYSIS
 
 ---
@@ -27,6 +27,8 @@
 What can public records establish about the reported motion of unidentified aerial phenomena (UAP)? We examine the Nimitz, Gimbal and GoFast cases, separating sensor records from estimates that depend on timing, geometry or weather. The data do not identify a propulsion mechanism. We then ask whether Alcubierre warp metrics, nuclear fusion, the dynamical Casimir effect or metamaterials could account for the reported flight characteristics known as the "Five Observables".
 
 **Principal finding:** In our assessment, no reported UAP behavior examined here is directly excluded by a known conservation law or no-go theorem, and general relativity admits spacetime geometries with the unusual coordinate motion the reports describe. This is a statement of physical admissibility, not of occurrence or feasibility: public UAP data are generally too poorly calibrated to establish the extreme kinematics and absent signatures used as inputs, and no physically realizable, conserved, stable, and controllable source for the required stress-energy has been demonstrated. The remaining gap is of two kinds. Compact power, materials, and thermal management are engineering problems; realizing and controlling the source of a target metric is an open physics problem with no known route, not an engineering shortfall. GR already couples stress-energy to curvature, so the unresolved issue is source realization and control, not a separate energy-to-curvature conversion interaction. Claims of medium isolation, universal THz/DCE emission, or morphology–velocity sequences are not derived by the cited literature. A missing signal constrains a model only if its predicted strength and the calibrated detection limits make the signal observable (Appendix E).
+
+Section 9.8 gives a narrower result. Within our smooth, asymptotically flat global family of oblate metrics, requiring the dominant energy condition everywhere leaves only flat geometry. This restriction on one construction does not determine what caused any report.
 
 > This document is an independent scientific assessment. No classified information was used. Source access varies. [Appendix F](source-audit.md) covers the numbered bibliography. [Appendix G](auxiliary-audit.md) covers the auxiliary evidence. The authors’ unpublished notes could not be independently checked. They inform only the exploratory model in Sections 9.7–9.10.
 
@@ -795,203 +797,374 @@ For establishing UAP as beyond-current-technology:
 
 ### 9.1 Invariant Kinematics
 
-For a timelike reference worldline $x^\mu(\tau)$ the four-velocity $u^\mu=dx^\mu/d\tau$ satisfies $u_\mu u^\mu=-c^2$. Define the four-acceleration $a^\mu=u^\nu\nabla_\nu u^\mu$ and its invariant magnitude
+Use signature $(-,+,+,+)$, $x^0=ct$ and $[\nabla_\mu,\nabla_\nu]V^\rho=R^\rho{}_{\sigma\mu\nu}V^\sigma$ in a coordinate basis. On a future timelike worldline parametrized by proper time $\tau$, define
 
 $$
-\alpha = \sqrt{a_\mu a^\mu}
+u^\mu = \frac{dx^\mu}{d\tau},\qquad
+u_\mu u^\mu = -c^2,\qquad
+a^\mu = u^\nu \nabla_\nu u^\mu.
 $$
 
-An accelerometer on this worldline measures $\alpha$. On a geodesic it reads zero even if the coordinate acceleration is large. Relative acceleration across a cabin requires a separate calculation. [ref-122]
+Metric compatibility gives $2u_\mu a^\mu=d(u_\mu u^\mu)/d\tau=0$. In the instantaneous rest frame $a^{\hat 0}=0$, so the magnitude measured by an ideal accelerometer is
+
+$$
+\alpha = \sqrt{a_\mu a^\mu}.
+$$
+
+A geodesic gives $\alpha=0$ even at large coordinate acceleration. Relative acceleration across a cabin requires a separate calculation. [ref-122]
 
 ### 9.2 A Minimal Metric Ansatz
 
-The natural mathematical language is the 3+1 decomposition of spacetime,
+Take $N>0$ as the lapse, $\beta^i$ as the dimensionless shift and $\gamma_{ij}$ as the positive definite spatial metric. Expanding $\gamma_{ij}(dx^i+c\beta^i dt)(dx^j+c\beta^j dt)$ and adding the normal term gives
 
 $$
-ds^2 = -(N^2-\gamma_{ij}\beta^i\beta^j)c^2dt^2 + 2\gamma_{ij}\beta^j c\,dt\,dx^i + \gamma_{ij}dx^i dx^j,
+\begin{aligned}
+ds^2 &= -(N^2-\gamma_{ij}\beta^i\beta^j)c^2dt^2\\
+&\quad + 2\gamma_{ij}\beta^j c\,dt\,dx^i + \gamma_{ij}dx^i dx^j.
+\end{aligned}
 $$
 
-where N is the lapse, β<sup>i</sup> the shift vector, and γ<sub>ij</sub> the spatial metric. A compact toy model remains the Alcubierre family,
+The future unit normal has $n_\mu=(-N,0,0,0)$, $n^\mu=(1,-\beta^i)/N$ and $n_\mu n^\mu=-1$. Its observers have four-velocity $c n^\mu$, hence $dx^i/dt=-c\beta^i$ and $d\tau=N\,dt$. For the Alcubierre metric set $N=1$, $\gamma_{ij}=\delta_{ij}$ and $\beta^i=(-v_s f/c,0,0)$ with $v_s=dx_s/dt$. Substitution gives
 
 $$
 ds^2 = -c^2 dt^2 + (dx - v_s(t) f(r_s)\,dt)^2 + dy^2 + dz^2,
 $$
 
 $$
-r_s = \sqrt{(x - x_s(t))^2 + y^2 + z^2}, \qquad
-f(r_s) = \frac{\tanh[\sigma(r_s+R)] - \tanh[\sigma(r_s-R)]}{2\tanh(\sigma R)}.
+\begin{aligned}
+r_s &= \sqrt{(x-x_s(t))^2+y^2+z^2},\\
+f(r_s) &= \frac{\tanh[\sigma(r_s+R)]-\tanh[\sigma(r_s-R)]}
+{2\tanh(\sigma R)}.
+\end{aligned}
 $$
 
-This isolates a small set of tunable geometric parameters: bubble radius R, wall sharpness Σ = σR ∼ R/Δ, and speed profile v<sub>s</sub>(t). [ref-123]
+Here $R>0$ is a radius and $\sigma>0$ an inverse length. Since $f(0)=1$, the centre follows the normal with $ds^2=-c^2dt^2$ for any smooth prescribed $v_s(t)$. Timelikeness alone says nothing about how to generate this geometry. [ref-123]
 
 ### 9.3 Stress-Energy as the Core Constraint
 
-A propulsion hypothesis only becomes physics once its supporting stress-energy is specified through the Einstein field equations,
+The prescribed metric fixes the required total stress-energy tensor through
 
 $$
 G_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4} T_{\mu\nu}.
 $$
 
-For the future unit normal $n^\mu$ to a spatial slice, the Eulerian energy density is $\rho_E=T_{\mu\nu}n^\mu n^\nu$. For the Alcubierre metric with $\Lambda=0$ and $r_s>0$,
+Set $\Lambda=0$ below. Let $D_i$ and ${}^{(3)}R$ denote the spatial covariant derivative and scalar curvature of $\gamma_{ij}$. Use $\beta_i=\gamma_{ij}\beta^j$, $\partial_0=c^{-1}\partial_t$ and the sign convention
+
+$$
+\begin{aligned}
+K_{ij}&=\frac{D_i\beta_j+D_j\beta_i-\partial_0\gamma_{ij}}{2N},\\
+K_{\mathrm{tr}}&=\gamma^{ij}K_{ij}.
+\end{aligned}
+$$
+
+Define $\rho_E=T_{\mu\nu}n^\mu n^\nu$ and $j_i=-\gamma_i{}^\mu T_{\mu\nu}n^\nu$ using the spatial projector. Both have units of energy density. The physical momentum density is $j_i/c$. Project the field equation twice along $n$ and once each along $n$ and a spatial direction. The Gauss and Codazzi identities then give the [slice constraints](https://arxiv.org/pdf/gr-qc/0703035#page=60) (Gourgoulhon, Eqs. 4.63–4.66, with SI factors restored)
+
+$$
+\begin{aligned}
+{}^{(3)}R+K_{\mathrm{tr}}^2-K_{ij}K^{ij}
+ &=\frac{16\pi G}{c^4}\rho_E,\\
+D_j K^j{}_i-D_i K_{\mathrm{tr}}
+ &=\frac{8\pi G}{c^4}j_i.
+\end{aligned}
+$$
+
+These constraints leave the spatial evolution equations to be checked. On the flat slices above write $b=\beta^x=-v_s f/c$. The only potentially nonzero entries are $K_{xx}=\partial_x b$ and $K_{xA}=K_{Ax}=\partial_A b/2$ for $A=y,z$. The longitudinal square cancels. Hence
+
+$$
+\begin{aligned}
+K_{\mathrm{tr}}^2-K_{ij}K^{ij}
+ &=-\tfrac12[(\partial_y b)^2+(\partial_z b)^2],\\
+j_x&=\frac{c^4}{16\pi G}(\partial_y^2+\partial_z^2)b.
+\end{aligned}
+$$
+
+For $r_s>0$, $\partial_A b=-(v_s/c)f'(r_s)x^A/r_s$, so
 
 $$
 \rho_E = -\frac{c^2 v_s^2}{32\pi G}\,\frac{y^2+z^2}{r_s^2}\left(\frac{df}{dr_s}\right)^2 \le 0.
 $$
 
-Strict negativity requires nonzero speed, a nonzero radial gradient and a point off the motion axis. On the axis $y=z=0$ the transverse factor vanishes even in the wall. At the centre the smooth profile gives zero by continuity. Pfenning and Ford's thin-wall bound depends on their profile and sampling assumptions. [ref-124] Santiago, Schuster and Visser derive energy-condition violations for nontrivial Natário-class flows under their stated assumptions. [ref-125]
+A nonzero speed and gradient off the axis give negative density even at subluminal speed. This single observer suffices to refute the weak energy condition (WEC), which demands nonnegative density for every timelike observer. The density vanishes on the axis and by continuity at the centre. Pfenning and Ford's thin-wall bound uses additional profile and sampling assumptions. [ref-124]
+
+The central zero alone cannot establish the WEC. Differentiating the smooth profile gives $f''(0)=-2\sigma^2/\cosh^2(\sigma R)$. Each transverse second derivative of $f$ at the centre equals this radial value, giving $j_x=-c^3v_s f''(0)/(8\pi G)$. For finite positive $\sigma,R$ and $v_s\ne0$ this component is nonzero. An observer with unit timelike tangent $V=(n+w e_x)/\sqrt{1-w^2}$, with $e_x$ a unit spatial basis vector and $|w|<1$, measures at the centre
+
+$$
+T(V,V)=\frac{-2w j_x+w^2 T(e_x,e_x)}{1-w^2}.
+$$
+
+For finite stress, sufficiently small $w$ of the same sign as $j_x$ gives a negative result. This local calculation concerns the specified spherical profile. Santiago, Schuster and Visser derive a broader null energy condition violation for nontrivial Natário-class flows under their stated assumptions. [ref-125]
 
 ### 9.4 Conservative and Exotic Branches
 
-We distinguish a subluminal branch that seeks to satisfy the energy conditions from an exotic branch that permits violations. Bobrick and Martire motivate the former. Fuchs et al. report a numerical test for a constant-velocity shell. Acceleration remains open. Fell and Heisenberg illustrate a separate issue. Positive Eulerian density can coexist with WEC violations for other observers. [ref-126]
+We distinguish a subluminal branch seeking to satisfy energy conditions from an exotic branch permitting violations. Bobrick and Martire motivate the first. Fuchs et al. sampled observer directions and speeds for a constant-velocity shell. Finite sampling cannot cover all observers, and acceleration remains open. Fell and Heisenberg explicitly found local WEC violations despite nonnegative Eulerian density. [ref-126]
 
-Barzegar, Buchert and Vigneron (2026, preprint) question the identification of the shift with physical transport in the Fuchs construction. [ref-055b] A test would compare arrival times on the same receiver clock for a specified emission event and reference trajectory, with the exterior geometry and the source and receiver worldlines fixed.
+Barzegar, Buchert and Vigneron (2026, preprint) question the physical interpretation of the shift in the Fuchs construction. [ref-055b] A transport test must specify the payload and reference paths from one departure event to the same receiver worldline, fixing the exterior and endpoint clocks. Compare the two arrival readings on that receiver's clock. A shift component alone cannot determine which arrives first.
 
 ### 9.5 Dimensionless Control Parameters
 
-We compare models using the dimensionless ratios
+For a stated length scale $R>0$, use the dimensionless groups
 
 $$
-\beta_s = \frac{v_s}{c}, \qquad
-\Sigma = \sigma R \sim \frac{R}{\Delta}, \qquad
-\mathcal{A} = \frac{\alpha R}{c^2}, \qquad
-\mathcal{K} = K_{\max} R^4, \qquad
-\Xi = \frac{G|E|}{R c^4}.
+\begin{aligned}
+\beta_s &= \frac{v_s}{c},\qquad
+\Sigma = \sigma R \sim \frac{R}{\Delta},\\
+\mathcal{A} &= \frac{\alpha R}{c^2},\qquad
+\mathcal{K} = K_{\max} R^4,\\
+\Xi &= \frac{G|E|}{R c^4}.
+\end{aligned}
 $$
 
-These describe coordinate speed, wall sharpness, proper acceleration, curvature and energy compactness. For the Kretschmann scalar $K=R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}$ take $K_{\max}=\sup |K|$ on a stated domain. Specify the energy definition and frame for $E$. For $\alpha>0$ we define a kinematic diagnostic
+Here $\beta_s$ describes coordinate motion. For a thin wall $\Delta$ is a transition scale of order $1/\sigma$. The acceleration scale is $c^2/R$. For the Kretschmann scalar $K=R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}$ take $K_{\max}=\sup |K|$ on a stated domain. Its units are inverse length to the fourth power. This scalar alone cannot bound tides for unspecified observers. For $\Xi$ specify the energy, slice and frame. Integrating $\rho_E$ over a slice need not give the ADM energy. For $\alpha>0$ we also define
 
 $$
 \Gamma_{\mathrm{rel}} = \frac{a_{\mathrm{app}}}{\alpha}.
 $$
 
-Here $a_{\mathrm{app}}$ is the magnitude of the coordinate acceleration in a specified chart with a stated time coordinate and observer protocol. Changing the chart can change the ratio even in flat spacetime. When $\alpha=0$ and $a_{\mathrm{app}}>0$, report $\alpha/a_{\mathrm{app}}=0$. When both vanish, neither ratio is defined. A large ratio alone carries no evidence of curvature. [ref-127]
+Use the coordinate acceleration magnitude $a_{\mathrm{app}}$ in a specified chart, with a stated time coordinate and observation protocol. In flat spacetime let $x'=x-a_0 t^2/2$ with constant $a_0$ and unchanged $t$. Then $d^2x'/dt^2=d^2x/dt^2-a_0$, while $\alpha$ is unchanged. Thus even a large ratio need not indicate curvature. When $\alpha=0$ and $a_{\mathrm{app}}>0$, report $\alpha/a_{\mathrm{app}}=0$. If both vanish, neither ratio is defined. [ref-127]
 
 ### 9.6 Implication for the UAP Question
 
-A candidate model should give a timelike worldline, bound proper acceleration and tides, identify the required stress-energy and energy conditions, and predict a measurable quantity with uncertainty. An admissible trajectory alone leaves both the event and the propulsion mechanism undetermined. [ref-127]
+A candidate must supply timelike paths, bounds on proper acceleration and tides, a conserved source and explicit energy conditions. To test an arrival claim, specify permitted parameters, clock errors and a rejection rule before measuring the arrival difference. An admissible trajectory alone leaves the event and the mechanism undetermined. [ref-127]
 
 ### 9.7 An Exploratory Model of Layered Field-Shell Transport
 
 **Exploratory supplement (Sections 9.7–9.10).** The preceding assessment stands independently of this example. We list Fowler's *The Watchers II* as narrative background. [ref-128] Our unpublished compilation supplies prompts for constructing a model. We have no page-level attribution of individual motifs to Fowler. NASA's calibration and metadata requirements explain why such accounts cannot determine model parameters. [ref-129]
 
-Consider a core inside a thin shell, optionally nested within a larger carrier. The design target is subluminal transport with ordinary sources. In ADM variables we prescribe an approximately uniform interior lapse and nearly Euclidean spatial metric
+We test a subluminal core inside a single shell. A larger carrier would require separate boundary data. Work in a chart inertial at spatial infinity with $x^0=ct$ and $\Lambda=0$. Let $X^i(t)$ be the prescribed centre and a dot denote $d/dt$. In the core we seek
 
 $$
-N(\mathbf{x},t)\approx N_0,\qquad
-\gamma_{ij}(\mathbf{x},t)\approx \delta_{ij},\qquad
-\beta^i(\mathbf{x},t)\approx \beta^i_0(t)\qquad (r<R_c),
+\begin{aligned}
+q^i &= x^i-X^i(t),\qquad U^i=\dot X^i/c,\\
+N &\approx N_0,\quad \gamma_{ij}\approx\delta_{ij},\quad
+\beta^i\approx B^i(t).
+\end{aligned}
 $$
 
-and localize strong gradients in a shell of thickness $\Delta$. Observers moving along the slice normals have proper acceleration
+Here $N_0>0$ is constant. Small deviations of the metric do not bound its derivatives. Projecting the derivative of $n_\mu=-N\partial_\mu x^0$ onto a slice and using $n^\mu n_\mu=-1$ gives the normal observer's [proper acceleration](https://arxiv.org/pdf/gr-qc/0703035#page=44),
 
 $$
-a_i = c^2 D_i \ln N.
+a_i=c^2 n^\mu\nabla_\mu n_i=c^2 D_i\ln N.
 $$
 
-An observer following the slice normal has zero proper acceleration where $N$ is spatially constant. Whether that observer remains inside a moving shell depends on the worldline and the trajectory of the boundary. We take the shell models of Bobrick and Martire and Fuchs et al. as motivation only. [ref-130]
+A spatially constant lapse makes these observers geodesic. Keeping one of them at the centre requires a separate velocity condition. We use the shell constructions of Bobrick and Martire and Fuchs et al. only as motivation. [ref-130]
 
-The corresponding effective source can be written schematically as
+**Source test.** We propose five sectors for bookkeeping. They represent electromagnetic fields, plasma, shell material, the interior medium and a possible renormalized vacuum term. With $a$ labelling a sector and $Q_a^\nu$ its exchange with the others, require
 
 $$
-T^{\mathrm{eff}}_{\mu\nu} =
-T^{\mathrm{EM}}_{\mu\nu} +
-T^{\mathrm{plasma}}_{\mu\nu} +
-T^{\mathrm{shell}}_{\mu\nu} +
-T^{\mathrm{env}}_{\mu\nu} +
-T^{\mathrm{vac}}_{\mu\nu}.
+\begin{aligned}
+T^{\mathrm{req}}_{\mu\nu}&=\frac{c^4}{8\pi G}G_{\mu\nu},\\
+T^{\mathrm{eff}}_{\mu\nu}&=\sum_a T^{(a)}_{\mu\nu},\qquad
+\nabla_\mu T_{(a)}^{\mu\nu}=Q_a^\nu,\\
+\sum_a Q_a^\nu&=0,\qquad T^{\mathrm{eff}}_{\mu\nu}=T^{\mathrm{req}}_{\mu\nu}.
+\end{aligned}
 $$
 
-The terms denote electromagnetic fields, boundary plasma, shell material, an interior support medium and a possible semiclassical correction. A source model must supply their dynamics and show that their sum is conserved and agrees with the tensor required by the metric. The decomposition is our proposal. A momentum budget must specify the system boundary and any external fluxes.
+The contracted Bianchi identity $\nabla_\mu G^{\mu\nu}=0$ conserves the required tensor automatically. It supplies no constitutive laws for these sectors. A candidate must specify their equations and initial data, avoid counting interaction energy twice, reproduce all ten symmetric components and account for boundary fluxes. Passing the four constraints alone leaves the spatial evolution equations and stability to be checked. No such matter solution is supplied here.
 
-We use two analogies as thought experiments. Silence could motivate a question about sound transmission, and a sensation of suspension could motivate a free-fall model. The unpublished notes are unavailable for independent checking. We assign no frequency, measured parameter or common cause to these motifs. [ref-131]
+Silence might suggest testing acoustic transmission and a sensation of suspension might suggest free fall. The unpublished notes cannot be independently checked. We infer no frequency, measured parameter or common cause from these analogies. [ref-131]
 
 ### 9.8 A Trial Geometry for an Oblate Shell
 
-We choose an oblate geometry to illustrate a possible oval outline. The notes cannot determine a shape or axis ratio. [ref-132] An apparent outline also depends on the observer and light propagation (Section 3.3.1). We choose the aspect ratio and centre the spatial coordinates on the shell. Set
+**Geometry and domain.** We choose the aspect ratio as a free input. [ref-132] An apparent outline also depends on the observer and light propagation (Section 3.3.1). Use fixed positive semiaxes and define
 
 $$
-\chi^2 = \frac{x^2+y^2}{R_\perp^2} + \frac{z^2}{R_z^2}, \qquad
-\varepsilon = \frac{R_z}{R_\perp} < 1,
+\begin{aligned}
+\chi^2 &=\sum_i d_i(q^i)^2,\qquad 0<\varepsilon=R_z/R_\perp<1,\\
+d_x&=d_y=R_\perp^{-2},\qquad d_z=R_z^{-2}.
+\end{aligned}
 $$
 
-where $R_\perp$ and $R_z$ are the positive equatorial and polar semiaxes. For $\Sigma>0$ use the even profile from Section 9.2 in dimensionless form
+For finite $\Sigma>0$, the hyperbolic addition identities give
 
 $$
-f(\chi) = \frac{\tanh[\Sigma(\chi+1)]-\tanh[\Sigma(\chi-1)]}{2\tanh\Sigma}, \qquad
-\Sigma \sim \frac{R_\perp}{\Delta}.
+\begin{aligned}
+f(\chi) &= \frac{\tanh[\Sigma(\chi+1)]-\tanh[\Sigma(\chi-1)]}{2\tanh\Sigma}\\
+&=\frac{1+\cosh(2\Sigma)}{\cosh(2\Sigma\chi)+\cosh(2\Sigma)}.
+\end{aligned}
 $$
 
-**Central regularity.** A one-sided profile $[1-\tanh(\Sigma(\chi-1))]/2$ has a nonzero radial derivative at zero. Along the equator $\chi=|x|/R_\perp$, so the two spatial slopes disagree at the centre. The even profile is analytic in $\chi^2$ near zero, with $f(0)=1$ and $f'(0)=0$. In the thin-wall limit $\Sigma\gg1$, the transition near $\chi=1$ has equatorial scale $\Delta$ and polar scale $\varepsilon\Delta$. Using the shell and metric notation as background [ref-133], we propose
+This even profile has $0<f\le1$ and $f(0)=1$. The one-sided alternative $[1-\tanh(\Sigma(\chi-1))]/2$ has nonzero slope at zero, so $\chi=|q^x|/R_\perp$ on the equatorial axis gives a cusp. For $\Sigma\gg1$ the equatorial and polar transition scales are $R_\perp/\Sigma$ and $R_z/\Sigma$ in coordinates. Proper thickness requires the spatial metric. Building on the notation in [ref-133], we propose
 
 $$
-N = 1 + (N_0-1)f(\chi), \qquad
-\beta^i = \beta_0^i(t)\,f(\chi), \qquad
-\gamma_{ij} = \delta_{ij} + 4\,h_{ij}\,f(\chi)\,[1-f(\chi)].
+\begin{aligned}
+N &= 1+(N_0-1)f,\qquad \beta^i=B^i(t)f,\\
+\gamma_{ij}&=\delta_{ij}+4h_{ij}f(1-f).
+\end{aligned}
 $$
 
-Take $N_0>0$, a smooth shift amplitude $\beta_0^i(t)$ and a constant symmetric $h_{ij}$ with eigenvalues greater than $-1$. Since $0\le 4f(1-f)\le1$, the spatial metric remains positive definite. The choice $N_0=1$, $h_{ij}=0$ returns to unit lapse and flat slices. Nontrivial localized shifts in that class face the energy-condition restrictions of Section 9.3. [ref-125]
+Take smooth $X,B$ and a constant symmetric $h$ with eigenvalues greater than $-1$. The multiplier $4f(1-f)$ lies in $[0,1]$, so $\gamma$ is uniformly positive definite. The lapse lies between $1$ and $N_0$ and $\det g=-N^2\det\gamma$ in the $x^0$ convention. This gives Lorentzian signature and a timelike gradient of the time function.
 
-**Far field.** If these expressions extend to infinity, $\chi\ge r/R_\perp$ for Euclidean radius $r$. The spatial perturbation and its first spatial derivatives decay at least as fast as $\exp(-2\Sigma r/R_\perp)$. Using the ADM surface integral [ref-133a], we find that area times the first spatial derivatives tends to zero, giving zero ADM energy for this global extension. A model aiming at the positive ADM mass reported by Fuchs et al. needs a different exterior. [ref-055a] A local model must specify the matching surface, induced metric and extrinsic curvature on each side, including any surface stress required by a jump. The source fields, energy conditions and dynamical stability remain unverified.
+On a fixed core $\chi\le\chi_c<1$, monotonicity gives $\eta=1-f(\chi_c)$ as an upper bound on $1-f$. Thus $|N-N_0|\le |1-N_0|\eta$, $\|\beta-B\|\le\|B\|\eta$ and $\|\gamma-\delta\|_2\le4\|h\|_2\eta$. These component bounds make the approximations in Section 9.7 testable in the chosen chart.
+
+**Motion.** Substituting $dx^i=dq^i+U^i dx^0$ gives the shift in the moving chart and the normal flow there,
+
+$$
+\beta_{\mathrm{com}}^i=B^i f+U^i,\qquad
+\frac{dq^i}{dt}=-c(B^i f+U^i).
+$$
+
+The central normal follows the centre exactly if $B=-U$ throughout. It then has zero proper acceleration by reflection symmetry of $N$. Other normals can drift. A point at fixed $q$ is timelike only if $\gamma_{ij}(U^i+\beta^i)(U^j+\beta^j)<N^2$. A surface $\chi=\chi_b>0$ can have tangential slip. With $m_i=\partial_i\chi$, its normal covector is $(-U^i m_i,m_i)$ in the exterior chart. Its world tube is timelike precisely when
+
+$$
+\gamma^{ij}m_i m_j-\frac{[(U^i+\beta^i)m_i]^2}{N^2}>0.
+$$
+
+Neither condition follows from $|U|<1$ alone. The shift in moving coordinates tends to $U$ at infinity. We evaluate asymptotic charges in the original chart.
+
+**Local curvature.** At the centre the even profile gives, with no sum over repeated component labels in the derivative formulas,
+
+$$
+\begin{aligned}
+\mathcal C&=\frac{\Sigma^2}{\cosh^2\Sigma},\quad f=1-\mathcal C\chi^2+O(\chi^4),\\
+f_{,ij}(0)&=-2\mathcal C d_i\delta_{ij},\\
+\gamma_{ij,kl}(0)&=8\mathcal C h_{ij}d_k\delta_{kl}.
+\end{aligned}
+$$
+
+Here commas denote spatial derivatives. All first spatial derivatives vanish there, as does $\partial_0\gamma$, so $K_{ij}=0$. With $G_{nn}=G_{\mu\nu}n^\mu n^\nu$, the spatial Riemann tensor in these locally Cartesian coordinates and the Hamiltonian constraint give, for distinct $i,j,k$,
+
+$$
+\begin{aligned}
+{}^{(3)}R_{ijij}&=-4\mathcal C(d_i h_{jj}+d_j h_{ii}),\\
+{}^{(3)}R_{ikjk}&=-4\mathcal C d_k h_{ij},\\
+G_{nn}&=\tfrac12{}^{(3)}R
+=\sum_{i<j}{}^{(3)}R_{ijij}.
+\end{aligned}
+$$
+
+Thus for $h_{ij}=h_*\delta_{ij}$, $G_{nn}=-8\mathcal C h_*\sum_i d_i$. Any $h_*>0$ violates the weak energy condition (WEC) at the centre, independently of the exterior. The choice $h_*<0$ passes only this one density test.
+
+On the central normal with $B=-U$ use the orthonormal spatial axes in the moving chart. The moving shift is $U(1-f)=O(\chi^2)$, the spatial metric is stationary there, and mixed time and space derivatives of the shift vanish at the origin. The time-time metric component is $-N^2+O(\chi^4)$. Hence $R_{0i0j}=N_0 N_{,ij}$ there. In the frame of Section 9.9 this yields
+
+$$
+\mathsf E_{ij}(0)=\frac{N_{,ij}(0)}{N_0}
+=\frac{2\mathcal C(1-N_0)}{N_0}d_i\delta_{ij}.
+$$
+
+Zero central proper acceleration therefore leaves a calculable tidal signal. For flat slices ($h=0$), Section 9.3 also generalizes to an arbitrary lapse and shift amplitude $B$ with Euclidean spatial products,
+
+$$
+G_{nn}=-\frac{|B|^2|\nabla f|^2-(B\cdot\nabla f)^2}{4N^2}.
+$$
+
+Indeed $K_{ij}=(B_i f_{,j}+B_j f_{,i})/(2N)$. At nonzero $B$ any nonparallel gradient gives negative density. The unit-lapse case also falls under the restrictions in [ref-125].
+
+**A global obstruction.** Extend these data smoothly over each complete, boundaryless $\mathbb R^3$ slice. At fixed time $\chi\ge |q|/R_\perp$. The profile and its derivatives decay exponentially with $r=|x|$, as do $\gamma-\delta$ and $K_{ij}$, including the term from translation. In the asymptotic chart the ADM integrals in SI units are [ref-133a]
+
+$$
+\begin{aligned}
+E_{\mathrm{ADM}}&=\frac{c^4}{16\pi G}\lim_{r\to\infty}
+\oint_{S_r}(\partial_j\gamma_{ij}-\partial_i\gamma_{jj})\,dS^i,\\
+P_i&=\frac{c^3}{8\pi G}\lim_{r\to\infty}
+\oint_{S_r}(K_{ij}-K_{\mathrm{tr}}\gamma_{ij})\,dS^j.
+\end{aligned}
+$$
+
+Both vanish since the area grows as $r^2$. This is a boundary calculation. It does not imply vanishing local curvature or density.
+
+Now require the total stress tensor to satisfy the dominant energy condition (DEC) at every point throughout an open time interval. For every future timelike $v$, the energy current $-T^\mu{}_\nu v^\nu$ must vanish or be future causal. In particular $\rho_E\ge\|j\|_\gamma$ on each slice in the units of Section 9.3. The data are smooth, uniformly comparable to Euclidean space, asymptotically flat with integrable sources, and $K_{\mathrm{tr}}=O(r^{-s})$ for any $s>2$. With $E_{\mathrm{ADM}}=c|P|=0$, [Huang and Lee, Corollary 4](https://arxiv.org/pdf/1706.03732v3#page=2) implies a Minkowski embedding of the initial data with their second fundamental form. This is an assertion about the data on a slice.
+
+At the centre $K_{ij}=0$, so the [Gauss equation](https://arxiv.org/pdf/gr-qc/0703035#page=35) would force every spatial curvature component there to vanish. The mixed components above require all off-diagonal $h_{ij}=0$. The three pair sums $h_{ii}/d_i+h_{jj}/d_j=0$ then force all three diagonal entries to vanish. With $h=0$ the negative-density test forces $B=0$ at every time. For this remaining lapse-only metric, direct contraction gives $G_{nn}=G_{ni}=0$ and
+
+$$
+G_{ij}=\frac{\delta_{ij}\nabla^2N-\partial_i\partial_j N}{N}.
+$$
+
+At zero density and flux, any nonzero principal stress would give an observer boosted along that axis a spacelike energy current, violating the spacetime DEC. At the centre the two transverse second derivatives in each diagonal entry have the same sign unless $N_0=1$. Thus **only the flat geometry satisfies the DEC everywhere in this global family**. A coordinate choice of $X(t)$ in that limit produces no shell.
+
+This deduction uses a specific smooth global profile and the DEC. It leaves open other exteriors, weaker source conditions and different profiles. To seek the positive ADM mass reported by Fuchs et al. one must change the exterior. [ref-055a] For a local patch with a timelike boundary, [match the induced metric](https://arxiv.org/pdf/gr-qc/0402099#page=12) and match the boundary extrinsic curvature or supply the surface stress fixed by its jump. Local violations inside a retained patch persist. No matched solution, formation mechanism or stability proof is assumed.
+
+**Reproducibility check.** In a synthetic example take $R_\perp=2$ m, $R_z=1$ m, $\Sigma=2$, $N_0=0.9$, $h_*=0.1$ and $X=0.2ct\,\mathbf e_x$ with $B=-U$. Computing the four-dimensional curvature in the exterior chart and using the constraints in the moving chart give $G_{nn}=-0.339124$ at the centre and $+0.500846$ at $q=(1.2,0,0.8)$ m on $\chi=1$, both in $\mathrm{m}^{-2}$. The central $\mathsf E_{zz}$ is $0.062801$ $\mathrm{m}^{-2}$. For the null vector $k=n+e_x$ with unit spatial leg $e_x$, $g(k,k)=0$ removes the trace term. The separate central contraction $G_{\mu\nu}k^\mu k^\nu=-0.276323$ $\mathrm{m}^{-2}$ directly violates the null energy condition (NEC). WEC failure alone would not imply this. These values test the implementation. They do not fit a reported event.
 
 ![Oblate profile and a separate spherical energy-density section with a zero on the axis](../../latex/figures/shell.png)
 
-Two distinct examples at $\Sigma=6$ in the $y=0$ plane. (A) Oblate profile with $\varepsilon=0.55$. The contour marks $\chi=1$. (B) Normalized Eulerian energy density of the spherical Alcubierre example in Section 9.3 for nonzero speed. It vanishes on the dashed axis. Panel B gives no source for panel A.
+Two distinct examples at $\Sigma=6$ in the $y=0$ plane with the centre at the origin. (A) Oblate profile with $\varepsilon=0.55$. The contour marks $\chi=1$. (B) Normalized Eulerian energy density of the spherical Alcubierre example in Section 9.3 for nonzero speed. It vanishes on the dashed axis. Panel B gives no source for panel A.
 
 ### 9.9 Tidal and Electromagnetic Constraints
 
-For nearby freely falling worldlines in an orthonormal frame along a reference geodesic, linear geodesic deviation gives
+**Relative acceleration.** Let $u$ and $\xi$ be commuting tangent and separation fields of a timelike geodesic family. With $[\nabla_\mu,\nabla_\nu]V^\rho=R^\rho{}_{\sigma\mu\nu}V^\sigma$, torsion freedom and $\nabla_u u=0$ give $\nabla_u\nabla_u\xi=[\nabla_u,\nabla_\xi]u$. In a parallel-transported orthonormal frame with $e_{\hat{0}}=u/c$, exchanging the last two curvature indices gives the minus sign in the [linear deviation equation](https://arxiv.org/pdf/gr-qc/9712019#page=94).
 
 $$
-\frac{D^2 \xi^{\hat{i}}}{d\tau^2} = - c^2 R^{\hat{i}}{}_{\hat{0}\hat{j}\hat{0}}\,\xi^{\hat{j}},
+\frac{D^2 \xi^{\hat{i}}}{d\tau^2} = -c^2 R^{\hat{i}}{}_{\hat{0}\hat{j}\hat{0}}\,\xi^{\hat{j}}.
 $$
 
-Let $\mathsf{E}_{ij}=R_{\hat{0}\hat{i}\hat{0}\hat{j}}$ in that frame. Use its spectral norm (largest absolute eigenvalue) over the occupied spacetime region $\mathcal W$. For separations $\|\xi\|_2\le L_c$ the linear tidal acceleration obeys
+The tidal matrix $\mathsf{E}_{ij}=R_{\hat{0}\hat{i}\hat{0}\hat{j}}$ is symmetric by pair exchange. For each specified freely falling observer, $\|\mathsf{E}\xi\|_2\le\|\mathsf{E}\|_2\|\xi\|_2$, where $\|\mathsf{E}\|_2$ is the largest absolute eigenvalue. Bound the spatial separation by $L_c$ throughout the sampled region and duration $\mathcal W$. The linear relative acceleration and its dimensionless bound then satisfy
 
 $$
 \Delta a_{\mathrm{tidal}} \le c^2 L_c \sup_{\mathcal W}\|\mathsf{E}\|_2.
 $$
 
-In units of terrestrial gravity the bound is
-
 $$
 \Theta = \frac{c^2 L_c}{g_\oplus}\sup_{\mathcal W}\|\mathsf{E}\|_2.
 $$
 
-The design target $\Theta\ll1$ limits the gravitational contribution. Assess proper acceleration, exposure duration, support forces and higher-order variation across the cabin separately. [ref-134]
+Here $g_\oplus$ is standard gravity. A small $\Theta$ limits only this contribution. A large upper bound need not be attained. To test a predicted signal, specify the separation, orientation and waveform, bound higher-order terms and account for support forces, rotation and exposure time. [ref-134]
 
-For a specified stationary conducting loop in a local laboratory frame, Faraday's law gives
-
-$$
-\mathcal{E}_{\mathrm{ind}} = -\frac{d\Phi_B}{dt}, \qquad
-\Phi_B = \int \mathbf{B}\cdot d\mathbf{A},
-$$
-
-and a simple disturbance diagnostic is
+**Induction.** Use a stationary, single-turn loop in a small laboratory where curvature and frame corrections are negligible. With a fixed oriented surface $S$ and local laboratory time $t_\ell$, [Faraday's law](https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/cha10faraday_law.pdf#page=3) gives
 
 $$
-\Pi_{\mathrm{EMI}} = \frac{|\mathcal{E}_{\mathrm{ind}}|}{\mathcal{E}_{\mathrm{crit}}},
+\mathcal{E}_{\mathrm{ind}} = -\frac{d\Phi_B}{dt_\ell}, \qquad
+\Phi_B = \int_S \mathbf{B}\cdot d\mathbf{A}.
 $$
 
-Specify the circuit response and disturbance waveform before assigning a positive threshold $\mathcal{E}_{\mathrm{crit}}$. Induction offers a test of one coupling mechanism. This ratio is our proposed diagnostic. The notes supply neither the threshold nor a link between induction, buzzing and light emission.
-
-### 9.10 Missing-Time Decomposition and Non-Claims
-
-We use the following bookkeeping convention for a reported time gap
+For a planar loop of area $A$ and uniform applied field $B_p\cos(\omega t_\ell)$ along a fixed direction at angle $\theta$ to the normal, neglect self-fields. Differentiating $\Phi_B=A B_p\cos\theta\cos(\omega t_\ell)$ gives
 
 $$
-\Delta t_{\mathrm{gap}} = \Delta t_{\mathrm{geom}} + \Delta t_{\mathrm{neuro}} + \Delta t_{\mathrm{recon}},
+\mathcal{E}_{\mathrm{ind}} = A B_p\omega\cos\theta\sin(\omega t_\ell).
 $$
 
-with
+A static field or $\theta=\pi/2$ gives a null control. For a positive peak threshold referred to the loop input, define
 
 $$
-\Delta t_{\mathrm{geom}} = \int (1-\Lambda_t)\,dt_\infty, \qquad
-\Lambda_t = \frac{d\tau_{\mathrm{in}}}{dt_\infty}.
+\Pi_{\mathrm{EMI}} = \frac{\max_{t_\ell\in I}|\mathcal{E}_{\mathrm{ind}}|}{\mathcal{E}_{\mathrm{crit}}}.
 $$
 
-The geometric term compares clock readings under a specified synchronization and signal-transfer protocol. The other terms represent changes in memory encoding or retrieval and subsequent reconstruction. The decomposition assumes additivity and does not identify the terms from testimony alone.
+Fix the window $I$, waveform, bandwidth and circuit transfer function before calibrating the threshold. The induced emf need not equal the terminal voltage. The metric supplies neither a field waveform nor a prediction of interference, sound or light.
 
-Normalize $t=t_\infty$ at infinity. Along the Eulerian flow, $d\tau=N\,dt$, so $\Lambda_t\approx N_0$ while the clock remains in the nearly uniform core. For a constant $N_0$ the predicted difference is approximately $(1-N_0)\Delta t_\infty$. The trial profile leaves $N_0$ free. Outer compactness alone cannot fix the interior lapse without a source model and matching conditions.
+### 9.10 Clock Comparisons and Reported Time Gaps
+
+**Clocks.** For each clock $a$ (interior or reference), substitute its path into $ds^2=-c^2d\tau_a^2$. In the chart of Section 9.8 with $t$ normalized at infinity, set $w_a^i=\dot x_a^i/c+\beta^i$. The [rate along a timelike path](https://arxiv.org/pdf/gr-qc/0703035#page=77) is
+
+$$
+\lambda_a = \frac{d\tau_a}{dt} = \sqrt{N^2-\gamma_{ij}w_a^i w_a^j}>0.
+$$
+
+Evaluate the fields on each path. Only normal motion ($w_a^i=0$) gives $\lambda_a=N$. Compare elapsed proper times between specified events. For endpoints paired at common $t_1,t_2$ by a fixed protocol,
+
+$$
+\begin{aligned}
+\Delta t_{\mathrm{geom}} &= \Delta\tau_{\mathrm{ref}}-\Delta\tau_{\mathrm{in}} \\
+&= \int_{t_1}^{t_2}(\lambda_{\mathrm{ref}}-\lambda_{\mathrm{in}})\,dt.
+\end{aligned}
+$$
+
+The rates depend on the chart. The proper intervals for fixed endpoints are invariant. Specify clock paths and either common departure and reunion or a calibrated [two-way link](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=911076) with delay, asymmetry, motion and drift corrections. A coordinate lapse alone is insufficient.
+
+**Static example.** Fix the centre and set $\beta^i=0$, $h_{ij}=0$. Hold the clocks at $\chi=0$ and $\chi_r=2$. The outer clock requires support. Compare them by a reciprocal link in the static frame. With $\delta=1-N_0$ and $f_r=f(\chi_r)$, their rates are $1-\delta$ and $1-\delta f_r$. Eliminating the common coordinate duration gives
+
+$$
+\Delta t_{\mathrm{geom}} = \Delta\tau_{\mathrm{ref}}\,
+\frac{\delta(1-f_r)}{1-\delta f_r}.
+$$
+
+For $R_\perp=2$ m, $R_z=1$ m, $\Sigma=6$, $\delta=10^{-6}$ and $\Delta\tau_{\mathrm{ref}}=100$ s, $f_r\approx6.14425\times10^{-6}$ gives about $99.9994$ microseconds. The offset vanishes for $N_0=1$ or equal lapse at the clocks. This tests a prescribed geometry only. The nontrivial static example violates the dominant energy condition (Section 9.8). No clock data fix $N_0$ here.
+
+**Joint clock and tide test.** For this static example put $z_c=\Delta t_{\mathrm{geom}}/\Delta\tau_{\mathrm{ref}}$. Eliminate $N_0$ using $1-z_c=N_0/N(\chi_r)$ and the central Hessian in Section 9.8,
+
+$$
+\mathsf E_{zz}(0)=
+\frac{2\mathcal C}{R_z^2}\frac{z_c}{(1-f_r)(1-z_c)}.
+$$
+
+The central free-fall gradient $-c^2\mathsf E_{zz}$ is about $-1.59\times10^8$ $\mathrm{s}^{-2}$ for those inputs. Even a small clock offset can imply strong differential acceleration. This is the infinitesimal separation limit along the polar axis. The held reference clock is outside the free-fall pair. With geometry and timing protocol fixed independently, incompatible simultaneous clock and gradiometer intervals reject this profile. Varying the radii or sharpness after measurement would change the test.
+
+**Reports.** As a bookkeeping hypothesis, assume signed contributions in the same time units.
+
+$$
+\Delta t_{\mathrm{gap}} = \Delta t_{\mathrm{geom}} + \Delta t_{\mathrm{neuro}} + \Delta t_{\mathrm{recon}}.
+$$
+
+The latter two terms represent encoding or retrieval and subsequent reconstruction. Adding any duration to one and subtracting it from the other preserves the sum. Even independent clocks leave this split unidentified. Test the clock term separately (Appendix E).
 
 Clancy et al. studied errors in word-list recall and recognition in groups defined by self-reported experiences. Cheyne et al. examined experiences accompanying sleep paralysis, including a sensed presence and chest pressure. Neither study measures clock discrepancies, tests our additive model or identifies the cause of an individual report. [ref-136]
 
@@ -1161,21 +1334,27 @@ Entries 01–37 use the [release archive’s file order](https://documents2.theb
 
 ## Appendix E: Falsification Criteria for the Warp Bubble Framework
 
-The generic label “warp bubble” is not yet a sufficiently specified empirical hypothesis to produce a unique spectrum, morphology, or medium-interaction prediction. It becomes falsifiable only when a model states its metric, supporting stress-energy, formation history, matter coupling, quantum state, observer, and detector thresholds in advance. Appropriate tests would then include:
+A test can exclude one parameter choice without resolving the entire source problem. State which inputs are fixed independently, which can vary and which observables are predicted. A family is excluded only if every allowed choice fails a joint test.
 
-**1. Kinematic prediction failure.** A preregistered model must predict invariant or observer-specific trajectories with uncertainty, including the proper acceleration of the vehicle and occupants. Repeatable calibrated measurements outside that prediction would falsify that model. Examples are structural deformation or onboard accelerometer readings showing large proper acceleration where the model predicts geodesic transport.
+**Decision rule.** Fix the observable, duration, geometry, backgrounds, sensitivity, controls and stopping rule before examining outcomes. For a scalar prediction $p$ and corrected reading $y$, assume validated absolute error bounds $b_p,b_y\ge0$ covering model and measurement errors respectively. If both bounds hold, the two intervals share a true value. By the triangle inequality, reject the fixed prediction if
 
-**2. Curvature prediction failure.** A null result constrains a model only when the model predicts a curvature or strain signal above the instrument's stated sensitivity and backgrounds.
+$$
+|y-p|>b_y+b_p.
+$$
 
-**3. Matter-coupling prediction failure.** Claims of suppressed shock, drag, heating, cavitation, or wake require quantitative fluid/matter calculations. Observations inconsistent with those preregistered outputs would falsify that construction.
+For Section 9.10 take hypothetical bounds of $1$ microsecond each. A controlled reading of zero would exclude that fixed offset. These tolerances are illustrative. A nondetection with an upper limit larger than the prediction is inconclusive. For random errors, preregister a joint prediction region accounting for covariance, systematic uncertainties, multiple comparisons, false-alarm rate and power. A statistical rejection is conditional on that error model.
 
-**4. Radiation prediction failure.** Absence of a band is probative only after an explicit quantum-field calculation predicts a spectrum and flux above detector thresholds. There is currently no generic DCE or THz prediction to falsify.
+**1. Motion.** Specify the observer, clock and trajectory. A calibrated accelerometer can test geodesic motion. Deformation also requires a material and support model.
 
-**5. Source inconsistency.** A proposed metric is physically undermined if its source violates its own stated conservation, energy-condition, quantum-inequality, causality, formation, or stability requirements.
+**2. Curvature.** Compare predicted relative acceleration along a known baseline to a differential measurement. A measured excess can contradict an upper bound. A null cannot exclude an upper bound that permits zero.
 
-**6. Conventional resolution of the observations.** If calibrated data establish ordinary causes for the motivating cases, the evidential motivation for applying any warp model to those cases collapses even though the mathematical metric remains a valid formal solution.
+**3. Matter coupling.** A claim of suppressed shock, drag, heating, cavitation or wake requires a quantitative prediction and comparison to a matched conventional control.
 
-**Note:** No morphology–velocity sequence has been derived, so absence of such a correlation is not a valid falsification criterion. Tests constrain a specified physical model, not general relativity or every possible exotic propulsion proposal.
+**4. Radiation and induction.** Fix the source, state, propagation and instrument response. There is no generic prediction of dynamical Casimir or terahertz emission. A calibrated loop tests a specified magnetic flux history.
+
+**5. Source consistency.** Failure of a required field equation, matching condition, conservation law or energy condition already rules out the proposed metric and source together. State applicable quantum bounds, causal assumptions, formation history and stability requirements separately.
+
+**6. Event attribution.** A conventional explanation can remove the motivation for a given case. It leaves the mathematical geometry open to separate analysis. No morphology–velocity relation follows from this trial profile.
 
 ---
 

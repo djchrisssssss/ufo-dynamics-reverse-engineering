@@ -83,6 +83,10 @@ UFO-dynamics-reverse-engineering/
 - ID format: `sNN-NNN` (section + 3-digit sequential number)
 - Sections: s01–s09 (main), sA1–sA4 (appendices A–D; Appendix E has no statistics file)
 
+### Section 9
+- Keep display expressions in Markdown and LaTeX identical, including the Appendix E rejection rule. Keep label order and both verification-report tables synchronized. Run the unit suite and scripts/verify_symbolic.py. Use scripts/section9_tensor.py to print the two independent tensor evaluations.
+- The synthetic calculations are separate from the empirical inventory. The proof uses an external rigidity theorem and assumptions documented in references/per-section/s09-references.md.
+
 ### Reference Files
 - Per-section: `sNN-references.md`
 - Appendix H uses verification_note in data/statistics and references/quantitative-audit.json for translations, locations and historical groups. Regenerate with python3 scripts/quantitative_audit.py --write. Preserve the distinction between recomputed and source_checked.

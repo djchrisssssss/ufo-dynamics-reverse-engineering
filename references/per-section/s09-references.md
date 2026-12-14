@@ -27,7 +27,17 @@
 13. [src-071] Fowler, R.E. *The Watchers II.* Wild Flower Press (1995).
 
 14. [src-074] Barzegar, H., Buchert, T. & Vigneron, Q. "General formalism, classification, and demystification of the current warp-drive spacetimes." [arXiv:2602.16495v1](https://arxiv.org/abs/2602.16495v1) (2026), pp. 21, 27.
-15. [src-075] Huang, L.-H. & Lee, D.A. "Equality in the Spacetime Positive Mass Theorem." *Communications in Mathematical Physics* 376, 2379–2407 (2020). https://doi.org/10.1007/s00220-019-03619-w · [Definition 2.8](https://arxiv.org/pdf/1706.03732#page=5)
+15. [src-075] Huang, L.-H. & Lee, D.A. "Equality in the Spacetime Positive Mass Theorem." *Communications in Mathematical Physics* 376, 2379–2407 (2020). https://doi.org/10.1007/s00220-019-03619-w · [Corollary 4, pp. 2–3](https://arxiv.org/pdf/1706.03732v3#page=2) and [Definition 2.8, p. 5](https://arxiv.org/pdf/1706.03732v3#page=5)
+
+## Derivations and direct links added in the Section 9 revision
+
+These links supply mathematical conventions and measurement methods. They do not supply evidence of a vehicle or an observed field shell. Appendices F and G retain their historical inventories.
+
+- É. Gourgoulhon, *3+1 Formalism and Bases of Numerical Relativity*. [Gauss relation (2.92)](https://arxiv.org/pdf/gr-qc/0703035#page=35), [normal acceleration (3.17)–(3.18)](https://arxiv.org/pdf/gr-qc/0703035#page=44), [Ricci equation (3.43)](https://arxiv.org/pdf/gr-qc/0703035#page=48), [constraints (4.65)–(4.66)](https://arxiv.org/pdf/gr-qc/0703035#page=60) and [proper time (5.36)–(5.41)](https://arxiv.org/pdf/gr-qc/0703035#page=77). Use the negative Lie derivative convention for the extrinsic curvature and restore SI factors.
+- J. P. S. Lemos and F. S. N. Lobo, [Appendix A, junction conditions](https://arxiv.org/pdf/gr-qc/0402099#page=12). Only the general timelike matching prescription is used here.
+- S. Carroll, [geodesic deviation, Eq. (3.113)](https://arxiv.org/pdf/gr-qc/9712019#page=94). The norm bound and clock–tide comparison are deductions for specified observers.
+- MIT 8.02, [Faraday’s law, chapter 10](https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/cha10faraday_law.pdf#page=3). The applied waveform and response threshold are inputs to a proposed test.
+- W. C. Swann et al., [A Method for Comparing Remote Optical Clocks over a Free-Space Optical Link](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=911076). The paper describes a clock comparison technique. It does not predict the offset in Section 9.10.
 
 ## Note Map Coverage
 
@@ -45,14 +55,14 @@
 | ref-131 | Authors’ analogies drawn from the unpublished compilation | abduction-schema-corpus-2026 |
 | ref-132 | Authors’ trial geometry | abduction-schema-corpus-2026 |
 | ref-133 | Background for shell and metric notation. The oblate ansatz is a proposal. | src-006, src-048, src-049 |
-| ref-133a | ADM definition used in the authors’ far-field calculation | src-075 |
+| ref-133a | ADM charges and rigidity theorem used in the conditional global exclusion | src-075 |
 | ref-055b | Coordinate shift and physical transport, a preprint critique | src-074 |
 | ref-134 | Geodesic deviation and tidal-habitability bound | src-048, src-049 |
 | ref-136 | Word-list errors and sleep paralysis, neither a clock test nor a validation of the proposed model | src-060, src-061 |
 
 ## Data Points Referenced
 
-This section is intentionally formula-centric and currently introduces no standalone quantitative data points. The placeholder file `data/statistics/s09-theoretical-foundations-stats.json` is reserved for future empirical constraints.
+The two worked examples are synthetic regression cases. Their values are calculated in [the two tensor implementations](../../scripts/section9_tensor.py) and [the clock comparison](../../scripts/section9_probes.py). They introduce no additional empirical data. See the [equation audit](../../docs/en/verification-report.md#section-9-and-appendix-e).
 
 ## Notes
 
@@ -60,4 +70,4 @@ This section is intentionally formula-centric and currently introduces no standa
 - Section 9 is designed to formalize model requirements before any future observation-fitting or simulation work is attempted.
 - Fowler is narrative background only. No particular design feature is traceable to a verified page of the book.
 - The unpublished notes could not be checked. The analogies, geometry and proposed induction diagnostic are the authors’ conjectures.
-- The field-shell extension explores boundary conditions motivated by narratives. Neither a material source nor positive ADM energy follows from the chosen profile.
+- The global obstruction is our deduction using src-075 and the Gauss equation. It requires a smooth complete extension, the stated decay and the spacetime dominant energy condition throughout an interval. A different exterior requires a fresh calculation.
