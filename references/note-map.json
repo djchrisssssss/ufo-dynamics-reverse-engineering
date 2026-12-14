@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-11-07",
+    "last_updated": "2026-12-14",
     "description": "Maps canonical Markdown note IDs to bibliography-backed src IDs and auxiliary source identifiers.",
-    "total_notes": 138,
+    "total_notes": 142,
     "total_key_judgments": 12,
     "total_auxiliary_sources": 46
   },
@@ -304,6 +304,13 @@
       ],
       "auxiliary_ids": []
     },
+    "ref-018": {
+      "section": "s02",
+      "src_ids": [
+        "src-055"
+      ],
+      "auxiliary_ids": []
+    },
     "ref-018a": {
       "section": "s02",
       "src_ids": [
@@ -312,15 +319,6 @@
       "auxiliary_ids": []
     },
     "ref-018b": {
-      "section": "s02",
-      "src_ids": [
-        "src-055"
-      ],
-      "auxiliary_ids": [
-        "hibex-program-records"
-      ]
-    },
-    "ref-018": {
       "section": "s02",
       "src_ids": [
         "src-055"
@@ -340,6 +338,13 @@
       "auxiliary_ids": [
         "human-acceleration-literature"
       ]
+    },
+    "ref-020a": {
+      "section": "s02",
+      "src_ids": [
+        "src-072"
+      ],
+      "auxiliary_ids": []
     },
     "ref-021": {
       "section": "s02",
@@ -565,6 +570,13 @@
       ],
       "auxiliary_ids": []
     },
+    "ref-045e": {
+      "section": "s02",
+      "src_ids": [
+        "src-073"
+      ],
+      "auxiliary_ids": []
+    },
     "ref-046": {
       "section": "s03",
       "src_ids": [
@@ -656,6 +668,13 @@
       "section": "s03",
       "src_ids": [
         "src-062"
+      ],
+      "auxiliary_ids": []
+    },
+    "ref-055b": {
+      "section": "s03",
+      "src_ids": [
+        "src-074"
       ],
       "auxiliary_ids": []
     },
@@ -1341,6 +1360,14 @@
         "src-006",
         "src-048",
         "src-049"
+      ],
+      "auxiliary_ids": []
+    },
+    "ref-133a": {
+      "section": "s09",
+      "src_ids": [
+        "src-075",
+        "src-062"
       ],
       "auxiliary_ids": []
     },

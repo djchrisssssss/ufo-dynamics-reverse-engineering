@@ -41,19 +41,6 @@ FULL_TEXT_PATHS = ("docs/en/full-text.md", "docs/zh-TW/full-text.md")
 # Tokens of claims withdrawn from the canonical English text; neither language may
 # reintroduce them (R5-21).
 WITHDRAWN_FULL_TEXT_TOKENS = ("10⁶⁸", "轉導", "最為簡約")
-NUMBER_WORDS = {
-    0: "zero",
-    1: "one",
-    2: "two",
-    3: "three",
-    4: "four",
-    5: "five",
-    6: "six",
-    7: "seven",
-    8: "eight",
-    9: "nine",
-    10: "ten",
-}
 LATEX_BIB_ENTRY_RE = re.compile(
     r"^\s*@(?P<entry_type>[A-Za-z]+)\s*\{\s*(?P<key>[^,\s]+)\s*,",
     re.MULTILINE,
@@ -84,10 +71,6 @@ def load_json(relative_path: str) -> object:
 
 def read_text(relative_path: str) -> str:
     return (ROOT / relative_path).read_text()
-
-
-def number_word(value: int) -> str:
-    return NUMBER_WORDS.get(value, str(value))
 
 
 def status_to_category(code: int | None, body_bytes: int | None = None) -> str:
@@ -241,7 +224,7 @@ def fetch_status(url: str, timeout: int) -> int | None:
     return fetch_url(url, timeout)[0]
 
 
-def validate_bibliography(errors: list[str]) -> dict[str, int]:
+def validate_bibliography(errors: list[str]) -> dict[str, object]:
     bibliography = load_json("references/bibliography.json")
     metadata = bibliography["metadata"]
     sources = bibliography["sources"]
@@ -269,7 +252,7 @@ def validate_bibliography(errors: list[str]) -> dict[str, int]:
 
     return {
         "total_sources": total_sources,
-        "books": category_counts.get("book", 0),
+        "categories": category_counts,
     }
 
 
@@ -869,29 +852,20 @@ def validate_bibtex_metadata(errors: list[str]) -> None:
         errors.append(f"latex/references.bib entry {key} matches no bibliography source")
 
 
-def validate_statistics(errors: list[str]) -> dict[str, int]:
+def validate_statistics(errors: list[str]) -> dict[str, object]:
     schema = load_json("data/schemas/statistics-schema.json")
+    counts = Counter()
+    confidence_by_section: dict[str, Counter] = {}
     try:
         jsonschema.Draft202012Validator.check_schema(schema)
     except jsonschema.exceptions.SchemaError as exc:
         errors.append(f"statistics schema is invalid: {exc.message}")
-        return {
-            "total_points": 0,
-            "verified_points": 0,
-            "low_unverified_points": 0,
-            "withdrawn_points": 0,
-            "confidence_by_section": {},
-        }
+        return {"total_points": 0}
     validator = jsonschema.Draft202012Validator(
         schema,
         format_checker=jsonschema.FormatChecker(),
     )
 
-    total_points = 0
-    verified_points = 0
-    low_unverified_points = 0
-    withdrawn_points = 0
-    confidence_by_section: dict[str, Counter] = {}
     seen_ids: dict[str, str] = {}
     for path in sorted((ROOT / "data/statistics").glob("*.json")):
         data = json.loads(path.read_text())
@@ -925,72 +899,97 @@ def validate_statistics(errors: list[str]) -> dict[str, int]:
                     f"{path.name} statistic id {stat_id} does not match section {data['section']}"
                 )
 
-        total_points += len(stats)
-        verified_points += sum(1 for stat in stats if stat["verified"])
-        low_unverified_points += sum(
-            1 for stat in stats if not stat["verified"] and stat["confidence"] == "low"
-        )
-        withdrawn_points += sum(1 for stat in stats if stat["value"] == "not defined")
-        confidence_by_section[filename_section] = Counter(
+            if "verified" in stat:
+                counts["legacy_total"] += 1
+                counts["legacy_checked"] += int(stat["verified"])
+            if isinstance(stat["value"], dict) != (stat_id == "s02-013"):
+                errors.append(f"{stat_id}: the duration table belongs only to s02-013")
+            if stat["withdrawn"] != (stat["value"] == "not defined"):
+                errors.append(f"{stat_id}: withdrawal flag and value disagree")
+            if stat["withdrawn"]:
+                if (
+                    stat["source_support"] != "not_applicable"
+                    or stat["calculation_status"] != "not_applicable"
+                ):
+                    errors.append(f"{stat_id}: withdrawn entries must be marked not_applicable")
+                counts["withdrawn"] += 1
+                continue
+
+            if stat["source_support"] == "not_applicable":
+                errors.append(f"{stat_id}: active sources require a support status")
+            if not stat["source_cross_checked"] and stat["source_support"] != "not_assessed":
+                errors.append(f"{stat_id}: source support requires a recorded source check")
+            counts["source_cross_checked"] += int(stat["source_cross_checked"])
+            counts["recomputed"] += int(stat["calculation_status"] == "recomputed")
+            counts[stat["source_support"]] += 1
+
+        counts["total"] += len(stats)
+        confidence_by_section.setdefault(filename_section, Counter()).update(
             stat["confidence"] for stat in stats
         )
 
-    unverified_points = total_points - verified_points
-    if low_unverified_points + withdrawn_points != unverified_points:
-        errors.append(
-            "unverified statistics must each be a low-confidence estimate or a "
-            f"withdrawn 'not defined' record: {unverified_points} unverified != "
-            f"{low_unverified_points} low-confidence + {withdrawn_points} withdrawn"
-        )
-
     return {
-        "total_points": total_points,
-        "verified_points": verified_points,
-        "low_unverified_points": low_unverified_points,
-        "withdrawn_points": withdrawn_points,
+        "total_points": counts["total"],
+        "active_points": counts["total"] - counts["withdrawn"],
+        "withdrawn_points": counts["withdrawn"],
+        "source_cross_checked_points": counts["source_cross_checked"],
+        "legacy_checked": counts["legacy_checked"],
+        "legacy_total": counts["legacy_total"],
+        "recomputed": counts["recomputed"],
+        "support_counts": {k: counts[k] for k in ("supported", "partial", "unsupported", "not_assessed")},
         "confidence_by_section": confidence_by_section,
     }
 
 
 def build_doc_expectations(
-    bibliography_summary: dict[str, int],
+    bibliography_summary: dict[str, object],
     registry_summary: dict[str, object],
     stats_summary: dict[str, object],
 ) -> dict[str, list[str]]:
     total_sources = bibliography_summary["total_sources"]
-    total_books = bibliography_summary["books"]
     total_urls = registry_summary["total_urls"]
     total_points = stats_summary["total_points"]
-    verified_points = stats_summary["verified_points"]
-    low_unverified_points = stats_summary["low_unverified_points"]
-    verified_percentage = f"{(verified_points / total_points) * 100:.1f}%"
-    books_percentage = f"{(total_books / total_sources) * 100:.1f}%"
-    s02_counts = stats_summary["confidence_by_section"].get("s02", Counter())
-    s02_total = sum(s02_counts.values())
+    active = stats_summary["active_points"]
+    withdrawn = stats_summary["withdrawn_points"]
+    reviewed = stats_summary["source_cross_checked_points"]
+    legacy = f"{stats_summary['legacy_checked']}/{stats_summary['legacy_total']}"
+    recomputed = stats_summary["recomputed"]
+    support = stats_summary["support_counts"]
+    support_row = (
+        f"| {support['supported']} | {support['partial']} | "
+        f"{support['unsupported']} | {support['not_assessed']} |"
+    )
+    confidence_rows = [
+        f"| {section} | {sum(c.values())} | {c['high']} | {c['moderate']} | {c['low']} |"
+        for section, c in sorted(stats_summary["confidence_by_section"].items()) if c
+    ]
     nif_reference = "59. [GOV] Lawrence Livermore National Laboratory. \"Achieving Fusion Ignition.\" 2025."
 
-    return {
+    expected = {
         "README.md": [
             f"Master bibliography ({total_sources} sources)",
-            f"{verified_points} of {total_points} quantitative records are marked as source-cross-checked in repository metadata",
+            f"{active} active records",
+            legacy,
             f"│   ├── bibliography.json            # {total_sources} sources",
             f"│   ├── references.bib               # {total_sources} BibTeX entries",
             f"Cross-referencing {total_sources} sources / 交叉比對 {total_sources} 筆來源",
-            f"{total_points} 筆定量紀錄中，有 {verified_points} 筆在 repo metadata 中標記為已完成來源交叉檢查",
+            f"{active} 筆現役紀錄",
         ],
         "CLAUDE.md": [
             f"Master bibliography ({total_sources} sources)",
             f"BibTeX bibliography ({total_sources} entries)",
         ],
         "docs/en/full-text.md": [
-            f"{verified_points} of the {total_points} quantitative records cited in this assessment are marked as source-cross-checked in repository metadata",
+            f"{active} active records",
+            legacy,
             f"Source provenance and reliability tier for all {total_sources} bibliography entries",
             f"Organizing and cross-referencing {total_sources} bibliography sources across peer-reviewed articles, government documents, DIRDs, and books.",
             f"URL verification status for all {total_urls} tracked web sources",
             nif_reference,
         ],
         "docs/zh-TW/full-text.md": [
-            f"本評估引用的 {total_points} 筆定量紀錄中，有 {verified_points} 筆在 repo metadata 中標記為已完成來源交叉檢查",
+            f"{active} 筆現役紀錄",
+            legacy,
             f"全部 {total_sources} 筆參考書目之來源出處及可靠性層級",
             f"組織並交叉比對 {total_sources} 筆參考書目來源",
             f"全部 {total_urls} 個追蹤 URL 之驗證狀態",
@@ -998,41 +997,53 @@ def build_doc_expectations(
         ],
         "docs/en/verification-report.md": [
             f"| Total bibliography sources | {total_sources} |",
-            f"| Records marked source-cross-checked in metadata | {verified_points}/{total_points} ({verified_percentage}) |",
+            f"| Statistical records | {total_points} |",
+            f"| Active / withdrawn | {active} / {withdrawn} |",
+            f"| Active records with a source check on file | {reviewed}/{active} |",
+            f"| Recomputed values or tables in this revision | {recomputed} |",
+            f"| Historical audit flags (2026-11-07) | {legacy} |",
             f"| Tracked URLs in source registry | {total_urls} |",
-            f"| Books / Monographs | {total_books} | {books_percentage} |",
-            "\n".join(
-                [
-                    f"### Section 2: Observable Characteristics ({s02_total} data points)",
-                    "",
-                    "| Confidence | Count |",
-                    "|-----------|-------|",
-                    f"| High | {s02_counts.get('high', 0)} |",
-                    f"| Moderate | {s02_counts.get('moderate', 0)} |",
-                    f"| Low | {s02_counts.get('low', 0)} |",
-                ]
-            ),
+            support_row,
+            *confidence_rows,
         ],
         "docs/zh-TW/verification-report.md": [
             f"| 參考文獻總數 | {total_sources} |",
-            f"| metadata 標記為已完成來源交叉檢查之紀錄 | {verified_points}/{total_points} ({verified_percentage}) |",
+            f"| 統計紀錄總數 | {total_points} |",
+            f"| 現役／撤回 | {active} / {withdrawn} |",
+            f"| 留有來源核對紀錄的現役項目 | {reviewed}/{active} |",
+            f"| 本版重算的數值或表格 | {recomputed} |",
+            f"| 歷史核對標記（2026-11-07） | {legacy} |",
             f"| 來源註冊中的追蹤 URL | {total_urls} |",
-            f"| 學術專書 | {total_books} | {books_percentage} |",
-            f"高度信心：{s02_counts.get('high', 0)} 個、中度信心：{s02_counts.get('moderate', 0)} 個、低度信心：{s02_counts.get('low', 0)} 個",
+            support_row,
+            *confidence_rows,
         ],
         ".zenodo.json": [
-            f"{verified_points} of {total_points} quantitative records are marked as source-cross-checked in repository metadata",
-            f"{number_word(low_unverified_points)} model-dependent estimates are retained as low-confidence analysis",
+            f"{active} active records",
+            legacy,
             f"cross-references {total_sources} bibliography sources",
         ],
         "latex/main.tex": [
             f"synthesis and cross-referencing of {total_sources} bibliography sources",
         ],
     }
+    # Derive all percentages from the same bibliography snapshot.
+    for category, english, chinese in (
+        ("peer_reviewed", "Peer-reviewed articles", "同儕審查論文"),
+        ("government", "Government documents", "政府文件"),
+        ("dird", "Defense Intelligence Reference Documents", "國防情報參考文件（DIRD）"),
+        ("book", "Books / Monographs", "學術專書"),
+        ("preprint", "Preprints", "預印本"),
+    ):
+        n = bibliography_summary["categories"].get(category, 0)
+        for lang, label in (("en", english), ("zh-TW", chinese)):
+            expected[f"docs/{lang}/verification-report.md"].append(
+                f"| {label} | {n} | {100 * n / total_sources:.1f}% |"
+            )
+    return expected
 
 
 def validate_docs(
-    bibliography_summary: dict[str, int],
+    bibliography_summary: dict[str, object],
     registry_summary: dict[str, object],
     stats_summary: dict[str, object],
     errors: list[str],
@@ -1142,6 +1153,13 @@ def main() -> int:
     stats_summary = validate_statistics(errors)
     validate_docs(bibliography_summary, registry_summary, stats_summary, errors)
     validate_persisted_url_docs(registry_summary, errors)
+    if not errors:
+        # The CLI runs scripts/ directly. Discovery tests import this file from the repo root.
+        if __name__ == "__main__" and not __package__:
+            from validate_science import validate_science
+        else:
+            from scripts.validate_science import validate_science
+        errors.extend(validate_science(ROOT))
 
     if args.check_urls:
         summary = check_urls(args.url_timeout, args.enforce_url_status, errors)
@@ -1161,7 +1179,12 @@ def main() -> int:
                 "bibliography_sources": bibliography_summary["total_sources"],
                 "tracked_urls": registry_summary["total_urls"],
                 "quantitative_data_points": stats_summary["total_points"],
-                "source_cross_checked_points": stats_summary["verified_points"],
+                "active_records": stats_summary["active_points"],
+                "withdrawn_records": stats_summary["withdrawn_points"],
+                "source_cross_checked_points": stats_summary["source_cross_checked_points"],
+                "source_support": stats_summary["support_counts"],
+                "historical_flags": stats_summary["legacy_checked"],
+                "recomputed_records": stats_summary["recomputed"],
             },
             indent=2,
         )

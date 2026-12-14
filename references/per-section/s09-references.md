@@ -27,6 +27,9 @@
     - DOI: https://doi.org/10.1088/1361-6382/ad26aa
 14. [src-071] Fowler, R.E. *The Watchers II.* Wild Flower Press (1995).
 
+15. [src-074] Barzegar, H., Buchert, T. & Vigneron, Q. "General formalism, classification, and demystification of the current warp-drive spacetimes." [arXiv:2602.16495v1](https://arxiv.org/abs/2602.16495v1) (2026), pp. 21, 27.
+16. [src-075] Huang, L.-H. & Lee, D.A. "Equality in the Spacetime Positive Mass Theorem." *Communications in Mathematical Physics* 376, 2379–2407 (2020). https://doi.org/10.1007/s00220-019-03619-w · [Definition 2.8](https://arxiv.org/pdf/1706.03732#page=5)
+
 ## Note Map Coverage
 
 | Note ID | Claim focus | Related sources |
@@ -43,6 +46,8 @@
 | ref-131 | Physiological and environmental-interface mapping kept heuristic | src-040, src-056, src-071 |
 | ref-132 | Recurring disc/oval and luminous-hull motifs used only as boundary conditions | auxiliary corpus summary, src-056 |
 | ref-133 | Oblate shell ansatz and geometry parameters | src-006, src-048, src-049 |
+| ref-133a | ADM energy surface integral and exterior assumptions | src-075, src-062 |
+| ref-055b | Coordinate shift and physical transport, a preprint critique | src-074 |
 | ref-134 | Geodesic deviation and tidal-habitability bound | src-048, src-049 |
 | ref-135 | EM induction / boundary-layer interpretation of buzzing and interference | src-040, src-056, auxiliary corpus summary |
 | ref-136 | Missing-time decomposition with geometric and neurocognitive terms | src-056, src-060, src-061, src-062, auxiliary corpus summary |
@@ -57,4 +62,4 @@ This section is intentionally formula-centric and currently introduces no standa
 - Section 9 is designed to formalize model requirements before any future observation-fitting or simulation work is attempted.
 - `src-071` is Raymond E. Fowler, *The Watchers II* (1995), used here only as phenomenological narrative input for recurring motifs; it is not treated as calibrated measurement or evidentiary proof.
 - `abduction-schema-corpus-2026` refers to the user-supplied primary-source-weighted synthesis of recurring abduction and craft descriptors provided on 2026-03-27; it is used only as structured phenomenology, not as physical proof.
-- The new layered field-shell subsection is intentionally framed as a conservative relativistic transport case, not as confirmation of abductee narratives or of superluminal travel.
+- The field-shell extension explores boundary conditions motivated by narratives. Neither a material source nor positive ADM energy follows from the chosen profile.

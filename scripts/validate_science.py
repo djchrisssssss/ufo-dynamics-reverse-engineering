@@ -1,0 +1,171 @@
+"""Offline checks for the quantitative examples, equations and release surfaces.
+
+The checks compare selected scientific claims, not arbitrary prose. A failure
+identifies the relevant observable even if a translation changed independently.
+"""
+from __future__ import annotations
+
+import json
+import re
+from collections import Counter
+from pathlib import Path
+
+import yaml
+
+if __package__:
+    from . import science as model
+else:
+    import science as model
+
+EDITIONS = ("docs/en/full-text.md", "docs/zh-TW/full-text.md", "latex/main.tex")
+TABLE = re.compile(
+    r"^\s*\|?\s*(\d+\.\d+)\s*(?:s|秒)\s*[(（][^|&\n]*[|&]\s*"
+    r"(?:\\sim)?\s*([\d,]+)\s*g\s*(?:\||\\\\)\s*$", re.MULTILINE
+)
+
+
+def normalized(text: str) -> str:
+    """Normalize typography only. Preserve signs, exponents, units and digits."""
+    text = text.replace(r"{\sim}", r"\sim").replace("{,}", ",").replace("{-}", "-").replace("−", "-")
+    text = text.replace("±", r"\pm").replace("–", "--")
+    text = text.replace(r"\,", " ").replace("~", " ").replace("$", "")
+    text = re.sub(r"\\SI\{([\d.]+)\}\{(J/m\^\{3\}|MeV|nm)\}", r"\1 \2", text)
+    return text.replace("J/m^{3}", "J/m³").replace("**", "")
+
+
+def check_edition(name, raw, expected, peak, errors):
+    text = normalized(raw)
+    table = TABLE.findall(text)
+    rows = [(t, f"{a:,}") for t, a in expected.items()]
+    if table != rows:
+        errors.append(f"{name} §2.2 time / leg acceleration: {table!r}, expected {rows!r}")
+
+    # Counts cover repeated claims, including the §7 table and Key Judgments.
+    # Patterns deliberately include the physical unit or neighbouring uncertainty.
+    plate_value = f"{model.casimir():.2f}"
+    anchors = [
+        ("§2.2 distance", r"(?<![\d,+-])8,530\s*\\pm\s*90\s*m", 1),
+        ("§2.2 duration", r"(?<![\d.])0\.78\s*\\pm\s*0\.08\s*(?:s(?:econds)?\b|秒)", 2),
+        ("§2.2 model", r"a\s*=\s*4d/t\^2", 1),
+        ("§2.2 standard gravity", r"g\s*=\s*9\.80665\b", 1),
+        ("Knuth mode and uncertainty", r"(?<![\d,+-])5,370\s*\(\+1,430/-820\)\s*g", 2),
+        ("§5 Unruh scenario", r"(?<![\d,+-])5,370\s*g\b", 1),
+        ("§2.2 quadrature mode", rf"(?<![\d,+-]){peak:,}\s*g\b", 1),
+        ("GoFast wind correction", r"\b5--92\s*mph\b", 1),
+        ("§3.4 ideal plate separation", r"a\s*=\s*100\s*nm", 1),
+        ("§3.4/§7 Casimir density", r"(?<![+-])" + re.escape(plate_value) + r"\s*J/m³", 2),
+        ("§4 D-T reaction energy", r"\b17\.6\s*MeV", 1),
+        ("§7.2 mass equivalent", r"-6\.2\\times10\^\{62\}", 2),
+        ("§7.2 integrated energy", r"5\.6\\times10\^\{79\}", 1),
+    ]
+    for label, pattern, count in anchors:
+        actual = len(re.findall(pattern, text))
+        if actual != count:
+            errors.append(f"{name} {label}: expected {count} matching occurrence(s), found {actual}")
+
+    compact = re.sub(r"[\s&]", "", text)
+    for label, formula in [
+        ("§3.4 plate formula", r"u=-\pi^2\hbarc/(720a^4)"),
+        ("§9.3 density and axis", r"\rho_E=-\frac{c^2v_s^2}{32\piG}\frac{y^2+z^2}{r_s^2}\left(\frac{df}{dr_s}\right)^2\le0"),
+        ("§9.8 even profile", r"f(\chi)=\frac{\tanh[\Sigma(\chi+1)]-\tanh[\Sigma(\chi-1)]}{2\tanh\Sigma}"),
+    ]:
+        if formula not in re.sub(r"\^\{([24])\}", r"^\1", compact):
+            errors.append(f"{name} {label} differs from checked equation")
+    specific = re.findall(r"(?<![\d.+-])3\.37(?:×10¹⁴|\\times10\^\{14\})J/kg", compact)
+    if "zh-TW" in name:
+        specific = re.findall(r"每公斤反應物總量(?:釋放約|約)?3\.37(?:×10¹⁴|\\times10\^\{14\})J(?!/)", compact)
+    if len(specific) != 3:
+        errors.append(f"{name} D-T specific energy must agree across the summary, notes and §4")
+    if re.search(r"10⁶⁸|10\^\{68\}|all superluminal warp drive configurations|"
+                 r"instantly fatal to any known biological organism|"
+                 r"任何已知生物體造成即刻死亡|所有超光速曲速引擎配置均需要", raw):
+        errors.append(f"{name} contains a withdrawn or overgeneralized claim")
+
+
+def check_records(root, expected, errors):
+    stats = {s["id"]: s for path in (root / "data/statistics").glob("*.json")
+             for s in json.loads(path.read_text())["statistics"]}
+    checks = {
+        "s02-001": (5370, "g (modal model estimate)"),
+        "s02-013": (expected, "g"),
+        "s03-002": (round(model.casimir(), 8), "J/m^3"),
+        "s03-003": (-6.2e62, "kg mass-equivalent per unit v_b (v_b in units of c)"),
+        "s03-004": ("not defined", "model-dependent"),
+        "s04-003": (3.37e14, "J/kg"),
+        "s04-007": (17.6, "MeV"),
+    }
+    for sid, (value, unit) in checks.items():
+        stat = stats.get(sid, {})
+        if stat.get("value") != value or stat.get("unit") != unit:
+            errors.append(f"{sid} expected {value} {unit}, got {stat.get('value')} {stat.get('unit')}")
+    mass = stats.get("s03-003", {}).get("value")
+    if isinstance(mass, (int, float)) and f"{abs(mass) * model.C**2:.1e}" != "5.6e+79":
+        errors.append("§7.2 incorrect conversion of mass equivalent to joules")
+    if not stats.get("s03-004", {}).get("withdrawn"):
+        errors.append("s03-004 must stay withdrawn")
+    recomputed = {s for s, row in stats.items() if row.get("calculation_status") == "recomputed"}
+    if recomputed != {"s02-013", "s03-002"}:
+        errors.append("Update the implemented recalculations and their status together")
+
+
+def check_metadata(root, texts, errors):
+    cff = yaml.safe_load((root / "CITATION.cff").read_text())
+    zen = json.loads((root / ".zenodo.json").read_text())
+    authors = cff["authors"]
+    expected = [(a["family-names"] + ", " + a["given-names"], a["affiliation"]) for a in authors]
+    if expected != [(a["name"], a["affiliation"]) for a in zen["creators"]]:
+        errors.append("Author order, names or affiliations differ in CFF and Zenodo")
+    if cff["title"] != zen["title"] or cff.get("version") != zen.get("version"):
+        errors.append("CFF and Zenodo titles or versions differ")
+    series = [r["identifier"] for r in zen["related_identifiers"] if r["relation"] == "isVersionOf"]
+    if series != [cff["doi"]]:
+        errors.append("Series DOI differs in CFF and Zenodo")
+    title = cff["title"].split(":")[0]
+    for name, raw in texts.items():
+        if title not in raw or title + "s" in raw or cff["doi"] not in raw:
+            errors.append(f"{name} title or series DOI differs from CFF")
+        for author in authors:
+            for value in (author["given-names"] + " " + author["family-names"],
+                          author["email"], author["affiliation"]):
+                if value not in raw:
+                    errors.append(f"{name} missing author detail: {value}")
+        if name.endswith(".md"):
+            if "/blob/master/" in raw or "/tree/master/" in raw:
+                errors.append(f"{name} contains a branch-pinned repository link")
+            for link in re.findall(r"\]\(([^):#\s]+)(?:#[^)]*)?\)", raw):
+                dest = ((root / name).parent / link).resolve()
+                if not dest.is_relative_to(root.resolve()) or not dest.exists():
+                    errors.append(f"{name} missing local link: {link}")
+    sources = json.loads((root / "references/bibliography.json").read_text())["sources"]
+    counts = Counter(src["type"] for src in sources)
+    for kind, label in (("peer_reviewed", "Peer-reviewed"), ("government", "Government"),
+                        ("dird", "DIRD"), ("book", "Books"), ("preprint", "Preprints")):
+        n = counts[kind]
+        row = f"| {n} | {100*n/len(sources):.1f}% |"
+        if not any(l.startswith(f"| {label} /") and l.endswith(row)
+                   for l in texts["README.md"].splitlines()):
+            errors.append(f"README.md {label}: expected {row}")
+
+
+def validate_science(root: Path) -> list[str]:
+    errors = []
+    expected = {str(t): round(model.leg_g(t)) for t in model.TIMES}
+    peak = round(model.mode_g(), -1)
+    check_records(root, expected, errors)
+    texts = {rel: (root / rel).read_text() for rel in EDITIONS}
+    for name, raw in texts.items():
+        check_edition(name, raw, expected, int(peak), errors)
+        for figure in ("kinematics", "shell"):
+            if f"figures/{figure}.png" not in raw or not (root / f"latex/figures/{figure}.png").is_file():
+                errors.append(f"{name} missing {figure} figure")
+    en, zh, tex = texts.values()
+    for label, regex in (("display equations", r"\$\$(.*?)\$\$"),
+                         ("inline note order", r"\[(ref-\d+[a-z]?)\]")):
+        if re.findall(regex, en, re.S) != re.findall(regex, zh, re.S):
+            errors.append(f"English and Traditional Chinese differ in {label}")
+    for key in ("AAROGoFast2025", "Deguchi2011", "Barzegar2026", "HuangLee2020"):
+        if not re.search(r"\\cite\{[^}]*\b"+key+r"\b", tex):
+            errors.append(f"Missing LaTeX citation {key}")
+    texts["README.md"] = (root / "README.md").read_text()
+    check_metadata(root, texts, errors)
+    return errors

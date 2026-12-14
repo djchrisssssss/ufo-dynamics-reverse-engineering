@@ -37,7 +37,10 @@
           "source",
           "confidence",
           "verification_status",
-          "verified",
+          "source_cross_checked",
+          "source_support",
+          "calculation_status",
+          "withdrawn",
           "verification_note"
         ],
         "additionalProperties": false,
@@ -54,17 +57,33 @@
           "value": {
             "oneOf": [
               { "type": "number" },
-              { "type": "string" }
+              { "type": "string", "minLength": 1 },
+              {
+                "type": "object",
+                "description": "Direct Nimitz estimates in g, keyed by duration in seconds",
+                "required": ["0.78", "1.0", "1.5", "2.0"],
+                "additionalProperties": false,
+                "properties": {
+                  "0.78": { "type": "integer", "minimum": 0 },
+                  "1.0": { "type": "integer", "minimum": 0 },
+                  "1.5": { "type": "integer", "minimum": 0 },
+                  "2.0": { "type": "integer", "minimum": 0 }
+                }
+              }
             ],
-            "description": "Measured or reported value"
+            "description": "Measured, reported or calculated value"
           },
           "unit": {
             "type": "string",
             "description": "Unit of measurement"
           },
           "date": {
-            "type": "string",
-            "description": "Date or period of measurement (ISO 8601 compatible)"
+            "oneOf": [
+              { "type": "string", "format": "date" },
+              { "type": "string", "pattern": "^[1-9][0-9]{3}$" },
+              { "type": "null" }
+            ],
+            "description": "Date or year recorded for this item. Use null if undated."
           },
           "source": {
             "oneOf": [
@@ -110,15 +129,35 @@
           },
           "verification_status": {
             "type": "string",
-            "enum": ["verified", "theoretical", "speculative"],
-            "description": "Physics verification status"
+            "enum": ["verified", "theoretical", "speculative", "assessed"],
+            "description": "Authors' evidence classification for the stated claim"
+          },
+          "source_cross_checked": {
+            "type": "boolean",
+            "description": "A source review is on record, including prior audit metadata. This flag does not establish support for a claim."
+          },
+          "source_support": {
+            "type": "string",
+            "enum": ["supported", "partial", "unsupported", "not_assessed", "not_applicable"],
+            "description": "Agreement of the stated claim with its cited source as assessed in the current review"
+          },
+          "calculation_status": {
+            "type": "string",
+            "enum": ["recomputed", "not_checked", "not_applicable"],
+            "description": "Recalculation of the stated numerical value in this revision, independent of experimental status"
+          },
+          "withdrawn": {
+            "type": "boolean",
+            "description": "Archived for traceability and excluded from active claims"
           },
           "verified": {
             "type": "boolean",
-            "description": "Whether the data point has been independently verified"
+            "deprecated": true,
+            "description": "Historical flag from the 2026-11-07 audit. Preserve existing values and omit on new records. Never interpret as independent empirical confirmation."
           },
           "verification_note": {
             "type": "string",
+            "minLength": 1,
             "description": "Verification methodology or cross-reference"
           }
         }

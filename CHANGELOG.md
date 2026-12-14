@@ -6,7 +6,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
-Scientific-validation audit (five referee-style reviews of physics, numbers, citations, metadata and validation). Release metadata (`CITATION.cff`, `.zenodo.json`, README citation examples, LaTeX acknowledgments) still says 1.2.7 and will be bumped when this is released.
+### Model and reproducibility revision — 2026-12-14
+
+- Preserve the Aomi Labs byline and the distinction between physical admissibility, evidence and feasibility. The draft cites the series DOI. Version and release date are deferred until publication.
+- Compare cases separately, distinguish the published mode from direct substitution and quadrature, and specify what a missing signal can exclude.
+- Qualify energy-condition claims, correct the on-axis sign and central regularity, and distinguish an exploratory profile from a sourced geometry with an exterior solution. Add four references (src-072 through src-075).
+- Share quantitative figures across English, Traditional Chinese and LaTeX. Add equation, units, numerical parity, metadata and regression checks.
+- Data migration: keep the historical verified flag for existing readers. Use source_cross_checked, source_support, calculation_status, verification_status and withdrawn for new analyses. The s02-013 value is now a map from seconds to whole g. See the schema and verification reports for the remaining changes.
+
+### Prior scientific audit
+
+Scientific-validation audit (five referee-style reviews of physics, numbers, citations, metadata and validation). The following changes build on that audit.
 
 ### Fixed — physics and numbers
 - **Section 3 (s03-001…004)**: Pfenning–Ford's model-dependent wall bound (~1.6 × 10⁻³³ m for v_b ~ c) replaces the "Planck-length" wall; ideal-plate Casimir density at 100 nm corrected to −4.33 J/m³; the 100 m example is −6.2 × 10⁶² kg mass-equivalent per unit v_b; the 10⁶⁸ Casimir-to-warp ratio is withdrawn (s03-004 "not defined", `verified: false`); P&F dates set to 1997-07.

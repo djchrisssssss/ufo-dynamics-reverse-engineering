@@ -1,7 +1,7 @@
 {
   "section": "s02",
   "title": "Observable Characteristics",
-  "last_updated": "2026-11-07",
+  "last_updated": "2026-12-14",
   "data_note": "Quantitative benchmarks and source-dependent UAP scenario estimates. Engineering and physics reference values are distinguished from uncalibrated observations; the Nimitz acceleration entries are model outputs from witness-reported parameters, not official or independently reproduced radar measurements.",
   "statistics": [
     {
@@ -14,6 +14,10 @@
       "context": "Knuth et al. modeled witness-reported parameters for a descent of 8530 +/- 90 m in 0.78 +/- 0.08 s, assuming symmetric acceleration and deceleration with the object starting and ending approximately at rest. Their Monte Carlo result was a modal 5370 +1430/-820 g. Detailed radar tracks were not available to the authors or released for independent reconstruction.",
       "confidence": "low",
       "verification_status": "speculative",
+      "source_cross_checked": true,
+      "source_support": "supported",
+      "calculation_status": "not_checked",
+      "withdrawn": false,
       "verified": false,
       "verification_note": "Source and model inputs checked against Knuth et al. The result is not an official DoD measurement, and the paper states that acceleration cannot be known without detailed radar data. Retained only as a low-confidence, model-dependent scenario."
     },
@@ -27,6 +31,10 @@
       "context": "Maximum sustained acceleration tolerated by trained fighter pilots wearing anti-g suits (AGSM technique). Sustained for several seconds before G-induced loss of consciousness (GLOC).",
       "confidence": "high",
       "verification_status": "verified",
+      "source_cross_checked": true,
+      "source_support": "not_assessed",
+      "calculation_status": "not_checked",
+      "withdrawn": false,
       "verified": true,
       "verification_note": "Well-established in aerospace medicine literature. Centrifuge studies at NASC Warminster and USAF School of Aerospace Medicine confirm this range."
     },
@@ -40,6 +48,10 @@
       "context": "Col. John Paul Stapp survived 46.2 g peak deceleration on a rocket sled in 1954. Approximately 20 g is considered a survivable brief-exposure threshold for trained individuals with restraint systems.",
       "confidence": "high",
       "verification_status": "verified",
+      "source_cross_checked": true,
+      "source_support": "not_assessed",
+      "calculation_status": "not_checked",
+      "withdrawn": false,
       "verified": true,
       "verification_note": "Based on Holloman Air Force Base rocket sled tests (1947-1958). The 46.2 g peak survived by Stapp was a fraction-of-a-second impulse; ~20 g is the practical brief-duration limit."
     },
@@ -53,6 +65,10 @@
       "context": "Sprint-class anti-ballistic missile interceptor (High-G Boost Experiment) developed in the 1960s. Achieved ~400 g during boost phase, one of the highest sustained accelerations for a guided projectile.",
       "confidence": "moderate",
       "verification_status": "verified",
+      "source_cross_checked": true,
+      "source_support": "not_assessed",
+      "calculation_status": "not_checked",
+      "withdrawn": false,
       "verified": true,
       "verification_note": "Documented in declassified ABM program records. The Sprint missile (operational successor) achieved ~100 g. HIBEX experimental tests reached higher values. Exact figures vary by source (300-400 g range)."
     },
@@ -66,6 +82,10 @@
       "context": "The MICROSCOPE satellite mission tested the Weak Equivalence Principle to an unprecedented precision of ~1e-15 (Eötvös parameter eta), finding no violation. This is 100x improvement over prior ground-based torsion balance experiments.",
       "confidence": "high",
       "verification_status": "verified",
+      "source_cross_checked": true,
+      "source_support": "not_assessed",
+      "calculation_status": "not_checked",
+      "withdrawn": false,
       "verified": true,
       "verification_note": "Published in Physical Review Letters. CNES/ONERA mission. Result: eta = [-1.5 +/- 2.3(stat) +/- 1.5(syst)] x 10^-15, consistent with zero violation."
     },
@@ -79,6 +99,10 @@
       "context": "Speed of sound in dry air at 20 degrees C and standard atmospheric pressure (101.325 kPa). Commonly used as the reference for Mach number calculations in UAP speed estimates.",
       "confidence": "high",
       "verification_status": "verified",
+      "source_cross_checked": true,
+      "source_support": "not_assessed",
+      "calculation_status": "not_checked",
+      "withdrawn": false,
       "verified": true,
       "verification_note": "Standard physical constant. Exact value depends on temperature and humidity; 343 m/s at 20 C is the standard textbook value."
     },
@@ -92,6 +116,10 @@
       "context": "Maximum temperature on the leading edges and nose cap of the Space Shuttle during reentry at approximately Mach 25 (7.8 km/s). Reinforced carbon-carbon (RCC) panels experienced up to ~1650 C.",
       "confidence": "high",
       "verification_status": "verified",
+      "source_cross_checked": true,
+      "source_support": "not_assessed",
+      "calculation_status": "not_checked",
+      "withdrawn": false,
       "verified": true,
       "verification_note": "Well-documented by NASA. The TPS design specification used 1650 C for RCC panels; actual measured temperatures during STS missions confirmed this range. Some sources cite up to 1700 C on specific surfaces."
     },
@@ -105,6 +133,10 @@
       "context": "The F-117 was the first operational stealth aircraft. Its radar cross-section (RCS) is estimated at roughly the equivalent of a marble to a small ball bearing at certain frequencies and aspects, approximately 0.001 to 0.01 m^2.",
       "confidence": "moderate",
       "verification_status": "speculative",
+      "source_cross_checked": true,
+      "source_support": "not_assessed",
+      "calculation_status": "not_checked",
+      "withdrawn": false,
       "verified": true,
       "verification_note": "Exact RCS values remain classified. Published estimates range from 0.001 to 0.01 m^2 depending on frequency, aspect angle, and source. The commonly cited figure is roughly 0.003 m^2."
     },
@@ -118,6 +150,10 @@
       "context": "General relativity predicts light passing the Sun's limb is deflected by 1.75 arcseconds, double the Newtonian prediction. First confirmed by Eddington's 1919 solar eclipse expedition. Modern VLBI measurements confirm GR prediction to ~0.01% accuracy.",
       "confidence": "high",
       "verification_status": "verified",
+      "source_cross_checked": true,
+      "source_support": "not_assessed",
+      "calculation_status": "not_checked",
+      "withdrawn": false,
       "verified": true,
       "verification_note": "Foundational result of general relativity. Modern confirmation: Shapiro et al. (2004) using VLBI achieved 0.02% agreement with GR. The 1.75 arcsecond value is exact for a grazing ray."
     },
@@ -131,6 +167,10 @@
       "context": "Water is approximately 830 times denser than air at sea-level conditions. This enormous density ratio makes trans-medium travel (air-to-water or water-to-air) extremely challenging for conventional vehicles due to sudden changes in drag, buoyancy, and structural loads.",
       "confidence": "high",
       "verification_status": "verified",
+      "source_cross_checked": true,
+      "source_support": "not_assessed",
+      "calculation_status": "not_checked",
+      "withdrawn": false,
       "verified": true,
       "verification_note": "Standard physical property ratio. Exact value depends on temperature and salinity; 998/1.204 ~ 829. Rounded to ~830x as commonly cited."
     },
@@ -144,6 +184,10 @@
       "context": "Dynamic pressure q = 0.5 * rho * v^2 = 0.5 * 998 * 100^2 = 4.99 MPa. This extreme hydrodynamic pressure at relatively modest speeds illustrates why high-speed underwater travel requires extraordinary structural and propulsion solutions.",
       "confidence": "high",
       "verification_status": "verified",
+      "source_cross_checked": true,
+      "source_support": "not_assessed",
+      "calculation_status": "not_checked",
+      "withdrawn": false,
       "verified": true,
       "verification_note": "Direct calculation from Bernoulli's equation. The ~5 MPa dynamic pressure at 100 m/s in water is equivalent to ~50 atmospheres, comparable to the stagnation pressure on a re-entry vehicle at Mach 6 in air."
     },
@@ -157,13 +201,17 @@
       "context": "The Russian VA-111 Shkval supercavitating torpedo achieves speeds of approximately 200 knots (~370 km/h or ~100 m/s) by generating a gas bubble envelope (supercavitation) that dramatically reduces skin friction drag. Conventional torpedoes are limited to ~50-60 knots.",
       "confidence": "moderate",
       "verification_status": "speculative",
+      "source_cross_checked": true,
+      "source_support": "not_assessed",
+      "calculation_status": "not_checked",
+      "withdrawn": false,
       "verified": true,
       "verification_note": "Widely reported as ~200 knots (some sources cite 200+). Entered Soviet Navy service in 1977. Exact performance specifications remain classified. The ~200 knot figure is the consensus estimate from multiple open sources."
     },
     {
       "id": "s02-013",
-      "metric": "USS Nimitz acceleration model and hypothetical time sensitivity",
-      "value": "modal 5370 (+1430/-820); hypothetical 2 s case approximately 870",
+      "metric": "USS Nimitz conditional acceleration magnitude by assumed duration in seconds",
+      "value": {"0.78": 5719, "1.0": 3479, "1.5": 1546, "2.0": 870},
       "unit": "g",
       "date": "2004-11-14",
       "source": {
@@ -172,11 +220,15 @@
         "doi": "10.3390/e21100939",
         "accessed": "2026-03-21"
       },
-      "context": "The published model used 0.78 +/- 0.08 s and returned a modal 5370 +1430/-820 g. Substituting 1.0, 1.5, and 2.0 s into a = 4d/t^2 with d = 8530 m gives approximately 3480, 1550, and 870 g. Those alternative times are hypothetical sensitivity examples; 2.0 s is not an observed bound and must not be presented as an empirical lower endpoint.",
+      "context": "Each duration in seconds maps to a rounded acceleration magnitude in standard g. Use 4d/t² with d = 8530 m, g₀ = 9.80665 m/s² and symmetric acceleration and braking from rest to rest. Only 0.78 s is the reported central time. The other three inputs illustrate sensitivity.",
       "confidence": "low",
       "verification_status": "speculative",
+      "source_cross_checked": true,
+      "source_support": "partial",
+      "calculation_status": "recomputed",
+      "withdrawn": false,
       "verified": false,
-      "verification_note": "The previous 820-5370 g range incorrectly implied an empirical timing range. The -820 g in the paper is the lower uncertainty on the 5370 g modal result, while a separate 2.0 s substitution is an unsupported hypothetical. No robust anomalous-acceleration conclusion follows from public data."
+      "verification_note": "Knuth et al. Fig. 3B supplies the input model and the sampled mode in s02-001. The table here uses direct substitution. The 2.0 s scenario is hypothetical and provides no measured lower bound."
     }
   ]
 }

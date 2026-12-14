@@ -32,6 +32,9 @@ jobs:
       - name: Run validator unit tests
         run: python -m unittest discover --start-directory tests --verbose
 
+      - name: Check model identities and SI dimensions
+        run: python scripts/verify_symbolic.py
+
       - name: Run deterministic repository validation
         run: python scripts/validate_repository.py
 

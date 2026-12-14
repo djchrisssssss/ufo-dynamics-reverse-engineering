@@ -16,18 +16,31 @@
 - Affiliation: [Aomi Labs](https://aomilabs.com/)
 
 **DOI:** [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270) \
-**Date:** March 2026 \
+**Original manuscript:** March 2026 \
+**Working revision:** 2026-12-14 (unreleased) \
 **Classification:** UNCLASSIFIED — OPEN SOURCE ANALYSIS
 
 ---
 
 ## Abstract
 
-This paper presents a systematic physics-based assessment of reported UFO/UAP flight characteristics. Drawing upon publicly available peer-reviewed literature, declassified government documents, and open-source intelligence, it evaluates whether known or theoretically plausible physical mechanisms — including Alcubierre warp metrics, nuclear fusion, dynamical Casimir effect, and metamaterials — could account for the "Five Observables" taxonomy. The analysis is grounded in established general relativity, quantum field theory, nuclear physics, electromagnetic theory, and materials science.
+What can public records establish about the reported motion of unidentified aerial phenomena (UAP)? We examine the Nimitz, Gimbal and GoFast cases, separating sensor records from estimates that depend on timing, geometry or weather. The data do not identify a propulsion mechanism. We then ask whether Alcubierre warp metrics, nuclear fusion, the dynamical Casimir effect or metamaterials could account for the reported flight characteristics known as the "Five Observables".
 
-**Principal finding:** No reported UAP behavior is directly excluded by a known conservation law or no-go theorem, and general relativity admits spacetime geometries with the unusual coordinate motion the reports describe. This is a statement of physical admissibility, not of occurrence or feasibility: public UAP data are generally too poorly calibrated to establish the extreme kinematics and absent signatures used as inputs, and no physically realizable, conserved, stable, and controllable source for the required stress-energy has been demonstrated. The remaining gap is of two kinds. Compact power, materials, and thermal management are engineering problems; realizing and controlling the source of a target metric is an open physics problem with no known route, not an engineering shortfall. GR already couples stress-energy to curvature, so the unresolved issue is source realization and control, not a separate energy-to-curvature conversion interaction. Claims of medium isolation, universal THz/DCE emission, or morphology–velocity sequences are not derived by the cited literature.
+**Principal finding:** No reported UAP behavior is directly excluded by a known conservation law or no-go theorem, and general relativity admits spacetime geometries with the unusual coordinate motion the reports describe. This is a statement of physical admissibility, not of occurrence or feasibility: public UAP data are generally too poorly calibrated to establish the extreme kinematics and absent signatures used as inputs, and no physically realizable, conserved, stable, and controllable source for the required stress-energy has been demonstrated. The remaining gap is of two kinds. Compact power, materials, and thermal management are engineering problems; realizing and controlling the source of a target metric is an open physics problem with no known route, not an engineering shortfall. GR already couples stress-energy to curvature, so the unresolved issue is source realization and control, not a separate energy-to-curvature conversion interaction. Claims of medium isolation, universal THz/DCE emission, or morphology–velocity sequences are not derived by the cited literature. A missing signal constrains a model only if its predicted strength and the calibrated detection limits make the signal observable (Appendix E).
 
 > This document is an independent scientific assessment. No classified information was used. All sources are publicly available, except one unpublished author-compiled narrative summary used only as phenomenological input in Section 9.7–9.10.
+
+<a id="cases"></a>
+
+## Case comparison
+
+Each row tests a separate interpretation. The three reports may have different causes.
+
+| Case and public record | Inference and assumptions | Alternative to test | Evidence that could change the assessment |
+|---|---|---|---|
+| USS Nimitz (2004) · reported tracks, visual accounts and a later infrared clip | A rapid descent requires both reported endpoints to belong to one continuous track. [ref-018a] | Timing or track association error | Time-stamped track samples with uncertainties and an independent view of the same descent |
+| Gimbal (2015) · short infrared clip | Inferring physical rotation requires a calibrated relation between image orientation and object attitude. | Apparent rotation from the imaging system | Synchronized camera orientation, optical calibration and another viewing angle |
+| GoFast (2015) · infrared clip with range and viewing geometry | Reconstructing speed depends on observer motion and wind. [ref-045c] [ref-045e] | Parallax and wind drift | Local winds at both altitudes and independently measured positions over time |
 
 ---
 
@@ -55,9 +68,11 @@ Each claim is evaluated against the hierarchy of scientific evidence, annotated 
 - Witness credibility assessment or sociological analysis
 - Classified sensor data or unreleased government analyses
 
-**Evidence Hierarchy and DIRD Weighting.** This assessment draws on sources of varying evidential authority. Peer-reviewed articles published in recognized journals (e.g., *Physical Review*, *Nature*, *Classical and Quantum Gravity*) carry the highest evidential weight. Government documents from ODNI, AARO, and DoD are treated as authoritative primary sources for observational claims and policy context. The 37 FOIA-released Defense Intelligence Reference Documents (DIRDs), while authored by recognized physicists and delivered to the DIA under the AAWSAP contract, were never thoroughly peer reviewed (AARO, 2024); they are treated as Tier 2 expert technical assessments whose theoretical claims are cross-checked against peer-reviewed literature wherever possible. Preprints carry the lowest evidential weight. This tiering is detailed in the [Data Verification Report](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/blob/master/docs/en/verification-report.md).
+**Evidence Hierarchy and DIRD Weighting.** This assessment draws on sources of varying evidential authority. Peer-reviewed articles published in recognized journals (e.g., *Physical Review*, *Nature*, *Classical and Quantum Gravity*) carry the highest evidential weight. Government documents from ODNI, AARO, and DoD are treated as authoritative primary sources for observational claims and policy context. The 37 FOIA-released Defense Intelligence Reference Documents (DIRDs), while authored by recognized physicists and delivered to the DIA under the AAWSAP contract, were never thoroughly peer reviewed (AARO, 2024); they are treated as Tier 2 expert technical assessments whose theoretical claims are cross-checked against peer-reviewed literature wherever possible. Preprints carry the lowest evidential weight. This tiering is detailed in the [Data Verification Report](verification-report.md).
 
 **Intelligence Cutoff Date:** March 2026
+
+**How to read the assessment.** Section 2.2 tests how timing affects the Nimitz estimate. Section 2.8 examines alternative explanations. Sections 3–7 test candidate mechanisms against physical constraints. Appendix E defines model-specific rejection criteria. Sections 9.7–9.10 form a separate exploratory extension. The literature selection is targeted and makes no claim to exhaustive systematic coverage.
 
 > Citation Note: Canonical Markdown now uses stable inline note IDs such as `ref-058` and `KJ-3`, written in square brackets in the text. These labels are note identifiers, not bibliography item numbers. Source lookups live in `references/per-section/` and `references/note-map.json`.
 
@@ -93,7 +108,7 @@ Following the methodology of Intelligence Community Directive (ICD) 203, this re
 
 **1.** We assess with **high confidence** that no reported UAP behavior — extreme acceleration, hypersonic speed, transmedium travel, or the absence of expected signatures — is directly excluded by a known conservation law or no-go theorem, and that general relativity admits spacetime geometries with the unusual coordinate motion the reports describe. [KJ-1] This judgment concerns physical admissibility, not occurrence or feasibility. The public UAP record is not sufficiently calibrated to establish that any object performed as reported; admissibility does not show that the required stress-energy is physically realizable (see Key Judgment 9); and no cited mechanism derives the absence of signatures. All mechanism comparisons in this assessment are therefore conditional and model-dependent.
 
-**2.** We assess with **high confidence** that the Alcubierre warp metric (1994) is a valid solution to the Einstein field equations that would, in principle, permit apparent superluminal motion without local violation of special relativity. [KJ-2] However, we assess with **high confidence** that all superluminal warp drive configurations require exotic matter (negative energy density) that has not been produced in macroscopic quantities. [KJ-3]
+**2.** We assess with **high confidence** that the Alcubierre metric permits apparent superluminal motion while preserving local special relativity. [KJ-2] In standard GR, the nontrivial Natário-class configurations covered by the cited theorem violate the weak energy condition. Olum obtains this violation for superluminal travel as he defines it, assuming the generic condition. Some timelike observers then measure negative energy density. These conclusions depend on the respective hypotheses. [KJ-3]
 
 **3.** We assess with **high confidence** that a chosen geodesic worldline has zero proper acceleration. This does **not** imply zero tidal loading across a finite vehicle, nor does it validate the source-dependent Nimitz acceleration estimate. Habitability requires a specified dynamical metric and explicit bounds on geodesic deviation throughout the occupied volume. [KJ-4]
 
@@ -105,7 +120,7 @@ Following the methodology of Intelligence Community Directive (ICD) 203, this re
 
 **7.** We assess with **high confidence**, following the AARO/Oak Ridge National Laboratory analysis, that the tested bismuth-magnesium specimen was manufactured terrestrially and was highly unlikely to function as a bismuth terahertz waveguide. Its chain of custody and original purpose remain unresolved; AARO assesses it as likely a test object, manufacturing product or byproduct, or component of mid-20th-century magnesium-alloy aerospace studies. The official analyses do not identify it as Betterton–Kroll dross. [KJ-8]
 
-**8.** We assess with **high confidence** that no single propulsion framework in the current literature explains the full spectrum of reported UAP observables simultaneously. The integration of spacetime engineering, compact energy sources, and advanced materials into a coherent propulsion system remains beyond the horizon of current theoretical physics. [KJ-9]
+**8.** We assess with **high confidence** that the reviewed mechanisms provide no validated common explanation for the full set of reported traits. Cases can have different causes. A joint explanation requires evidence that the traits occurred together for the same object in the same time window. [KJ-9]
 
 **9.** We assess with **high confidence** that the gap between the reported behaviors and present capability is of two kinds. Compact power sources, structural and optical materials, and thermal management are engineering and materials problems: the underlying physics is demonstrated, and the shortfall is scale, efficiency, and integration. Realizing the source of a target metric is not an engineering problem. Mathematical validity of a warp metric is not evidence of physical realizability, and energy-condition violations, quantum inequalities, formation, stability, matter coupling, and control are foundational constraints with no known route to satisfying them, which materials improvements alone do not resolve. [KJ-10a]
 
@@ -123,7 +138,7 @@ Following the methodology of Intelligence Community Directive (ICD) 203, this re
 >
 > [KJ-3] Santiago, J., Schuster, S. & Visser, M. "Generic warp drives violate the null energy condition." *Phys. Rev. D* 105, 064038 (2022). This is a proof for Natário-class warp drives (unit lapse, flat spatial slices), which include the Alcubierre, Natário, Lentz, and Fell–Heisenberg constructions. Olum, K.D. "Superluminal travel requires negative energies." *Phys. Rev. Lett.* 81, 3567 (1998) proves weak-energy-condition violation for superluminal travel under a generic condition. [THEORETICAL — mathematical proofs within GR under stated assumptions]
 >
-> [KJ-4] The equivalence principle is verified to ~10⁻¹⁵ precision by MICROSCOPE, but zero proper acceleration applies to a specified geodesic worldline. Finite-body tidal loading must be calculated from geodesic deviation. [VERIFIED principle; model-dependent application]
+> [KJ-4] MICROSCOPE tested the weak equivalence principle at the 10⁻¹⁵ level, but zero proper acceleration applies to a specified geodesic worldline. Finite-body tidal loading must be calculated from geodesic deviation. [VERIFIED principle; model-dependent application]
 >
 > [KJ-5] Deuterium-tritium fusion specific energy: ~3.37 × 10¹⁴ J/kg of combined reactants. NIF achieved target gain ~4.13 in April 2025, while wall-plug gain remained far below unity. [VERIFIED]
 >
@@ -133,7 +148,7 @@ Following the methodology of Intelligence Community Directive (ICD) 203, this re
 >
 > [KJ-8] AARO/ORNL Synopsis: "Analysis of a Metallic Specimen." ORNL assessed terrestrial manufacture with high confidence and a bismuth THz-waveguide function as highly unlikely; chain of custody and original purpose remain unresolved. [VERIFIED laboratory analysis]
 >
-> [KJ-9] No unified theory of UAP propulsion exists in peer-reviewed literature as of March 2026. [ASSESSED]
+> [KJ-9] Assessment limited to the works reviewed through March 2026 and the case evidence in Section 2.2. [ASSESSED]
 >
 > [KJ-10a] Pfenning and Ford derive quantum-inequality constraints for a specific Alcubierre profile, while Santiago, Schuster, and Visser establish generic null-energy-condition violations under standard-GR assumptions. These are not established materials scale-up targets. GR already couples stress-energy to curvature; the missing task is realizing and controlling the required source. [THEORETICAL and model-dependent]
 >
@@ -214,7 +229,7 @@ The goal is not to prove or disprove any specific claim about UAP, but to provid
 
 ### 2.1 The Five Observables Taxonomy
 
-Luis Elizondo — who states that he directed AATIP, a role the Department of Defense has publicly disputed and that is difficult to reconcile with AARO's description of post-2010 "AATIP" as an informal effort without dedicated personnel or budget — popularized five categories of reported UAP behavior that conventional aerospace technology cannot readily explain. These "Five Observables" are widely cited but are not a DoD, ODNI, or AARO classification scheme: [ref-017]
+Luis Elizondo — who states that he directed AATIP, a role the Department of Defense has publicly disputed and that is difficult to reconcile with AARO's description of post-2010 "AATIP" as an informal effort without dedicated personnel or budget — popularized five categories of reported UAP behavior. The evidence for each claim varies by case. The "Five Observables" are widely cited but are not a DoD, ODNI, or AARO classification scheme: [ref-017]
 
 1. **Instantaneous acceleration** — Sudden changes in velocity without apparent transitional acceleration
 2. **Hypersonic velocity without signatures** — Speeds exceeding Mach 5 with no sonic boom, exhaust plume, or thermal signature
@@ -231,38 +246,34 @@ This section examines each observable through the lens of established physics.
 
 ### 2.2 Observational Data Quality Assessment
 
-Before proceeding to the physics analysis of each observable, a critical assessment of the underlying observational data is necessary. This assessment uses sensor-derived estimates as inputs; the physics analysis that follows is only as strong as those inputs.
+A report may leave an object's identity open while placing useful limits on its motion. For each claim we ask which data constrain it, which assumptions supply missing information and what observation could change the conclusion. See the [case comparison](#cases) for the evidence required to test each interpretation.
 
-**Data provenance framework.** The core UAP cases cited in this report vary significantly in data quality. The following table grades key cases by sensor corroboration, calibration status, and chain of custody:
+**Nimitz sensitivity analysis.** Knuth, Powell & Reali (2019) modeled a descent reported by Kevin Day. The detailed radar track was unavailable for independent reconstruction. [ref-018a] For a distance of 8,530 ± 90 m and a time of 0.78 ± 0.08 s, their Monte Carlo model gave a modal acceleration of 5,370 (+1,430/−820) g. The −820 g term describes uncertainty below the mode. It supplies no measured lower bound.
 
-| Case | Primary Data | Sensor Corroboration | Calibration Status | Chain of Custody | Quality Grade |
-|------|-------------|---------------------|-------------------|-----------------|---------------|
-| USS Nimitz (2004) | Witness accounts of SPY-1 tracks; ATFLIR IR clip; visual reports | Multiple modalities were reported, but the specific rapid-descent estimate was not independently reproduced across public sensors | Radar: operational; detailed track data not public; ATFLIR not calibrated for photogrammetry | Acceleration estimate relies on witness-reported track parameters rather than released detailed radar data | C (source-dependent, uncalibrated) |
-| Gimbal (2015) | ATFLIR IR video | Single sensor; no radar data released | Targeting pod, not calibrated for scientific measurement | Short clip; full encounter data not released | C (single sensor, limited context) |
-| GoFast (2015) | ATFLIR IR video | Single sensor | Targeting pod | NASA UAP Independent Study Team analysis consistent with an object at ~13,000 ft moving ~40 mph (wind-like); aircraft wind neglected | C− (single sensor, likely resolved) |
+Assume the object starts and ends at rest, with equal periods of constant acceleration and braking. The two halves of the trip each cover $d/2$, giving a magnitude $a=4d/t^2$ on each leg and zero signed mean acceleration over the trip. The table fixes $d$ at 8,530 m and uses $g=9.80665$ m/s². Rounding to whole g facilitates arithmetic checks and does not express measurement precision.
 
-**Model sensitivity of the 5,370 g scenario.** Knuth, Powell & Reali (2019) modeled a SPY-1 descent reported by Senior Chief Kevin Day; they did not have the detailed radar track needed to independently reconstruct the motion. [ref-018a] For a witness-reported descent of 8,530 ± 90 m in 0.78 ± 0.08 s, with the object assumed to start and end approximately at rest, their Monte Carlo model yielded a modal acceleration of 5,370 (+1,430/−820) g. The −820 g term is the lower uncertainty on that modal estimate, not a measured lower endpoint. The result depends on an assumed accelerate-then-decelerate profile and scales as $a=4d/t^2$:
+| Assumed descent time | Acceleration magnitude per leg |
+|---|---|
+| 0.78 s (central input) | ~5,719 g |
+| 1.0 s (hypothetical) | ~3,479 g |
+| 1.5 s (hypothetical) | ~1,546 g |
+| 2.0 s (hypothetical) | ~870 g |
 
-| Assumed descent time | Implied average acceleration |
-|---------------------|------------------------------|
-| 0.78 ± 0.08 s (reported/model input) | ~5,720 g from 4d/t²; Knuth et al. Monte Carlo mode 5,370 (+1,430/−820) g |
-| 1.0 s (hypothetical) | ~3,500 g from $4d/t^2$ |
-| 1.5 s (hypothetical) | ~1,550 g from $4d/t^2$ |
-| 2.0 s (hypothetical) | ~870 g from $4d/t^2$ |
+The hypothetical times illustrate sensitivity outside the quoted timing uncertainty. In a separate calculation, we assumed independent Gaussian distance and time inputs. Conditioning on distance, transforming the time density to acceleration and integrating numerically over distance gave a mode of about 5,380 g. This checks the scale of the published mode without replaying the original random draws. Neither calculation verifies the reported motion. [ref-018b]
 
-The 1.0–2.0 s rows are sensitivity examples, not observed timing bounds; 2.0 s lies far outside the uncertainty used by Knuth et al. Consequently, neither ~870 g nor 5,370 g should be treated as a validated measurement, and the public information does not support a robust anomalous-acceleration conclusion. [ref-018b]
+![Two hypothetical descent curves and acceleration versus assumed duration](../../latex/figures/kinematics.png)
 
-**Conditional framing.** This assessment adopts a conditional analytical posture: *"if the reported observations are accurate within reasonable bounds, what physics would be required?"* The physics analysis below is conditional on the observational inputs. It does not independently verify the raw sensor data (which remains classified) or the operator interpretations. Where data quality is low, the corresponding physics analysis inherits that uncertainty and is marked accordingly.
+Both curves assume 8,530 m of descent from rest to rest. (A) Distance fallen versus elapsed time. (B) Acceleration magnitude per leg versus total duration. The circle uses the reported central time. Squares are sensitivity examples. These curves are model outputs.
 
 ### 2.3 Instantaneous Acceleration
 
 The most dramatic claimed observable is extreme acceleration. For the 2004 USS *Nimitz* encounter, Knuth, Powell & Reali used witness-reported parameters for a descent from approximately 28,000 feet to 50 feet in 0.78 ± 0.08 seconds and obtained a model-dependent modal estimate of 5,370 (+1,430/−820) g. Detailed radar tracks are not public, so the value is a source-dependent scenario estimate rather than a measurement (see Section 2.2). [ref-018]
 
-**Biological constraints.** The human body's tolerance for sustained acceleration is approximately 9 g with anti-g equipment. [ref-019] Brief tolerance extends to ~20 g for trained individuals, and survivable crash impacts have been recorded at ~100–215 g for fractions of a second. [ref-020] An acceleration of 5,370 g sustained for even a fraction of a second would be instantly fatal to any known biological organism.
+**Biological constraints.** Human tolerance depends on acceleration direction, duration, onset rate and support. Values near 9 g with protective measures [ref-019] or about 20 g in brief exposures [ref-020] apply to particular human exposure conditions. Deguchi et al. observed microbial growth under centrifugation at up to 403,627 g. [ref-020a] Those experiments cannot establish human tolerance to a transient maneuver. Assessing occupants in the Nimitz scenario would require the actual load history across their bodies.
 
 **Structural constraints.** Rocket-boosted interceptors have demonstrated accelerations of a few hundred g (≈400 g reported for the HIBEX booster). [ref-021] Gun-launched projectiles, including their hardened fuzes and guidance electronics, survive >10,000 g, but only for milliseconds during launch; laboratory ultracentrifuges sustain ~10⁶ g only for small, purpose-built rotors. Neither corresponds to sustained maneuvering of a complex vehicle.
 
-**Proper acceleration and tidal loading.** Einstein's equivalence principle is verified to ~10⁻¹⁵ precision by the MICROSCOPE satellite. [ref-022] A freely falling point particle follows a geodesic and its accelerometer reads zero proper acceleration; this is not a contrapositive inference and does not by itself describe a finite craft. [ref-023]
+**Proper acceleration and tidal loading.** MICROSCOPE tested the weak equivalence principle at the 10⁻¹⁵ level by comparing free fall of titanium and platinum alloys. [ref-022] A freely falling point particle follows a geodesic and its accelerometer reads zero proper acceleration. Extending this statement to a finite craft requires a separate tidal calculation. [ref-023]
 
 If a specified metric placed a chosen reference worldline on a geodesic, that worldline could have zero proper acceleration while displaying coordinate acceleration. Occupants separated across a finite cabin can nevertheless experience relative acceleration from curvature. The reference-worldline equation is:
 
@@ -276,13 +287,13 @@ This is not speculative physics — it is the same principle that keeps astronau
 
 ### 2.4 Hypersonic Velocity Without Signatures
 
-Conventional objects moving through Earth's atmosphere at hypersonic speeds (Mach 5+) produce several inevitable signatures:
+Conventional flight through air at hypersonic speeds (Mach 5+) raises several distinct observational questions.
 
-- **Sonic boom:** A shock wave cone forms when an object exceeds the local speed of sound (~343 m/s in air at 20 °C). This is a fundamental consequence of wave mechanics and cannot be avoided by aerodynamic design alone. [ref-027]
-- **Thermal signature:** Aerodynamic heating at hypersonic speeds raises surface temperatures to thousands of Kelvin. The Space Shuttle's thermal protection system experienced ~1,650°C during reentry at approximately Mach 25. [ref-028]
-- **Exhaust plume:** Conventional propulsion (turbojets, ramjets, scramjets, rockets) produces visible and infrared-detectable exhaust.
+- **Sonic boom.** Motion faster than the local speed of sound (~343 m/s in air at 20 °C) produces shocks. Whether an observer hears a boom also depends on propagation and location. [ref-027]
+- **Thermal signature.** Heating depends on speed, air density, geometry and exposure time. The Space Shuttle's thermal protection system experienced temperatures up to ~1,650°C during reentry at approximately Mach 25. [ref-028]
+- **Exhaust plume.** An operating combustion engine can produce a visible or infrared plume. A coasting object need not have active exhaust.
 
-Multiple UAP reports describe objects traveling at hypersonic speeds without any of these signatures.
+A missing signal constrains a model only if its predicted signal would have exceeded the instrument's threshold under the actual observing conditions (Appendix E).
 
 **Conventional explanations.** Plasma sheath formation at hypersonic speeds can partially absorb radar signals and modify the electromagnetic signature of a vehicle — this is a well-studied phenomenon in re-entry vehicle design. [ref-029] However, plasma formation does not eliminate sonic booms or thermal signatures; if anything, it intensifies them.
 
@@ -349,17 +360,17 @@ Perhaps the most challenging observable from a conventional physics perspective 
 
 ### 2.8 Alternative and Competing Explanatory Frameworks
 
-Before adopting any single analytical framework, it is necessary to evaluate the principal competing hypotheses that have been proposed to explain UAP observations. Each hypothesis is assessed for its ability to account for the full Five Observables taxonomy.
+The five reported traits define a list of questions. A common mechanism becomes a testable requirement only if the data place those traits on the same object during the same interval. Until then, different events may have different causes.
 
-**1. Atmospheric plasma and ball lightning.** The UK Ministry of Defence's Project Condign study (2000, declassified 2006) concluded that many UAP sightings are attributable to buoyant charged plasma formations in the atmosphere — a natural phenomenon capable of producing luminous, rapidly moving aerial phenomena. [ref-045a] Plasma can account for luminosity, apparent rapid motion, electromagnetic interference, and some biological effects (microwave-frequency heating). However, plasma formations cannot explain solid radar returns from structured objects, transmedium travel (air-to-water transition), geometric consistency across multiple viewing angles, or sustained hypersonic velocity. The plasma hypothesis is a valid partial explanation for a subset of UAP but cannot unify all Five Observables.
+**1. Atmospheric plasma and ball lightning.** The UK Ministry of Defence's Project Condign study (2000, declassified 2006) proposed buoyant charged plasma formations as an explanation for many sightings. [ref-045a] For a particular luminous event, a plasma model needs to predict its brightness, duration and apparent motion under the recorded atmospheric conditions.
 
-**2. Sensor artifacts and misinterpretation.** The NASA UAP Independent Study Team (2023) used the on-screen range, elevation angle, and aircraft altitude in the "GoFast" video — one of the three canonical Pentagon UAP videos — to estimate that the object was at about 13,000 ft and moving at roughly 40 mph, consistent with drifting in the wind, with the impression of high speed due largely to the fast-moving sensor and parallax; the panel noted residual uncertainty because wind effects on the aircraft were neglected. [ref-045c] AARO's 2024 information paper on forced perspective and parallax explains how these effects can produce apparently excessive sizes and speeds in UAP reports. [ref-045b] Independent analysts have shown that FLIR video artifacts (gimbal derotation, infrared glare, parallax) can create the appearance of extraordinary maneuvers from mundane objects. This is a critically important filter: many individual UAP cases may be resolvable through careful sensor analysis alone. However, cases reported to involve several modalities — such as the 2004 USS Nimitz encounter (witness-reported SPY-1 tracks, visual reports, and an ATFLIR clip recorded on a later sortie) — would be more resistant to single-sensor-artifact explanations if the underlying multi-sensor data were released; in the public record they are not (Section 2.2). The NASA UAP Independent Study Team (2023) recommended improved sensor calibration and data collection standards to reduce this ambiguity. [ref-045c]
+**2. Sensor effects and interpretation.** Parallax can make a slowly moving object appear fast against a distant background. [ref-045b] For GoFast, NASA's 2023 study team estimated an altitude near 13,000 ft and a speed near 40 mph, neglecting wind effects on the aircraft. [ref-045c] AARO's 2025 case analysis estimated 5–92 mph after accounting for the wind's contribution to the object's motion. [ref-045e] These estimates use different wind assumptions. AARO found no anomalous speed and left the object's identity open. A similar test of the reported Nimitz descent would require independent, synchronized observations of that interval. The later video cannot supply them.
 
-**3. Adversarial technology.** Foreign aerospace technology — advanced drones, hypersonic vehicles, or novel electronic warfare systems — is a plausible explanation for some fraction of UAP, particularly those observed near military installations or training areas. However, the reported flight characteristics (accelerations of order 10³ g, transmedium travel, absence of exhaust or propulsive signatures), if accurate, would exceed any demonstrated flight-vehicle capability (cf. ~400 g for the HIBEX booster). If the observations are accurate and the objects are adversarial technology, the technology itself requires the same physics analysis this paper provides — the question shifts from "what are they?" to "what physics enables them?"
+**3. Human technology.** A human-built aircraft remains a candidate when its predicted motion and appearance fit the observations within their uncertainties. Establishing its origin would require additional evidence independent of flight performance.
 
-**4. Cognitive and perceptual bias.** Observer expectation effects, pareidolia, attention-driven motion illusions, and memory distortion are well-documented psychological phenomena that can produce or amplify anomalous perceptions. These factors may explain a significant fraction of witness reports that lack instrumental corroboration. They do not, however, explain calibrated radar returns, infrared signatures recorded on targeting systems, or observations confirmed by multiple independent sensor systems. Cognitive bias is a valid concern for single-witness visual reports but diminishes in explanatory power as the number of independent, calibrated sensors increases.
+**4. Perception and memory.** A witness may misjudge distance or duration. Compare the account with contemporaneous records, checking whether nominally independent reports draw on the same source.
 
-**Framework selection rationale.** This assessment adopts the warp bubble (spacetime distortion) framework as its primary conditional lens. That is not because it is the most probable explanation for UAP, nor because it has been shown to explain the Five Observables: Sections 2.3, 2.4, 2.7, and 3.3 show that a generic warp metric does not by itself predict tidal-load-free acceleration, the absence of shocks and heating, or seamless transmedium travel without explicit matter-coupling, radiation, and ray-tracing calculations, and it requires stress-energy that has not been shown to be physically realizable. It is used because it is a frequently invoked single-mechanism proposal (e.g., DIRDs #13 and #15) and provides a well-defined general-relativistic setting. The plasma, sensor artifact, adversarial technology, and cognitive bias hypotheses each explain subsets of the observables, and the warp framework is not more parsimonious than they are, because it does not yet explain any observable quantitatively. It is therefore used here as a "what would it take?" exercise in physics, not as a claim about what UAP actually are. The alternative frameworks discussed above should be considered active competitors; future calibrated sensor data (Section 8) may favor one or more of these alternatives over the spacetime distortion hypothesis. [ref-045d]
+**Why examine a warp metric?** A specified spacetime geometry lets us calculate the stress-energy needed to support it. This makes it possible to test a proposed mechanism even when the observations leave its relevance open. A viable model must also predict tidal loads, interaction with matter, radiation and observed images. Sections 2.3, 2.4, 2.7 and 3.3 identify the missing calculations. The public cases provide no basis for preferring this hypothesis to conventional explanations. [ref-045d]
 
 ---
 
@@ -400,7 +411,7 @@ where $v_s(t)$ is the velocity of the warp bubble's center, $r_s$ is the distanc
 - **Fell and Heisenberg (2021)** claimed superluminal solitonic configurations with positive semi-definite Eulerian energy density and total energy about four orders of magnitude below a solar mass. Like Lentz's construction, the claim examines only Eulerian observers and lies in the Natário class, so the Santiago–Schuster–Visser analysis implies weak-energy-condition violation for other observers. [ref-054] [ref-052]
 - **Fuchs et al. (2024)** numerically constructed the first constant-velocity, subluminal warp solution reported to satisfy the null, weak, strong, and dominant energy conditions: a positive-ADM-mass matter shell (2.365 Jupiter masses between radii of 10 m and 20 m) with an interior shift of 0.02c. Its non-unit lapse and non-flat spatial metric place it outside the Natário class covered by the Santiago–Schuster–Visser theorem. The authors identify acceleration without energy-condition violation as unsolved. [ref-055a]
 
-**Current consensus:** As of 2026, all known superluminal warp drive configurations require exotic matter. Positive-energy warp solutions that satisfy the point-wise energy conditions are known only for constant subluminal velocity (Fuchs et al. 2024). Like any massive shell, they move inertially, must still be accelerated by conventional momentum exchange, and no energy-condition-satisfying accelerating solution has been published. The field remains active, with ongoing research into energy condition relaxations in modified gravity theories. [ref-055]
+**Scope of the results.** The superluminal constructions reviewed here lack a demonstrated source satisfying the energy conditions. Accelerating a subluminal shell still requires a momentum budget and a dynamical source. [ref-055] Barzegar, Buchert and Vigneron (2026, preprint) challenge the inference of transport speed from the coordinate shift. A useful comparison specifies external clocks, emitter and receiver worldlines, a reference path and the arrival times read on the receiver’s clock. [ref-055b]
 
 ### 3.3 Warp Bubble Mechanics — The "Bubble Maker"
 
@@ -768,7 +779,7 @@ The following represent the most significant gaps in our understanding:
 
 1. **Can a physically admissible target stress-energy be realized and controlled?** Casimir experiments validate boundary-dependent vacuum stress in specific geometries but do not supply a configurable macroscopic source.
 
-2. **Can warp-type transport be sourced by positive energy?** Lentz (2021) and Fell and Heisenberg (2021) claimed superluminal positive-energy solitons. Santiago, Schuster, and Visser (2022) showed that such Natário-class constructions still violate the weak energy condition and, under mild assumptions, the null energy condition. Fuchs et al. (2024) constructed a constant-velocity subluminal shell that satisfies all point-wise energy conditions, but no positive-energy accelerating or superluminal solution is known. Whether modified gravity relaxes these constraints remains open.
+2. **Can warp-type transport be sourced by positive energy?** Fuchs et al. report pointwise energy-condition satisfaction for their numerical constant-velocity shell. [ref-055a] Its transport interpretation remains disputed. Independent tests should cover the relevant observer families, asymptotic boundary conditions, measurable arrival times and acceleration history. [ref-055b]
 
 3. **What is the actual electromagnetic spectrum of UAP?** High-quality, calibrated, multi-spectral sensor data from UAP encounters is almost nonexistent. Without this data, all propulsion hypotheses remain underdetermined.
 
@@ -815,13 +826,13 @@ For establishing UAP as beyond-current-technology:
 
 ### 9.1 Invariant Kinematics
 
-Any physically serious theory of anomalous flight should start from invariant quantities rather than raw image-plane or lab-frame acceleration. The relevant object is a timelike worldline x<sup>μ</sup>(τ) with four-velocity u<sup>μ</sup> = dx<sup>μ</sup>/dτ, normalization u<sub>μ</sub>u<sup>μ</sup> = -c<sup>2</sup>, and four-acceleration a<sup>μ</sup> = u<sup>ν</sup>∇<sub>ν</sub>u<sup>μ</sup>. The onboard inertial load is set by the proper acceleration
+For a timelike reference worldline $x^\mu(\tau)$ the four-velocity $u^\mu=dx^\mu/d\tau$ satisfies $u_\mu u^\mu=-c^2$. Define the four-acceleration $a^\mu=u^\nu\nabla_\nu u^\mu$ and its invariant magnitude
 
 $$
 \alpha = \sqrt{a_\mu a^\mu}
 $$
 
-not by the coordinate acceleration inferred by a remote observer. This distinction is central: a vehicle following a geodesic can display extreme coordinate motion while its occupants experience zero proper acceleration. [ref-122]
+An accelerometer on this worldline measures $\alpha$. On a geodesic it reads zero even if the coordinate acceleration is large. Relative acceleration across a cabin requires a separate calculation. [ref-122]
 
 ### 9.2 A Minimal Metric Ansatz
 
@@ -852,21 +863,23 @@ $$
 G_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4} T_{\mu\nu}.
 $$
 
-For Eulerian observers, the local energy density is ρ<sub>E</sub> = T<sub>μν</sub> n<sup>μ</sup> n<sup>ν</sup>. For the Alcubierre metric, Alcubierre showed that
+For the future unit normal $n^\mu$ to a spatial slice, the Eulerian energy density is $\rho_E=T_{\mu\nu}n^\mu n^\nu$. For the Alcubierre metric with $\Lambda=0$ and $r_s>0$,
 
 $$
-\rho_E = -\frac{c^2 v_s^2}{32\pi G}\,\frac{y^2+z^2}{r_s^2}\left(\frac{df}{dr_s}\right)^2 < 0
+\rho_E = -\frac{c^2 v_s^2}{32\pi G}\,\frac{y^2+z^2}{r_s^2}\left(\frac{df}{dr_s}\right)^2 \le 0.
 $$
 
-wherever the wall gradient is nonzero. Pfenning and Ford then showed that quantum inequalities confine this negative energy to an extremely thin wall with an enormous integrated magnitude, and Santiago, Schuster, and Visser showed that generic warp drives violate the null energy condition. In other words, a mathematically explicit UAP transport model must declare up front whether it lives in an exotic-matter regime or in a conservative positive-energy regime. [ref-124] [ref-125]
+Strict negativity requires nonzero speed, a nonzero radial gradient and a point off the motion axis. On the axis $y=z=0$ the transverse factor vanishes even in the wall. At the centre the smooth profile gives zero by continuity. Pfenning and Ford's thin-wall bound depends on their profile and sampling assumptions. [ref-124] Santiago, Schuster and Visser derive energy-condition violations for nontrivial Natário-class flows under their stated assumptions. [ref-125]
 
 ### 9.4 Conservative and Exotic Branches
 
-The literature now supports a useful bifurcation. In the conservative branch, the goal is positive-energy spacetime control and one accepts subluminal transport as in Bobrick and Martire's "physical warp drives" and the explicit constant-velocity shell of Fuchs et al. (2024). In the exotic branch, one allows energy-condition violation to preserve the superluminal idealization, but then inherits the negative-energy and controllability burdens already identified in the classical warp-drive literature. Positive-energy escape routes proposed in more speculative geometries remain mathematically interesting, but not yet consensus. [ref-126]
+We distinguish a subluminal branch that seeks to satisfy the energy conditions from an exotic branch that permits violations. Bobrick and Martire motivate the former. Fuchs et al. (2024) report a numerical constant-velocity shell satisfying the pointwise energy conditions. This calculation leaves the mechanism for acceleration open. For more speculative proposals such as Fell and Heisenberg's, a positive energy density for a single observer cannot establish the weak energy condition for all observers. [ref-126]
+
+Barzegar, Buchert and Vigneron (2026, preprint) question the identification of the shift with physical transport in the Fuchs construction. [ref-055b] A test would compare arrival times on the same receiver clock for a specified emission event and reference trajectory, with the exterior geometry and the source and receiver worldlines fixed.
 
 ### 9.5 Dimensionless Control Parameters
 
-For future model-building, the most useful "constants" are dimensionless ratios rather than a single fitted number:
+We compare models using the dimensionless ratios
 
 $$
 \beta_s = \frac{v_s}{c}, \qquad
@@ -876,23 +889,23 @@ $$
 \Xi = \frac{G|E|}{R c^4}.
 $$
 
-These respectively capture apparent transport speed, wall sharpness, onboard inertial load, curvature strength through the Kretschmann scalar K = R<sub>μνρσ</sub>R<sup>μνρσ</sup>, and energy compactness. As a report-specific diagnostic we define a geometric relief factor
+These describe coordinate speed, wall sharpness, proper acceleration, curvature and energy compactness. For the Kretschmann scalar $K=R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}$ take $K_{\max}=\sup |K|$ on a stated domain. Specify the energy definition and frame for $E$. For $\alpha>0$ we define a kinematic diagnostic
 
 $$
-\Gamma_{\mathrm{rel}} = \frac{a_{\mathrm{app}}}{\alpha},
+\Gamma_{\mathrm{rel}} = \frac{a_{\mathrm{app}}}{\alpha}.
 $$
 
-where a<sub>app</sub> is the coordinate acceleration of the reference worldline in the frame of a specified external observer. Γ<sub>rel</sub> measures how much apparent maneuvering is offloaded from proper acceleration into geometry. It is observer-dependent and diverges for exactly geodesic transport (α = 0); in that limit one should quote the reciprocal α/a<sub>app</sub>, which vanishes. A successful anomalous-flight theory would aim for Γ<sub>rel</sub> ≫ 1 (equivalently α/a<sub>app</sub> ≪ 1). [ref-127]
+Here $a_{\mathrm{app}}$ is the magnitude of the coordinate acceleration in a specified chart with a stated time coordinate and observer protocol. Changing the chart can change the ratio even in flat spacetime. When $\alpha=0$ and $a_{\mathrm{app}}>0$, report $\alpha/a_{\mathrm{app}}=0$. When both vanish, neither ratio is defined. A large ratio alone carries no evidence of curvature. [ref-127]
 
 ### 9.6 Implication for the UAP Question
 
-This framework does not prove that any UAP employs metric engineering. What it does provide is a disciplined mathematical filter. Any future theory intended to explain reported UFO behavior should: (1) keep the craft on a timelike worldline, (2) bound proper acceleration, (3) specify the required stress-energy, (4) state explicitly which energy conditions are preserved or violated, and (5) expose a small set of dimensionless parameters that can later be compared against observations. That turns the UFO question from a narrative claim into a falsifiable relativistic program. [ref-127]
+A candidate model should give a timelike worldline, bound proper acceleration and tides, identify the required stress-energy and energy conditions, and predict a measurable quantity with uncertainty. An admissible trajectory alone leaves both the event and the propulsion mechanism undetermined. [ref-127]
 
-### 9.7 Layered Field-Shell Transport as a Conservative Particular Case
+### 9.7 An Exploratory Model of Layered Field-Shell Transport
 
-One cautious way to extend the framework is to treat recurrent close-encounter motifs such as localized silence or pressure, small luminous spheres, suspension inside a bounded volume, temporary respiratory support, and larger carrier-like craft not as measurements, but as phenomenological boundary conditions for model construction. NASA's official 2023 UAP study emphasizes that current public cases remain too weakly calibrated and too poorly instrumented for definitive physical inference, so narrative reports can at most motivate candidate structures rather than establish them. The motif list is drawn from narrative literature (principally Fowler, *The Watchers II*, 1995) and an unpublished, author-compiled summary of abduction and craft descriptors; neither is a calibrated, peer-reviewed, or publicly reproducible dataset. [ref-128] [ref-129]
+**Exploratory supplement (Sections 9.7–9.10).** The preceding assessment stands independently of this example. We use motifs from Fowler's *The Watchers II* (1995) and an unpublished author-compiled summary of abduction and craft descriptions to propose model inputs. Neither source provides a calibrated, reproducible sample. [ref-128] NASA's 2023 study highlights the need for calibration and complete observational metadata. [ref-129]
 
-As a conservative particular case, consider a habitable core enclosed by a thin transport shell and optionally nested within a larger carrier platform. In ADM variables one imposes an approximately uniform interior lapse and nearly Euclidean spatial metric,
+Consider a core inside a thin shell, optionally nested within a larger carrier. The design target is subluminal transport with ordinary sources. In ADM variables we prescribe an approximately uniform interior lapse and nearly Euclidean spatial metric
 
 $$
 N(\mathbf{x},t)\approx N_0,\qquad
@@ -900,13 +913,13 @@ N(\mathbf{x},t)\approx N_0,\qquad
 \beta^i(\mathbf{x},t)\approx \beta^i_0(t)\qquad (r<R_c),
 $$
 
-while confining strong gradients in N, β<sup>i</sup>, and γ<sub>ij</sub> to a shell of thickness Δ. For the Eulerian (normal) observers of the foliation, whatever the shift, the proper acceleration is
+and localize strong gradients in a shell of thickness $\Delta$. Observers moving along the slice normals have proper acceleration
 
 $$
-a_i = c^2 D_i \ln N,
+a_i = c^2 D_i \ln N.
 $$
 
-so occupants co-moving with the interior Eulerian flow feel no acceleration where N is spatially uniform, even when the external shell motion is large. This does not remove the stress-energy burden; it relocates it into the shell geometry and its source fields. [ref-130]
+An observer following the slice normal has zero proper acceleration where $N$ is spatially constant. Whether that observer remains inside a moving shell depends on the worldline and the trajectory of the boundary. [ref-130]
 
 The corresponding effective source can be written schematically as
 
@@ -919,27 +932,27 @@ T^{\mathrm{env}}_{\mu\nu} +
 T^{\mathrm{vac}}_{\mu\nu}.
 $$
 
-Here T<sup>EM</sup><sub>μν</sub> and T<sup>plasma</sup><sub>μν</sub> describe confining fields and boundary-layer plasma, T<sup>shell</sup><sub>μν</sub> the structural shell, T<sup>env</sup><sub>μν</sub> any occupant-support medium, and T<sup>vac</sup><sub>μν</sub> a possible bounded semiclassical correction. The conservative reading prioritizes positive-energy terms and accepts a subluminal transport shell in the Bobrick-Martire sense: a material shell moving inertially and still requiring propulsion. [ref-130]
+The terms denote electromagnetic fields, boundary plasma, shell material, an interior support medium and a possible semiclassical correction. A source model must supply their dynamics and show that their sum is conserved and agrees with the tensor required by the metric. Changing the momentum of the complete system requires an exchange with its surroundings. [ref-130]
 
-Under this interpretation, reports of stillness or pressure map to boundary-layer shielding and altered acoustic propagation; small luminous orbs map to auxiliary probes or localized field bubbles; suspension with no clear floor maps to a comoving geodesic interior; and breathable hoods, viscous "jelly," or head heaviness map to an environmental stabilization interface rather than proof of antigravity. A large cylindrical craft can then be treated as a carrier-class architecture for power, control, and pod deployment. These correspondences are deliberately heuristic. They do not validate the narratives, but they define a non-law-breaking target for future theory: maximize Γ<sub>rel</sub> while staying timelike, approximately subluminal, and as close as possible to positive-energy sourcing. [ref-131]
+Reports of silence or pressure suggest an acoustic boundary, small luminous spheres suggest probes or localized fields, and suspension suggests a freely falling interior. We associate hoods, viscous material and head pressure with a hypothetical life-support interface and a large cylinder with a carrier for power, control and deployment. These analogies supply no measured parameters or evidence for a shared cause. [ref-131]
 
-### 9.8 Phenomenology-Constrained Oblate Shell Geometry
+### 9.8 A Trial Geometry for an Oblate Shell
 
-If recurrent craft reports are treated as phenomenological boundary conditions rather than direct measurements, then repeated disc/oval geometry, seam-minimized metallic surfaces, curved interiors, and luminous bands suggest that an oblate shell is a more natural ansatz than a purely spherical bubble. Because apparent shape is an observer-dependent ray-tracing output (Section 3.3.1), reported outlines cannot be read directly as the shell's aspect ratio; the oblate form is a modeling choice motivated by narratives, not an inference from images. Let
+Disc and oval silhouettes, curved interiors, smooth hulls and luminous bands motivate a trial oblate geometry. [ref-132] An apparent outline also depends on the observer and light propagation (Section 3.3.1). We choose the aspect ratio and centre the spatial coordinates on the shell. Set
 
 $$
 \chi^2 = \frac{x^2+y^2}{R_\perp^2} + \frac{z^2}{R_z^2}, \qquad
 \varepsilon = \frac{R_z}{R_\perp} < 1,
 $$
 
-where R<sub>⊥</sub> is the lateral radius, R<sub>z</sub> the vertical semi-axis, and ε the aspect ratio. A smooth shell profile centered on χ = 1 can be written as
+where $R_\perp$ and $R_z$ are the positive equatorial and polar semiaxes. For $\Sigma>0$ use the even profile from Section 9.2 in dimensionless form
 
 $$
-f(\chi) = \frac{1}{2}\left[1-\tanh\!\big(\Sigma(\chi-1)\big)\right], \qquad
-\Sigma \sim \frac{R_\perp}{\Delta},
+f(\chi) = \frac{\tanh[\Sigma(\chi+1)]-\tanh[\Sigma(\chi-1)]}{2\tanh\Sigma}, \qquad
+\Sigma \sim \frac{R_\perp}{\Delta}.
 $$
 
-with Δ the equatorial shell thickness (the polar thickness is εΔ, because χ rescales z by R<sub>z</sub>). A core-shell metric can then be parameterized by
+**Central regularity.** A one-sided profile $[1-\tanh(\Sigma(\chi-1))]/2$ has a nonzero radial derivative at zero. Along the equator $\chi=|x|/R_\perp$, so the two spatial slopes disagree at the centre. The even profile is analytic in $\chi^2$ near zero, with $f(0)=1$ and $f'(0)=0$. In the thin-wall limit $\Sigma\gg1$, the transition near $\chi=1$ has equatorial scale $\Delta$ and polar scale $\varepsilon\Delta$. We prescribe [ref-133]
 
 $$
 N = 1 + (N_0-1)f(\chi), \qquad
@@ -947,31 +960,37 @@ N = 1 + (N_0-1)f(\chi), \qquad
 \gamma_{ij} = \delta_{ij} + 4\,h_{ij}\,f(\chi)\,[1-f(\chi)].
 $$
 
-Inside the core f ≈ 1 (so N ≈ N<sub>0</sub>, β<sup>i</sup> ≈ β<sub>0</sub><sup>i</sup>, γ<sub>ij</sub> ≈ δ<sub>ij</sub>, as required in Section 9.7), outside f ≈ 0, and the strong gradients are localized to the shell. This turns the assumed shell morphology into a small set of geometric control parameters: aspect ratio ε, sharpness Σ, core scale R<sub>⊥</sub>, and transport shift β<sub>0</sub><sup>i</sup>(t). [ref-132] [ref-133] With N<sub>0</sub> = 1 and h<sub>ij</sub> = 0 the ansatz reduces to the Natário class (unit lapse, flat slices), which Santiago, Schuster, and Visser prove violates the weak energy condition. A positive-energy realization therefore requires a positive-mass shell with non-unit lapse and/or non-flat spatial metric, as in the constant-velocity solution of Fuchs et al. (2024). No energy-condition check of this ansatz has been performed here, so "conservative" denotes a target, not a demonstrated property. [ref-125] [ref-055a]
+Take $N_0>0$, a smooth shift amplitude $\beta_0^i(t)$ and a constant symmetric $h_{ij}$ with eigenvalues greater than $-1$. Since $0\le 4f(1-f)\le1$, the spatial metric remains positive definite. The choice $N_0=1$, $h_{ij}=0$ returns to unit lapse and flat slices. Nontrivial localized shifts in that class face the energy-condition restrictions of Section 9.3. [ref-125]
+
+**Far field.** If these expressions extend to infinity, $\chi\ge r/R_\perp$ for Euclidean radius $r$. The spatial perturbation and its first spatial derivatives decay at least as fast as $\exp(-2\Sigma r/R_\perp)$. The ADM energy surface integral, which scales with area times first spatial derivatives, therefore tends to zero. [ref-133a] A model aiming at the positive ADM mass reported by Fuchs et al. needs a different exterior. [ref-055a] A local model must specify the matching surface, induced metric and extrinsic curvature on each side, including any surface stress required by a jump. The source fields, energy conditions and dynamical stability remain unverified.
+
+![Oblate profile and a separate spherical energy-density section with a zero on the axis](../../latex/figures/shell.png)
+
+Two distinct examples at $\Sigma=6$ in the $y=0$ plane. (A) Oblate profile with $\varepsilon=0.55$. The contour marks $\chi=1$. (B) Normalized Eulerian energy density of the spherical Alcubierre example in Section 9.3 for nonzero speed. It vanishes on the dashed axis. Panel B gives no source for panel A.
 
 ### 9.9 Tidal and Electromagnetic Constraints
 
-Low proper acceleration is necessary but not sufficient for a habitable transport core. The Eulerian proper acceleration is a<sub>i</sub> = c<sup>2</sup> D<sub>i</sub> ln N, but survivability also requires bounded tidal forces. In a local orthonormal comoving frame, geodesic deviation gives
+For nearby freely falling worldlines in an orthonormal frame along a reference geodesic, linear geodesic deviation gives
 
 $$
 \frac{D^2 \xi^{\hat{i}}}{d\tau^2} = - c^2 R^{\hat{i}}{}_{\hat{0}\hat{j}\hat{0}}\,\xi^{\hat{j}},
 $$
 
-so for a characteristic occupant size L<sub>c</sub>,
+Let $\mathsf{E}_{ij}=R_{\hat{0}\hat{i}\hat{0}\hat{j}}$ in that frame. Use its spectral norm (largest absolute eigenvalue) over the occupied spacetime region $\mathcal W$. For separations $\|\xi\|_2\le L_c$ the linear tidal acceleration obeys
 
 $$
-\Delta a_{\mathrm{tidal}} \lesssim c^2 L_c \sup \left|R_{\hat{0}\hat{i}\hat{0}\hat{j}}\right|.
+\Delta a_{\mathrm{tidal}} \le c^2 L_c \sup_{\mathcal W}\|\mathsf{E}\|_2.
 $$
 
-A habitable core therefore requires not only α ≲ g<sub>⊕</sub> (more generally, α within sustained human tolerance) but also
+In units of terrestrial gravity the bound is
 
 $$
-\Theta = \frac{c^2 L_c}{g_\oplus}\sup \left|R_{\hat{0}\hat{i}\hat{0}\hat{j}}\right| \ll 1,
+\Theta = \frac{c^2 L_c}{g_\oplus}\sup_{\mathcal W}\|\mathsf{E}\|_2.
 $$
 
-where Θ is a dimensionless tidal-habitability parameter. [ref-134]
+The design target $\Theta\ll1$ limits the gravitational contribution. Assess proper acceleration, exposure duration, support forces and higher-order variation across the cabin separately. [ref-134]
 
-If one also wishes to model buzzing, diffuse glow, or engine disruption without invoking exotic new forces, the cleanest route is ordinary induction in a strong EM/plasma boundary layer. Faraday's law implies
+For a specified stationary conducting loop in a local laboratory frame, Faraday's law gives
 
 $$
 \mathcal{E}_{\mathrm{ind}} = -\frac{d\Phi_B}{dt}, \qquad
@@ -984,11 +1003,11 @@ $$
 \Pi_{\mathrm{EMI}} = \frac{|\mathcal{E}_{\mathrm{ind}}|}{\mathcal{E}_{\mathrm{crit}}},
 $$
 
-where ℰ<sub>crit</sub> is the characteristic upset threshold of nearby electronics. In this interpretation, localized interference, buzzing, and luminous boundary effects are candidate byproducts of an intense shell environment; they do not by themselves establish superluminal propulsion. [ref-135]
+Specify the circuit response and disturbance waveform before assigning a positive threshold $\mathcal{E}_{\mathrm{crit}}$. Induction offers a test of one coupling mechanism. Buzzing and light emission would each need a separate model. [ref-135]
 
 ### 9.10 Missing-Time Decomposition and Non-Claims
 
-Recurring "missing time" reports should not be modeled as pure relativistic time dilation. A more disciplined decomposition is
+We use the following bookkeeping convention for a reported time gap
 
 $$
 \Delta t_{\mathrm{gap}} = \Delta t_{\mathrm{geom}} + \Delta t_{\mathrm{neuro}} + \Delta t_{\mathrm{recon}},
@@ -1001,7 +1020,9 @@ $$
 \Lambda_t = \frac{d\tau_{\mathrm{in}}}{dt_\infty}.
 $$
 
-Here Δt<sub>geom</sub> is any true clock-rate offset between interior and exterior time, Δt<sub>neuro</sub> covers impaired encoding or retrieval, and Δt<sub>recon</sub> later retrospective reconstruction. In the shell ansatz of Sections 9.7–9.8, occupants co-moving with the interior Eulerian flow have Λ<sub>t</sub> = N<sub>0</sub>. A positive-mass shell gives N<sub>0</sub> < 1, with 1 − N<sub>0</sub> of order the compactness Ξ. The constant-velocity positive-energy shell of Fuchs et al. (2024) has GM/(Rc<sup>2</sup>) ≈ 0.17 at its outer radius, so N<sub>0</sub> ≲ 0.82. The geometric term is therefore at most a fractional clock-rate offset of order Ξ during the encounter, and Λ<sub>t</sub> ≈ 1 holds only for Ξ ≪ 1. Apparent gaps much longer than about Ξ times the encounter duration are expected to be dominated by non-geometric terms. This is consistent both with the transport model above and with peer-reviewed findings linking some abduction-type reports to sleep paralysis / hypnopompic hallucination and to elevated memory-distortion vulnerability in some abductee-reporting groups. The resulting non-claim is important: phenomenology alone does not determine ontology. [ref-136]
+The geometric term compares clock readings under a specified synchronization and signal-transfer protocol. The other terms represent changes in memory encoding or retrieval and subsequent reconstruction. The decomposition assumes additivity and does not identify the terms from testimony alone.
+
+Normalize $t=t_\infty$ at infinity. Along the Eulerian flow, $d\tau=N\,dt$, so $\Lambda_t\approx N_0$ while the clock remains in the nearly uniform core. For a constant $N_0$ the predicted difference is approximately $(1-N_0)\Delta t_\infty$. The trial profile leaves $N_0$ free. Outer compactness alone cannot fix the interior lapse without a source model and matching conditions. Studies of sleep paralysis and memory distortion motivate alternative explanations but cannot assign a cause to an individual account. [ref-136]
 
 ---
 
@@ -1279,6 +1300,10 @@ List numbers equal src IDs except #53 = src-054 and #54 = src-053.
 59. [GOV] Lawrence Livermore National Laboratory. "Achieving Fusion Ignition." 2025.
 60. [PR] Clancy, S.A., McNally, R.J., Schacter, D.L., Lenzenweger, M.F. & Pitman, R.K. "Memory distortion in people reporting abduction by aliens." *Journal of Abnormal Psychology* 111, 455-461 (2002). DOI: 10.1037/0021-843X.111.3.455
 61. [PR] Cheyne, J.A., Rueffer, S.D. & Newby-Clark, I.R. "Hypnagogic and Hypnopompic Hallucinations during Sleep Paralysis: Neurological and Cultural Construction of the Night-Mare." *Consciousness and Cognition* 8, 319-337 (1999). DOI: 10.1006/ccog.1999.0404
+72. [PR] Deguchi, S. et al. "Microbial growth at hyperaccelerations up to 403,627 × g." *PNAS* 108, 7997–8002 (2011). [DOI](https://doi.org/10.1073/pnas.1018027108)
+73. [GOV] All-domain Anomaly Resolution Office. [Go Fast](https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf). Case Resolution, February 6, 2025, p. 1.
+74. [PRE] Barzegar, H., Buchert, T. & Vigneron, Q. "General formalism, classification, and demystification of the current warp-drive spacetimes." [arXiv:2602.16495v1](https://arxiv.org/abs/2602.16495v1) (2026), pp. 21, 27.
+75. [PR] Huang, L.-H. & Lee, D.A. "Equality in the Spacetime Positive Mass Theorem." *Communications in Mathematical Physics* 376, 2379–2407 (2020). [DOI](https://doi.org/10.1007/s00220-019-03619-w) · [Definition 2.8](https://arxiv.org/pdf/1706.03732#page=5)
 
 ---
 
@@ -1286,20 +1311,20 @@ List numbers equal src IDs except #53 = src-054 and #54 = src-053.
 
 This document was produced through a structured collaboration between the human authors and multiple AI systems, including **Claude** (Anthropic), **Codex**, and **GPT-5.4**. Claude Opus 4 and Claude Sonnet 4 primarily supported literature synthesis, structure, and translation; Codex and GPT-5.4 assisted repository optimization, validation, metadata consistency checks, and disclosure/reporting refinements. The AI contribution included:
 
-- **Literature synthesis**: Organizing and cross-referencing 71 bibliography sources across peer-reviewed articles, government documents, DIRDs, and books.
+- **Literature synthesis**: Organizing and cross-referencing 75 bibliography sources across peer-reviewed articles, government documents, DIRDs, and books.
 - **Equation typesetting**: Formatting mathematical expressions in both Markdown (GitHub-compatible) and LaTeX (REVTeX 4-2).
 - **Structural organization**: Establishing the nine-section architecture, bilingual parity (EN ↔ ZH-TW), and appendix structure.
 - **Data infrastructure**: Generating JSON Schema validation, per-section statistics files, timeline CSVs, and the source registry.
 - **Optimization and verification support**: Tightening validation workflows, synchronizing publication metadata, auditing live URLs, and refining AI disclosure sections.
 - **Translation**: Producing the Traditional Chinese (繁體中文) parallel text.
 
-**All scientific judgments, physical assessments, confidence ratings, and conclusions are solely those of the human authors.** The AI did not independently generate any physics claims; it served as a research assistant for organization, formatting, and cross-referencing.
+The authors retain responsibility for scientific judgments and conclusions. AI assistance included drafting, checking derivations, identifying counterexamples and implementing numerical and symbolic tests.
 
 ### Data Verification
 
-42 of the 45 quantitative records cited in this assessment are marked as source-cross-checked in repository metadata (provenance review, not independent empirical confirmation). Two model-dependent USS Nimitz acceleration estimates are retained as low-confidence analysis, and one withdrawn derived ratio (s03-004) is retained as an explicit "not defined" record. A complete audit is available in the [Data Verification Report](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/blob/master/docs/en/verification-report.md), which documents:
+The 44 active records include two entries for the same Nimitz scenario. The withdrawn ratio (s03-004) remains in the archive. The historical 42/45 flag counted source checks. Source support, evidence type and calculation status now have separate fields. None of these counts measures the fraction of UAP reports confirmed. See the [verification report](verification-report.md) for the following checks.
 
-- Source provenance and reliability tier for all 71 bibliography entries
+- Source provenance and reliability tier for all 75 bibliography entries
 - Cross-referencing of numerical values against peer-reviewed publications
 - URL verification status for all 34 tracked web sources
 - Verification markers ([VERIFIED], [THEORETICAL], [SPECULATIVE], [ASSESSED]) applied per ICD 203 analytic standards
@@ -1327,7 +1352,7 @@ We, the undersigned authors, certify that:
 
 **Authors:** Kris Lai, Andrei Tihoc \
 **ORCID (Kris Lai):** [0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826) \
-**Date:** March 2026 \
+**Original manuscript:** March 2026 \
 **DOI:** [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270)
 
 ---

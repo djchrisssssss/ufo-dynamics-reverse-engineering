@@ -32,7 +32,7 @@ UFO-dynamics-reverse-engineering/
 │       ├── energy-density-comparison.csv
 │       └── materials-gap-analysis.csv
 ├── references/
-│   ├── bibliography.json             # Master bibliography (71 sources)
+│   ├── bibliography.json             # Master bibliography (75 sources)
 │   ├── source-registry.json          # URL verification registry
 │   ├── note-map.json                 # ref-*/KJ-* note IDs → src-* + auxiliary IDs
 │   └── per-section/                  # Per-section reference lists
@@ -47,18 +47,24 @@ UFO-dynamics-reverse-engineering/
 │       └── s09-references.md
 ├── latex/
 │   ├── main.tex                      # REVTeX 4-2 formatted paper
-│   ├── references.bib                # BibTeX bibliography (71 entries)
-│   └── figures/                      # Placeholder for diagrams
+│   ├── references.bib                # BibTeX bibliography (75 entries)
+│   └── figures/                      # Shared quantitative figures
 ├── scripts/
+│   ├── science.py                    # Kinematics, Casimir and profile calculations
+│   ├── plot_models.py                # Reproduce the two shared figures
+│   ├── verify_symbolic.py            # SymPy identities and dimensions
+│   ├── validate_science.py           # Edition, data and metadata consistency
 │   └── validate_repository.py        # Repository validator
 ├── tests/
+│   ├── test_validate_science.py      # Numerical and manuscript mutation tests
 │   └── test_validate_repository.py   # Validator unit tests
 ├── assets/
 │   └── uap-public-release-still.jpg  # README banner image
 ├── .github/workflows/
 │   ├── validate.yml                  # Required CI: unit tests + offline validation + LaTeX build
 │   └── url-audit.yml                 # Weekly live URL audit
-├── requirements.txt                  # Pinned validator dependency (jsonschema)
+├── requirements-figures.txt          # Optional plotting dependencies
+├── requirements.txt                  # Validation and symbolic dependencies
 ├── transcription.md                  # Byte-identical mirror of docs/zh-TW/transcription.md
 ├── .zenodo.json                      # Zenodo deposit metadata
 ├── CLAUDE.md                         # This file
@@ -131,6 +137,8 @@ pdflatex main.tex
 ```bash
 python3 -m pip install -r requirements.txt
 python3 -m unittest discover -s tests
+python3 scripts/science.py
+python3 scripts/verify_symbolic.py
 python3 scripts/validate_repository.py
 python3 scripts/validate_repository.py --check-urls --enforce-url-status   # weekly url-audit.yml
 ```

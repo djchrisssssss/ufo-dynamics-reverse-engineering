@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "total_sources": 71,
-    "last_updated": "2026-11-07",
+    "total_sources": 75,
+    "last_updated": "2026-12-14",
     "categories": {
-      "peer_reviewed": 42,
-      "government": 9,
+      "peer_reviewed": 44,
+      "government": 10,
       "dird": 12,
       "book": 7,
-      "preprint": 1
+      "preprint": 2
     },
     "further_reading": ["src-012", "src-035", "src-052"],
     "further_reading_note": "Listed in the reference list as background but not mapped to any inline note: src-012 (LIGO) and src-052 (Kaku) are not discussed in the text; src-035 (ICD 203) is named in the estimative-language and verification-marker passages without an inline note."
@@ -874,6 +874,81 @@
       "sections_cited": ["s09"],
       "verified": true,
       "last_checked": "2026-11-07"
+    },
+    {
+      "id": "src-072",
+      "type": "peer_reviewed",
+      "title": "Microbial growth at hyperaccelerations up to 403,627 × g",
+      "authors": [
+        "Shigeru Deguchi",
+        "Hirokazu Shimoshige",
+        "Mikiko Tsudome",
+        "Sada-atsu Mukai",
+        "Robert W. Corkery",
+        "Susumu Ito",
+        "Koki Horikoshi"
+      ],
+      "date": "2011",
+      "url": "https://doi.org/10.1073/pnas.1018027108",
+      "doi": "10.1073/pnas.1018027108",
+      "sections_cited": [
+        "s02"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "src-073",
+      "type": "government",
+      "title": "Go Fast",
+      "authors": [
+        "All-domain Anomaly Resolution Office"
+      ],
+      "date": "2025",
+      "url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf",
+      "doi": null,
+      "sections_cited": [
+        "s02"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "src-074",
+      "type": "preprint",
+      "title": "General formalism, classification, and demystification of the current warp-drive spacetimes",
+      "authors": [
+        "Hamed Barzegar",
+        "Thomas Buchert",
+        "Quentin Vigneron"
+      ],
+      "date": "2026",
+      "url": "https://doi.org/10.48550/arXiv.2602.16495",
+      "doi": "10.48550/arXiv.2602.16495",
+      "sections_cited": [
+        "s03",
+        "s08",
+        "s09"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "src-075",
+      "type": "peer_reviewed",
+      "title": "Equality in the Spacetime Positive Mass Theorem",
+      "authors": [
+        "Lan-Hsuan Huang",
+        "Dan A. Lee"
+      ],
+      "date": "2020",
+      "url": "https://doi.org/10.1007/s00220-019-03619-w",
+      "doi": "10.1007/s00220-019-03619-w",
+      "sections_cited": [
+        "s09"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-14"
     }
   ]
 }

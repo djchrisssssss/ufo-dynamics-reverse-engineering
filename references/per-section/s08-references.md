@@ -9,7 +9,9 @@
 5. [iter] ITER — Magnetic confinement fusion pathway
 6. [cfs-sparc] CFS — HTS magnet breakthrough
 7. [src-040] Green, K. "Anomalous Acute and Subacute Field Effects on Human Biological Tissues." DIRD #26.
-8. [src-007] Fell & Heisenberg 2021 / [src-062] Fuchs et al. 2024 — Superluminal positive-energy claim versus constant-velocity subluminal positive-energy shell
+8. [src-007] Fell & Heisenberg 2021 / [src-062] Fuchs et al. 2024 — Superluminal positive-energy claim and a proposed constant-velocity shell, subject to the critique below
+
+9. [src-074] Barzegar, H., Buchert, T. & Vigneron, Q. "General formalism, classification, and demystification of the current warp-drive spacetimes." [arXiv:2602.16495v1](https://arxiv.org/abs/2602.16495v1) (2026), pp. 21, 27.
 
 ## Key Unknowns
 

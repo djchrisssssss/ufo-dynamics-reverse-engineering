@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: dataset
 title: "Reverse Engineering the Dynamics of UFO: A Physics-Based Assessment of Unidentified Aerial Phenomena"
-message: "If you reference this work, please cite it using the metadata from this file."
+message: "Unreleased working manuscript. Cite the exact Git commit alongside the series DOI."
 authors:
   - family-names: "Lai"
     given-names: "Kris"
@@ -12,8 +12,6 @@ authors:
     given-names: "Andrei"
     email: "a@aomilabs.com"
     affiliation: "Aomi Labs"
-date-released: "2026-06-13"
-version: "1.2.7"
 license: CC-BY-4.0
 doi: "10.5281/zenodo.19138270"
 identifiers:

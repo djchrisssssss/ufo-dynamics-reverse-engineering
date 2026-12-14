@@ -1,0 +1,91 @@
+"""Independent numerical expectations and regressions against the checked-in editions."""
+import shutil
+import tempfile
+import unittest
+from pathlib import Path
+
+from scripts import science as model
+from scripts.validate_science import EDITIONS, check_edition, check_metadata, check_records
+
+ROOT = Path(__file__).resolve().parents[1]
+ROWS = {"0.78": 5719, "1.0": 3479, "1.5": 1546, "2.0": 870}
+
+
+class ModelTests(unittest.TestCase):
+    def test_leg_acceleration(self):
+        self.assertEqual({str(t): round(model.leg_g(t)) for t in model.TIMES}, ROWS)
+        self.assertAlmostEqual(model.leg_g(1), 4 * model.leg_g(2))
+        self.assertAlmostEqual(model.leg_g(2, model.G0), 1)
+
+    def test_density_mode_converges_away_from_central_substitution(self):
+        for n in (128, 512):
+            self.assertAlmostEqual(model.mode_g(n), 5383.5, delta=0.05)
+
+    def test_ideal_plate_density_and_scaling(self):
+        self.assertAlmostEqual(model.casimir(), -4.33375257, places=8)
+        self.assertAlmostEqual(model.casimir(200e-9), model.casimir() / 16)
+
+    def test_profile_and_spherical_density(self):
+        for sigma in (1, 6):
+            self.assertAlmostEqual(model.profile(0, sigma), 1)
+            self.assertAlmostEqual(model.profile(-0.8, sigma), model.profile(0.8, sigma))
+            self.assertAlmostEqual(model.wall_factor(0, 0, 0, sigma), 0)
+            self.assertAlmostEqual(model.wall_factor(1, 0, 0, sigma), 0)
+            # Estimate the derivative independently of the analytic wall calculation.
+            h = 1e-5
+            slope = (model.profile(1+h, sigma) - model.profile(1-h, sigma)) / (2*h)
+            self.assertAlmostEqual(model.wall_factor(0, 0, 1, sigma), -slope**2, places=6)
+            self.assertAlmostEqual(model.wall_factor(0.6, 0.8, 0, sigma),
+                                   -0.64 * slope**2, places=6)
+
+    def test_invalid_parameters(self):
+        for fn, args in [(model.leg_g, (0,)), (model.leg_g, (1, -1)), (model.mode_g, (0,)),
+                         (model.casimir, (0,)), (model.profile, (1, -1)),
+                         (model.wall_factor, (0, 0, 0, 0))]:
+            with self.subTest(fn=fn), self.assertRaises(ValueError):
+                fn(*args)
+
+
+class ManuscriptTests(unittest.TestCase):
+    def assert_rejected(self, rel, old, new, expected):
+        raw = (ROOT / rel).read_text()
+        self.assertIn(old, raw)
+        errors = []
+        check_edition(rel, raw.replace(old, new, 1), ROWS, 5380, errors)
+        self.assertTrue(any(expected in error for error in errors), errors)
+
+    def test_tenfold_error_in_any_acceleration_table(self):
+        for rel in EDITIONS:
+            comma = "{,}" if rel.endswith(".tex") else ","
+            with self.subTest(edition=rel):
+                self.assert_rejected(rel, f"5{comma}719", f"57{comma}190", "leg acceleration")
+
+    def test_sign_unit_and_uncertainty_drift(self):
+        en, zh, tex = EDITIONS
+        self.assert_rejected(en, "5,370 (+1,430/−820)", "5,370 (+1,430/+820)", "uncertainty")
+        self.assert_rejected(zh, "−4.33 J/m³", "−4.33 J/m²", "Casimir")
+        self.assert_rejected(tex, r"\rho_E = -\frac", r"\rho_E = \frac", "density and axis")
+        self.assert_rejected(en, "3.37 × 10¹⁴ J/kg", "3.37 × 10¹⁴ J/g", "specific energy")
+
+    def test_tenfold_error_in_json_density(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            dest = root / "data/statistics"
+            shutil.copytree(ROOT / "data/statistics", dest)
+            file = dest / "s03-propulsion-stats.json"
+            original = file.read_text()
+            file.write_text(original.replace('"value": -4.33375257', '"value": -43.3375257'))
+            errors = []
+            check_records(root, ROWS, errors)
+            self.assertTrue(any("s03-002" in error for error in errors), errors)
+
+    def test_author_email_drift(self):
+        texts = {rel: (ROOT / rel).read_text() for rel in (*EDITIONS, "README.md")}
+        texts["latex/main.tex"] = texts["latex/main.tex"].replace("a@aomilabs.com", "typo@example.org")
+        errors = []
+        check_metadata(ROOT, texts, errors)
+        self.assertTrue(any("latex/main.tex missing author detail" in e for e in errors), errors)
+
+
+if __name__ == "__main__":
+    unittest.main()

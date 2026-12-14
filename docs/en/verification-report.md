@@ -1,7 +1,7 @@
 # Data Provenance and Consistency Report
 
 **DOI:** [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270)
-**Report Date:** 2026-11-07
+**Report Date:** 2026-12-14
 **Auditor:** Automated consistency checks + source-critical manual review
 
 ---
@@ -14,10 +14,12 @@ This report documents data provenance, source quality, reproducibility checks, a
 
 | Metric | Value |
 |--------|-------|
-| Total bibliography sources | 71 |
-| Total quantitative data points | 45 |
-| Sections with statistics | 4 (s02, s03, s04, s06) |
-| Records marked source-cross-checked in metadata | 42/45 (93.3%) |
+| Total bibliography sources | 75 |
+| Statistical records | 45 |
+| Active / withdrawn | 44 / 1 |
+| Active records with a source check on file | 44/44 |
+| Recomputed values or tables in this revision | 2 |
+| Historical audit flags (2026-11-07) | 42/45 |
 | Tracked URLs in source registry | 34 |
 | Reachable (HTTP 2xx/3xx with content) during 2026-11-07 automated spot check | 19/34 |
 | Restricted or missing (HTTP 401/403/404/410 or empty 202) during 2026-11-07 automated spot check | 15/34 |
@@ -28,11 +30,11 @@ This report documents data provenance, source quality, reproducibility checks, a
 
 | Source Type | Count | Percentage | Appropriate Evidentiary Use |
 |-------------|-------|-----------|-----------------------------|
-| Peer-reviewed articles | 42 | 59.2% | Strongest category for claims within the paper's tested scope |
-| Government documents | 9 | 12.7% | Primary for institutional facts and official findings; not automatic validation of physics claims |
-| Defense Intelligence Reference Documents | 12 | 16.9% | Commissioned technical analyses; not treated as peer review |
-| Books / Monographs | 7 | 9.9% | Secondary or academic synthesis, assessed title by title |
-| Preprints | 1 | 1.4% | Not peer-reviewed; used only with an explicit caveat |
+| Peer-reviewed articles | 44 | 58.7% | Strongest category for claims within the paper's tested scope |
+| Government documents | 10 | 13.3% | Primary for institutional facts and official findings; not automatic validation of physics claims |
+| Defense Intelligence Reference Documents | 12 | 16.0% | Commissioned technical analyses; not treated as peer review |
+| Books / Monographs | 7 | 9.3% | Secondary or academic synthesis, assessed title by title |
+| Preprints | 2 | 2.7% | Not peer-reviewed; used only with an explicit caveat |
 
 ---
 
@@ -42,77 +44,57 @@ This report documents data provenance, source quality, reproducibility checks, a
 
 Each record identifies a citable source. Provenance category and claim support are evaluated separately: an official document is authoritative for what an agency reported, while a peer-reviewed experiment supports only the system and regime it actually tested.
 
-### Layer 2 — Claim and Calculation Review
+### Layer 2 — What each field establishes
 
-1. **Source located** — Bibliographic identity and stable identifier checked.
-2. **Claim supported** — Source inspected for the proposition attributed to it.
-3. **Calculation reproduced** — Formula, inputs, units, and arithmetic recomputed where the repository derives a value.
-4. **Status classified** — Empirical measurement, theoretical/model-dependent result, or speculative extrapolation recorded distinctly.
+- `source_cross_checked` records a documented source check. The prior audit flagged 42 records. Checking the Knuth et al. citation for the two Nimitz entries brings the active count to 44. The retired `verified` field preserves the November flags only.
+- `source_support` records how well the source supports the specific claim in this review. A historical check alone leaves the result `not_assessed`.
+- `calculation_status` tracks direct recalculation of the value or table in this revision. The two entries marked `recomputed` are the Nimitz time sensitivity table and the ideal-plate Casimir energy density. `not_checked` leaves other calculations open, including those discussed in historical notes.
+- `verification_status` records the authors' evidence classification, separate from confidence. `withdrawn` excludes a record from active totals and retains the reason in `verification_note`.
 
-The current `verified` Boolean means that a record received the repository's source cross-check; it does **not** mean independent empirical confirmation. This audit reproduced the Section 3 arithmetic and corrected the Casimir benchmark and Pfenning–Ford interpretation.
+| Supported | Partial | Unsupported | Not assessed |
+|-----------|---------|-------------|--------------|
+| 1 | 1 | 0 | 42 |
 
-### Layer 3 — JSON Schema and Cross-File Enforcement
+[Knuth et al., Figure 3B](https://www.mdpi.com/1099-4300/21/10/939) supports the reported model mode in `s02-001`. It supplies the inputs for `s02-013`, whose alternative times are the authors’ sensitivity scenarios. Both entries refer to the same reported descent. Neither provides an independent radar measurement.
 
-All statistics files validated against `data/schemas/statistics-schema.json`:
-- ID pattern: `^(s0[1-9]|sA[1-4])-[0-9]{3}$`
-- Required fields: `id`, `metric`, `value`, `unit`, `date`, `source`, `confidence`, `verification_status`, `verified`, `verification_note`
-- Confidence levels: `high`, `moderate`, `low`
-- Verification status: `verified`, `theoretical`, `speculative`
-- ISO dates and structured-source URIs are format-checked under JSON Schema Draft 2020-12
-- Statistic IDs must be unique across files and match both the declared section and filename
-- English and Traditional Chinese note inventories must each be complete and occurrence-matched
+### Layer 3 — Schema and cross-file checks
+
+The [statistics schema](../../data/schemas/statistics-schema.json) allows an ISO calendar date, a year, or null for undated entries. Structured source links and access dates are format checked. The validator checks unique identifiers, agreement with section and filename, source and withdrawal status, both languages’ note inventories, and the tables in this report. Offline checks cannot establish whether a source actually supports a claim.
 
 ---
 
 ## 4. Per-Section Verification Summary
 
-### Section 2: Observable Characteristics (13 data points)
+The confidence table includes historical records. The high confidence for `s03-004` applies to the decision to withdraw the ratio.
 
-| Confidence | Count |
-|-----------|-------|
-| High | 8 |
-| Moderate | 3 |
-| Low | 2 |
+| Section | Records | High | Moderate | Low |
+|---------|---------|------|----------|-----|
+| s02 | 13 | 8 | 3 | 2 |
+| s03 | 4 | 2 | 2 | 0 |
+| s04 | 16 | 13 | 2 | 1 |
+| s06 | 12 | 11 | 1 | 0 |
 
-Key verification notes:
+### Section 2: Observable Characteristics
+
 - USS Nimitz modal 5,370 g figure retained as a low-confidence scenario estimate derived from witness-reported inputs and a symmetric acceleration/deceleration model, not an official DoD measurement
 - MICROSCOPE EP precision (10⁻¹⁵) verified via PRL publication (Touboul et al. 2022)
 - Shuttle reentry temperature from NASA thermal protection system data
 
-### Section 3: Propulsion Mechanisms (4 data points)
+### Section 3: Propulsion Mechanisms
 
-| Confidence | Count |
-|-----------|-------|
-| High | 2 |
-| Moderate | 2 |
-| Low | 0 |
-
-Key verification notes:
 - Pfenning & Ford (1997) wall bound (~1.6 × 10⁻³³ m for v_b ~ c) is model-dependent; their 100 m example scales linearly with v_b
 - The former 10⁶⁸ Casimir-to-warp ratio is withdrawn; s03-004 is retained as "not defined"
 
-### Section 4: Energy Sources (16 data points)
+### Section 4: Energy Sources
 
-| Confidence | Count |
-|-----------|-------|
-| High | 14 |
-| Moderate | 1 |
-| Low | 1 |
-
-Key verification notes:
+- The discrepancy factor in `s04-016` depends on the cutoff convention. Its classification is theoretical with moderate confidence.
 - NIF record data come from LLNL's official ignition page: the April 7, 2025 shot remains the 8.6 MJ / target-gain 4.13 record; LLNL reported 11 ignition shots through June 20, 2026. Target gain is not wall-plug gain.
 - Energy densities from standard nuclear physics data tables (NNDC/BNL)
 - Vacuum energy density is theoretical (QFT calculation with Planck-scale cutoff)
 
-### Section 6: Advanced Materials (12 data points)
+### Section 6: Advanced Materials
 
-| Confidence | Count |
-|-----------|-------|
-| High | 12 |
-| Moderate | 0 |
-| Low | 0 |
-
-Key verification notes:
+- The ideal strength estimate E/10 is a theoretical scale, with moderate confidence. It does not specify a measured breaking stress.
 - CNT ~80 GPa from Bai et al. (2018) in Nature Nanotechnology, for centimetre-long bundles on a wall-area basis (≈43 GPa engineering strength)
 - Individual structure-defined SWCNTs: 25–66 GPa (Takakura et al. 2019); the former "up to 85%" defect-reduction figure does not appear in that paper and was removed
 - Graphene 130 GPa from Lee et al. (2008) in Science
@@ -122,7 +104,7 @@ Key verification notes:
 
 ## 5. Government Document Verification
 
-| Document | Publisher | URL Status | Access Verified |
+| Document | Publisher | URL Status | HTTP check date |
 |----------|----------|------------|----------------|
 | ODNI Preliminary Assessment (2021) | ODNI | HTTP 403 (bot-restricted) | 2026-11-07 |
 | ODNI 2022 Annual Report | ODNI | HTTP 403 (bot-restricted) | 2026-11-07 |
@@ -165,7 +147,7 @@ Verification status markers:
 
 1. **Automated HTTP checks are observational** — Valid official or DOI endpoints may return HTTP 403, 429, or transient errors to scripts. Required CI validates persisted registry data offline; live checks run separately.
 2. **DIRD content verification** — Individual DIRD technical claims are not independently validated; DIRDs are commissioned analyses rather than peer-reviewed evidence.
-3. **Metadata status is not empirical replication** — The 42/45 count records repository source checks. It must not be read as 42 independently reproduced experiments or validated physical claims.
+3. **Metadata status is not empirical replication** — The historical denominator includes the withdrawn ratio. Current source-check coverage also provides no empirical confirmation.
 4. **NIF data currency** — Fusion progress changes rapidly. The stated record was checked against LLNL information available on 2026-08-02.
 5. **USS Nimitz acceleration** — Detailed radar tracks are not public; the quoted acceleration is a model result from reported inputs, not a calibrated measurement.
 6. **Subscription sources** — Some DOI-linked papers require journal subscriptions for full access.
@@ -173,4 +155,4 @@ Verification status markers:
 
 ---
 
-*Last updated: 2026-11-07*
+*Last updated: 2026-12-14*

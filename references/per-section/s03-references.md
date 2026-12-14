@@ -43,6 +43,8 @@
 22. [src-068] Olum, K.D. "Superluminal travel requires negative energies." *PRL* 81, 3567 (1998).
    - DOI: https://doi.org/10.1103/PhysRevLett.81.3567
 
+23. [src-074] Barzegar, H., Buchert, T. & Vigneron, Q. "General formalism, classification, and demystification of the current warp-drive spacetimes." [arXiv:2602.16495v1](https://arxiv.org/abs/2602.16495v1) (2026), pp. 21, 27.
+
 ## Data Points Referenced
 
 | ID | Metric | Value | Source |

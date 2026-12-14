@@ -6,7 +6,7 @@
 
 *— A Physics-Based Assessment of Unidentified Aerial Phenomena*
 
-![Public-release UAP footage still for UFO Dynamics Reverse Engineering](https://raw.githubusercontent.com/djchrisssssss/ufo-dynamics-reverse-engineering/master/assets/uap-public-release-still.jpg)
+![Public-release UAP footage still for UFO Dynamics Reverse Engineering](assets/uap-public-release-still.jpg)
 
 *Banner image: publicly released UAP footage still used here as contextual illustration.*
 
@@ -27,15 +27,28 @@
 
 ---
 
+## Reading guide / 閱讀指引
+
+**Working revision · 2026-12-14 · unreleased.** The DOI above identifies the series. For this draft, cite the Git commit. The [archived v1.1.1](https://doi.org/10.5281/zenodo.19139870) predates these revisions.
+
+**2026-12-14 工作稿，尚未發行。** 頁首 DOI 指向系列。引用本稿時請註明 Git 提交版本。[封存的 v1.1.1](https://doi.org/10.5281/zenodo.19139870) 早於本次修訂。
+
+| Question / 問題 | Where to start / 從這裡讀 |
+|---|---|
+| What can the observations establish? / 觀測能支持哪些結論？ | §2.2 · Nimitz, Gimbal, GoFast |
+| What would count against a model? / 怎樣的結果能排除模型？ | Appendix E / 附錄 E |
+| What is original and still exploratory? / 哪些是待驗證的原創假說？ | §§9.7–9.10 · Field-shell extension / 分層殼層模型 |
+| How are the numbers checked? / 如何重算數字？ | [Validation / 驗證](#validation) |
+
 ## Documents / 文件
 
 | Document | Language | Description |
 |----------|----------|-------------|
-| [`docs/en/full-text.md`](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/blob/master/docs/en/full-text.md) | English | Full assessment in Markdown |
-| [`docs/zh-TW/full-text.md`](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/blob/master/docs/zh-TW/full-text.md) | 繁體中文 | 完整評估報告 |
-| [`docs/en/verification-report.md`](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/blob/master/docs/en/verification-report.md) | English | Data verification report |
-| [`docs/zh-TW/verification-report.md`](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/blob/master/docs/zh-TW/verification-report.md) | 繁體中文 | 資料驗證報告 |
-| [`latex/main.tex`](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/blob/master/latex/main.tex) | English | REVTeX 4-2 academic paper |
+| [`docs/en/full-text.md`](docs/en/full-text.md) | English | Full assessment in Markdown |
+| [`docs/zh-TW/full-text.md`](docs/zh-TW/full-text.md) | 繁體中文 | 完整評估報告 |
+| [`docs/en/verification-report.md`](docs/en/verification-report.md) | English | Data verification report |
+| [`docs/zh-TW/verification-report.md`](docs/zh-TW/verification-report.md) | 繁體中文 | 資料驗證報告 |
+| [`latex/main.tex`](latex/main.tex) | English | REVTeX 4-2 academic paper |
 
 ---
 
@@ -86,7 +99,7 @@ Claims such as instantaneous acceleration, transmedium travel, and absence of so
 | `data/statistics/` | Per-section quantitative data (45 data points) | 各節定量資料 |
 | `data/timelines/` | UAP investigation history; DIRD catalog (CSV) | 調查歷程時間軸 |
 | `data/comparisons/` | Energy density; materials gap analysis (CSV) | 能量密度與材料差距比較 |
-| `references/bibliography.json` | Master bibliography (71 sources) | 主參考書目 |
+| `references/bibliography.json` | Master bibliography (75 sources) | 主參考書目 |
 | `references/source-registry.json` | URL verification registry (34 URLs) | URL 驗證登錄 |
 | `references/note-map.json` | Canonical note-to-source map (`ref-*` / `KJ-*` -> `src-*` + auxiliary IDs) | canonical 註記與來源對照表 |
 | `references/per-section/` | Per-section reference documentation | 各節參考文獻 |
@@ -101,41 +114,41 @@ To trace a citation back to the original source:
 
 若要從正文追到原始來源，請依照以下路徑：
 
-1. Start from the canonical reading version: [`docs/en/full-text.md`](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/blob/master/docs/en/full-text.md) or [`docs/zh-TW/full-text.md`](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/blob/master/docs/zh-TW/full-text.md).
-2. Open [`references/note-map.json`](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/blob/master/references/note-map.json) to map the note ID directly to one or more `src-*` entries and any auxiliary source IDs.
+1. Start from the canonical reading version: [`docs/en/full-text.md`](docs/en/full-text.md) or [`docs/zh-TW/full-text.md`](docs/zh-TW/full-text.md).
+2. Open [`references/note-map.json`](references/note-map.json) to map the note ID directly to one or more `src-*` entries and any auxiliary source IDs.
 3. Identify the section where the note appears, then open the matching file under `references/per-section/` such as `s03-references.md`.
 4. Use that per-section file to read the corresponding `[src-xxx]` source entry in human-readable form.
-5. If you need the underlying citation record, check [`latex/main.tex`](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/blob/master/latex/main.tex) for the original `\cite{...}` key and [`latex/references.bib`](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/blob/master/latex/references.bib) for the full BibTeX entry.
+5. If you need the underlying citation record, check [`latex/main.tex`](latex/main.tex) for the original `\cite{...}` key and [`latex/references.bib`](latex/references.bib) for the full BibTeX entry.
 
-1. 從 canonical 閱讀版本開始：[`docs/en/full-text.md`](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/blob/master/docs/en/full-text.md) 或 [`docs/zh-TW/full-text.md`](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/blob/master/docs/zh-TW/full-text.md)。
-2. 先打開 [`references/note-map.json`](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/blob/master/references/note-map.json)，把註記 ID 直接對到一個或多個 `src-*` 以及必要的輔助來源 ID。
+1. 從 canonical 閱讀版本開始：[`docs/en/full-text.md`](docs/en/full-text.md) 或 [`docs/zh-TW/full-text.md`](docs/zh-TW/full-text.md)。
+2. 先打開 [`references/note-map.json`](references/note-map.json)，把註記 ID 直接對到一個或多個 `src-*` 以及必要的輔助來源 ID。
 3. 再判斷該註記出現在第幾節，打開 `references/per-section/` 下對應的檔案，例如 `s03-references.md`。
 4. 在該節 reference 檔中閱讀對應的 `[src-xxx]` 來源條目。
-5. 如果需要更底層的引用資訊，再到 [`latex/main.tex`](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/blob/master/latex/main.tex) 看原始 `\cite{...}` key，並到 [`latex/references.bib`](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/blob/master/latex/references.bib) 看完整 BibTeX。
+5. 如果需要更底層的引用資訊，再到 [`latex/main.tex`](latex/main.tex) 看原始 `\cite{...}` key，並到 [`latex/references.bib`](latex/references.bib) 看完整 BibTeX。
 
 Example:
 
 範例：
 
 - `[ref-058]` appears in Section 3.4 on the Casimir effect.
-- Its section reference file is [`references/per-section/s03-references.md`](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/blob/master/references/per-section/s03-references.md).
+- Its section reference file is [`references/per-section/s03-references.md`](references/per-section/s03-references.md).
 - In that file, the relevant source is `[src-014] Casimir, H.B.G. (1948)`.
-- The original LaTeX citation key is `Casimir1948`, and the full entry appears in [`latex/references.bib`](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/blob/master/latex/references.bib).
+- The original LaTeX citation key is `Casimir1948`, and the full entry appears in [`latex/references.bib`](latex/references.bib).
 
 - `[ref-058]` 出現在第 3.4 節的卡西米爾效應段落。
-- 它對應的分節 reference 檔是 [`references/per-section/s03-references.md`](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/blob/master/references/per-section/s03-references.md)。
+- 它對應的分節 reference 檔是 [`references/per-section/s03-references.md`](references/per-section/s03-references.md)。
 - 在該檔案中，可找到相關來源為 `[src-014] Casimir, H.B.G. (1948)`。
-- 其原始 LaTeX citation key 是 `Casimir1948`，完整條目則位於 [`latex/references.bib`](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/blob/master/latex/references.bib)。
+- 其原始 LaTeX citation key 是 `Casimir1948`，完整條目則位於 [`latex/references.bib`](latex/references.bib)。
 
 ### Source Breakdown / 來源分布
 
 | Type / 類型 | Count | % |
 |-------------|-------|---|
-| Peer-reviewed / 同儕審查 | 42 | 59.2% |
-| Government / 政府文件 | 9 | 12.7% |
-| DIRD / 國防情報參考文件 | 12 | 16.9% |
-| Books / 學術專書 | 7 | 9.9% |
-| Preprints / 預印本 | 1 | 1.4% |
+| Peer-reviewed / 同儕審查 | 44 | 58.7% |
+| Government / 政府文件 | 10 | 13.3% |
+| DIRD / 國防情報參考文件 | 12 | 16.0% |
+| Books / 學術專書 | 7 | 9.3% |
+| Preprints / 預印本 | 2 | 2.7% |
 
 ### Key Government Sources / 主要政府來源
 
@@ -163,18 +176,40 @@ Compiled PDFs are published through the GitHub Actions `ufo-dynamics-paper` arti
 
 ---
 
+<a id="validation"></a>
+
 ## Validation / 驗證
 
 ```bash
 python3 -m pip install -r requirements.txt
 python3 -m unittest discover -s tests
+python3 scripts/science.py
+python3 scripts/verify_symbolic.py
 python3 scripts/validate_repository.py
 python3 scripts/validate_repository.py --check-urls --enforce-url-status   # weekly url-audit.yml
 ```
 
-The validation script checks bibliography counts, source-registry metadata, statistics-schema compliance, note-map and bilingual note parity, and BibTeX/bibliography agreement. The required CI job (`validate.yml`) runs the unit tests and the offline checks only; live HTTP spot checks run separately in the weekly `url-audit.yml` workflow.
+Run from the repository root with Python 3.11. CI runs unit tests, offline checks, symbolic identities and a LaTeX build. The weekly URL audit is separate. The checks target the named quantities below. They cannot establish the reported trajectory, a physical source for the metric, or agreement with every external reference.
 
-驗證腳本會檢查書目計數、來源註冊 metadata、統計資料 schema 相容性、註記對照表與雙語註記一致性，以及 BibTeX 與書目之一致性。必要的 CI 工作（`validate.yml`）只執行單元測試與離線檢查；即時 HTTP 抽查另由每週執行的 `url-audit.yml` 工作流程負責。
+在專案根目錄以 Python 3.11 執行。CI 執行單元測試、離線核對、符號驗算與 LaTeX 編譯。網站可用性另由每週工作流程抽查。自動檢查涵蓋下表列出的量，無法證明通報軌跡、度規來源或每筆引文的物理主張。
+
+| Scope / 範圍 | Check / 驗證 |
+|---|---|
+| §2.2 | Symmetric descent, Gaussian mode and timing sensitivity / 對稱加減速、常態輸入眾數與時間敏感度 |
+| §§3.4, 7.2 | Ideal plate density and mass–energy conversion / 理想平行板能量密度與質能換算 |
+| §§9.3, 9.8–9.9 | Axis, centre, asymptotic surface term and SI dimensions / 運動軸、中心、遠場表面項與量綱 |
+| Editions / 各版 | Selected values and equations across Markdown, JSON and LaTeX, plus citations and author metadata / 關鍵數值、公式、引文和作者資料 |
+
+Both Markdown editions and LaTeX share the same figures. To regenerate them, install the optional plotting dependencies and run the commands below.
+
+中英文與 LaTeX 共用同一組圖。重畫時才需要安裝繪圖套件。
+
+    python3 -m pip install -r requirements-figures.txt
+    python3 scripts/plot_models.py
+
+Before release, reconcile the tag, citation metadata, release date and PDF, attach the built PDF to the release, then verify the version-specific DOI separately from the concept DOI. The CI preview expires after 30 days.
+
+正式發行前請對齊標籤、引用資料、發行日期與 PDF，將 PDF 附於正式版本，再分開核對版本 DOI 與系列 DOI。CI 預覽檔只保留 30 天。
 
 ---
 
@@ -196,19 +231,20 @@ UFO-dynamics-reverse-engineering/
 │   ├── timelines/                   # Historical events (2 CSVs)
 │   └── comparisons/                 # Cross-domain analysis (2 CSVs)
 ├── references/
-│   ├── bibliography.json            # 71 sources
+│   ├── bibliography.json            # 75 sources
 │   ├── source-registry.json         # URL verification
 │   ├── note-map.json                # ref-*/KJ-* → src-* + auxiliary IDs
 │   └── per-section/                 # 9 reference files
 ├── latex/
 │   ├── main.tex                     # REVTeX 4-2 paper
-│   ├── references.bib               # 71 BibTeX entries
+│   ├── references.bib               # 75 BibTeX entries
 │   └── figures/
-├── scripts/validate_repository.py   # Repository validator
-├── tests/test_validate_repository.py
+├── scripts/                          # Validation, calculations, figures
+├── tests/                           # Repository and scientific regression tests
 ├── assets/                          # README banner image
 ├── .github/workflows/               # validate.yml (required), url-audit.yml (weekly)
 ├── requirements.txt
+├── requirements-figures.txt          # Optional dependencies for plotting
 ├── transcription.md                 # Mirror of docs/zh-TW/transcription.md
 ├── .zenodo.json
 ├── CLAUDE.md
@@ -228,7 +264,7 @@ This project was produced through a structured collaboration between the human a
 
 | Contribution / 貢獻 | Description / 說明 |
 |---------------------|--------------------|
-| Literature synthesis / 文獻綜整 | Cross-referencing 71 sources / 交叉比對 71 筆來源 |
+| Literature synthesis / 文獻綜整 | Cross-referencing 75 sources / 交叉比對 75 筆來源 |
 | Equation typesetting / 公式排版 | Markdown + LaTeX (REVTeX 4-2) formatting / 格式化 |
 | Structural organization / 結構組織 | 9-section architecture, bilingual parity / 九章節架構、雙語對照 |
 | Data infrastructure / 資料基礎設施 | JSON Schema, statistics, timelines, source registry / 驗證架構 |
@@ -239,9 +275,9 @@ This project was produced through a structured collaboration between the human a
 
 **所有科學判斷、評估及結論均為人類作者之獨立意見。**
 
-42 of 45 quantitative records are marked as source-cross-checked in repository metadata; this is provenance review, not independent empirical confirmation. The other three are two model-dependent USS Nimitz acceleration estimates retained as low-confidence analysis and one withdrawn derived ratio (s03-004) kept as an explicit "not defined" record. See the [verification reports](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/blob/master/docs/en/verification-report.md) for the current audit details.
+The 44 active records include two entries for the same Nimitz scenario. The withdrawn ratio (s03-004) remains in the archive. The historical 42/45 flag counted source checks. Source support, evidence type and calculation status now have separate fields. None of these counts measures the fraction of UAP reports confirmed. [Verification report](docs/en/verification-report.md)
 
-45 筆定量紀錄中，有 42 筆在 repo metadata 中標記為已完成來源交叉檢查（屬來源出處審查，非獨立實證確認）；其餘 3 筆為 2 筆以低信心分析保留之模型相依 USS Nimitz 加速度估計值，以及 1 筆已撤回、以「未定義」形式保留之衍生比值（s03-004）。完整審核詳見[驗證報告](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/blob/master/docs/zh-TW/verification-report.md)。
+44 筆現役紀錄中，兩筆來自同一個尼米茲號情境。已撤回的比值（s03-004）另行保留。舊版 42/45 統計來源核對標記。新版分別記錄來源支持程度、證據類型及計算重現狀態，這些計數無法用來估算 UAP 通報的實證確認率。[資料驗證報告](docs/zh-TW/verification-report.md)
 
 ---
 
@@ -249,7 +285,7 @@ This project was produced through a structured collaboration between the human a
 
 ### APA
 
-Lai, K., & Tihoc, A. (2026). *Reverse Engineering the Dynamics of UFO: A Physics-Based Assessment of Unidentified Aerial Phenomena* (Version 1.2.7). DOI: [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270).
+Lai, K., & Tihoc, A. (2026). *Reverse Engineering the Dynamics of UFO: A Physics-Based Assessment of Unidentified Aerial Phenomena* (Working revision, 14 December 2026). Series DOI [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270).
 
 ### BibTeX
 
@@ -258,14 +294,13 @@ Lai, K., & Tihoc, A. (2026). *Reverse Engineering the Dynamics of UFO: A Physics
   title     = {Reverse Engineering the Dynamics of UFO: A Physics-Based Assessment of Unidentified Aerial Phenomena},
   author    = {Lai, Kris and Tihoc, Andrei},
   year      = {2026},
-  version   = {1.2.7},
-  note      = {UNCLASSIFIED --- Open Source Analysis},
+  note      = {Working revision, 14 December 2026. Cite the exact Git commit alongside the series DOI},
   doi       = {10.5281/zenodo.19138270},
   url       = {https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering}
 }
 ```
 
-See also: [CITATION.cff](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/blob/master/CITATION.cff)
+See also: [CITATION.cff](CITATION.cff)
 
 ---
 
