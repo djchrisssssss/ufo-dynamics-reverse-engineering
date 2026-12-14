@@ -72,25 +72,25 @@
     },
     {
       "id": "s06-004",
-      "metric": "Carbon nanotube specific strength",
-      "value": 48000,
+      "metric": "Illustrative outer-wall specific strength at an assumed wall density",
+      "value": 29000,
       "unit": "kN·m/kg",
       "date": null,
       "source": {
-        "name": "Derived: 63 GPa (Yu et al., Science 287, 637, 2000) ÷ ~1,300 kg/m³; convention-dependent",
-        "url": "https://doi.org/10.1126/science.287.5453.637",
+        "name": "Yu et al. (2000), Science 287, pp. 638–639, Table 1 and text on the outermost shell",
+        "url": "https://utw10193.utweb.utexas.edu/Archive/RuoffsPDFs/85.pdf#page=2",
         "doi": "10.1126/science.287.5453.637",
-        "accessed": "2026-11-07"
+        "accessed": "2026-12-14"
       },
-      "context": "Of order 10^4 kN·m/kg and convention-dependent: ~48,000 kN·m/kg for 63 GPa at a bulk density of ~1,300 kg/m³, or ~36,000 kN·m/kg for 80 GPa on a wall cross-section of graphitic density (~2,200 kg/m³); roughly 200–300× high-carbon steel (~154 kN·m/kg).",
+      "context": "The high end of the measured outer-wall range (63 GPa) divided by an assumed wall density of 2200 kg/m³ gives about 29,000 kN·m/kg. This example does not estimate the strength per unit mass of a whole tube or fibre.",
       "confidence": "high",
-      "verification_status": "verified",
+      "verification_status": "assessed",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
-      "calculation_status": "not_checked",
+      "source_support": "partial",
+      "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Calculated from a measured tensile strength and an assumed density; the result depends on the strength cross-section and density convention."
+      "verification_note": "Yu et al. report outermost-layer stresses. The wall density is an illustrative assumption. The former estimate paired this stress with a bulk density and has been removed."
     },
     {
       "id": "s06-005",
@@ -138,25 +138,25 @@
     },
     {
       "id": "s06-007",
-      "metric": "Ideal (theoretical) strength of a defect-free crystal (order-of-magnitude estimate)",
+      "metric": "Theoretical tensile-strength scale for crystals",
       "value": "~E/10",
       "unit": "relationship to Young's modulus",
       "date": null,
       "source": {
-        "name": "Orowan, E. Fracture and strength of solids. Rep. Prog. Phys. 12, 185 (1949) — ideal cohesive strength ~E/10; cf. Frenkel, Z. Phys. 37, 572 (1926) for ideal shear strength ~G/2π",
-        "url": "https://doi.org/10.1088/0034-4885/12/1/309",
-        "doi": "10.1088/0034-4885/12/1/309",
-        "accessed": "2026-11-07"
+        "name": "Nie et al. Approaching diamond’s theoretical elasticity and strength limits (2019)",
+        "url": "https://www.nature.com/articles/s41467-019-13378-w",
+        "doi": "10.1038/s41467-019-13378-w",
+        "accessed": "2026-12-14"
       },
-      "context": "An order-of-magnitude estimate set by interatomic bonding, not a strict upper bound. For sp² carbon (E ~ 1 TPa) it gives ~100 GPa, comparable to the measured intrinsic strength of defect-free graphene (~130 GPa ≈ E/8).",
+      "context": "A rough tensile-strength scale. In the same paper, first-principles calculations for diamond depend on the loading direction.",
       "confidence": "moderate",
       "verification_status": "theoretical",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
+      "source_support": "supported",
       "calculation_status": "not_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Classical order-of-magnitude estimate; graphene's measured ~E/8 shows that E/10 is not a strict limit. The previous source DOI (10.1007/BF01349680) resolved to an unrelated 1921 paper."
+      "verification_note": "The first paragraph of the Introduction gives the E/10 scale. The earlier Orowan citation could be checked only at the catalogue level."
     },
     {
       "id": "s06-008",
@@ -178,7 +178,7 @@
       "calculation_status": "not_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Taylor et al., abstract. This replaces an unsupported generic ceiling formerly attributed to Bai et al., who studied centimetre-long bundles."
+      "verification_note": "The journal abstract gives 4.2 GPa. Taylor’s updated dissertation chapter identifies the fitted Weibull nominal strength (p. 40, Fig. 4.5). See Appendix G, A43."
     },
     {
       "id": "s06-009",
@@ -204,69 +204,69 @@
     },
     {
       "id": "s06-010",
-      "metric": "Strong nuclear force coupling constant at nuclear scale",
-      "value": "~1",
+      "metric": "Strong coupling at the Z boson mass",
+      "value": "0.1180 ± 0.0009",
       "unit": "dimensionless",
-      "date": null,
+      "date": "2023",
       "source": {
-        "name": "Particle Data Group",
-        "url": "https://pdg.lbl.gov/",
+        "name": "Particle Data Group (2024), Quantum Chromodynamics, Eq. (9.25)",
+        "url": "https://pdg.lbl.gov/2024/reviews/rpp2024-rev-qcd.pdf#page=39",
         "doi": null,
-        "accessed": "2026-03-20"
+        "accessed": "2026-12-14"
       },
-      "context": "The QCD coupling runs with renormalization scale and becomes non-perturbative near confinement. A rough order-unity value at hadronic scales cannot be divided by the electromagnetic fine-structure constant to infer bond or material strength.",
+      "context": "The PDG 2023 average reported in the 2024 review refers to the Z mass. The strong coupling depends on the renormalization scale.",
       "confidence": "high",
       "verification_status": "verified",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
+      "source_support": "supported",
       "calculation_status": "not_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "PDG supports the running QCD coupling. The entry is a theory parameter, not a mechanical-property measurement."
+      "verification_note": "PDF p. 39 reports the average and uncertainty. The earlier order-unity nuclear-scale estimate was unspecified and is not comparable."
     },
     {
       "id": "s06-011",
       "metric": "Electromagnetic fine structure constant",
       "value": "~7.3e-3",
       "unit": "dimensionless (α ≈ 1/137)",
-      "date": null,
+      "date": "2022",
       "source": {
-        "name": "Particle Data Group / CODATA",
-        "url": "https://pdg.lbl.gov/",
-        "doi": null,
-        "accessed": "2026-03-20"
+        "name": "CODATA recommended values of the fundamental physical constants, 2022 adjustment",
+        "url": "https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=45",
+        "doi": "10.1103/RevModPhys.97.025002",
+        "accessed": "2026-12-14"
       },
-      "context": "The fine-structure constant characterizes electromagnetic interaction strength. Its ratio to a QCD coupling at another scale is not a ratio of bond energies or tensile strengths. Nuclear binding is confined to femtometre scales and does not imply a macroscopic material 100 times stronger than chemical solids.",
+      "context": "The low-energy fine-structure constant characterizes electromagnetic coupling. Its ratio to a strong coupling at a different scale does not give a strength ratio.",
       "confidence": "high",
       "verification_status": "verified",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
+      "source_support": "supported",
       "calculation_status": "not_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "The constant is precisely measured; the previous 100x strong-force material inference was unsupported and has been removed."
+      "verification_note": "CODATA, PDF p. 45, lists 7.2973525643(11) × 10⁻³. The recorded value is rounded."
     },
     {
       "id": "s06-012",
-      "metric": "Quark-gluon plasma existence duration in colliders",
+      "metric": "Characteristic quark–gluon plasma lifetime in heavy-ion collisions",
       "value": "~1e-23",
       "unit": "seconds",
       "date": "2024",
       "source": {
-        "name": "RHIC/BNL and LHC/CERN heavy-ion collision data",
-        "url": "https://www.bnl.gov/rhic/",
+        "name": "CERN, ATLAS observes top quarks in lead–lead collisions (15 November 2024)",
+        "url": "https://home.cern/atlas-observes-top-quarks-lead-lead-collisions/",
         "doi": null,
-        "accessed": "2026-03-20"
+        "accessed": "2026-12-14"
       },
-      "context": "QGP produced in Au-Au and Pb-Pb collisions at RHIC and LHC. Too brief for materials application.",
+      "context": "CERN gives an order-of-magnitude lifetime for quark–gluon plasma in heavy-ion collisions. Researchers study the plasma indirectly through collision products.",
       "confidence": "high",
       "verification_status": "verified",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
+      "source_support": "supported",
       "calculation_status": "not_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Extensively documented in RHIC and LHC experimental programs"
+      "verification_note": "The paragraph on QGP lifetime gives approximately 10⁻²³ s. This is a characteristic scale, not a common measured lifetime for every collision."
     }
   ]
 }

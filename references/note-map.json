@@ -1,8 +1,8 @@
 {
   "metadata": {
     "last_updated": "2026-12-14",
-    "description": "Maps canonical Markdown note IDs to bibliography-backed src IDs and auxiliary source identifiers.",
-    "total_notes": 142,
+    "description": "Maps current note IDs to bibliography and auxiliary records. Retired auxiliary IDs remain for the draft comparison in Appendix G.",
+    "total_notes": 138,
     "total_key_judgments": 12,
     "total_auxiliary_sources": 49
   },
@@ -24,61 +24,70 @@
     },
     "nasa-ochmo-tb-024": {
       "type": "technical_brief",
-      "title": "NASA OCHMO Technical Brief OCHMO-TB-024: Acceleration"
+      "title": "NASA OCHMO Technical Brief OCHMO-TB-024: Acceleration",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/07/acceleration-technical-brief-ochmo.pdf#page=11"
     },
     "human-acceleration-literature": {
-      "type": "background",
-      "title": "Human acceleration tolerance and crash survivability literature"
+      "type": "reference",
+      "title": "Lawrence et al., NASA/TM-2008-215198, pp. 5–6, summary of Stapp and Taylor (1964)",
+      "url": "https://ntrs.nasa.gov/api/citations/20080018587/downloads/20080018587.pdf#page=9"
     },
     "hibex-program-records": {
       "type": "program_record",
-      "title": "US Army HIBEX interceptor program acceleration records"
+      "title": "Withdrawn structural comparison"
     },
     "standard-atmosphere": {
       "type": "reference",
-      "title": "Standard atmosphere reference values for sea-level speed of sound"
+      "title": "OpenStax, University Physics Vol. 1, §17.2, discussion following Table 17.1 and air example",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound"
     },
     "nasa-shuttle-thermal-data": {
-      "type": "technical_reference",
-      "title": "NASA Space Shuttle reentry thermal protection data"
+      "type": "reference",
+      "title": "NASA Kennedy Space Center, FS-2000-06-29-KSC, p. 1, opening paragraph",
+      "url": "https://www3.nasa.gov/centers/kennedy/pdf/91372main_tps.pdf"
     },
     "reentry-plasma-literature": {
-      "type": "background",
-      "title": "Atmospheric reentry plasma sheath and hypersonic EM signature literature"
+      "type": "reference",
+      "title": "NASA, 5 Years Ago: Orion Flies its First Mission, discussion of Entry Interface",
+      "url": "https://www.nasa.gov/history/5-years-ago-orion-flies-its-first-mission/"
     },
     "dod-stealth-program-records": {
       "type": "program_record",
-      "title": "DoD and open-source records on F-117 radar cross-section performance"
+      "title": "Withdrawn visibility comparison"
     },
     "fluid-dynamics-constants": {
       "type": "reference",
-      "title": "Standard fluid density and dynamic pressure reference values"
+      "title": "NASA Glenn, Density Effects, definition of dynamic pressure",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/density-effects/"
     },
     "supercavitation-literature": {
-      "type": "background",
-      "title": "Supercavitation hydrodynamics literature"
+      "type": "reference",
+      "title": "McGehee and Johnson, NASA Memorandum 5-9-59L, summary and PDF p. 11",
+      "url": "https://ntrs.nasa.gov/api/citations/19980228054/downloads/19980228054.pdf#page=11"
     },
     "russian-shkval-spec": {
       "type": "program_record",
-      "title": "Publicly reported VA-111 Shkval performance specifications"
+      "title": "Withdrawn underwater comparison"
     },
     "standard-thermochemistry-and-nuclear-data": {
       "type": "reference",
-      "title": "Standard thermochemistry and nuclear reaction energy reference data"
+      "title": "NIST Chemistry WebBook, Water, molecular weight and gas-phase formation enthalpy",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?Name=water&cTC=on&cTG=on"
     },
     "fusion-plasma-physics": {
-      "type": "background",
-      "title": "Fusion plasma physics and Lawson criterion literature"
+      "type": "reference",
+      "title": "Wurzel and Hsu, Eq. (16) and Tables II and III, pp. 8, 9 and 11",
+      "url": "https://arxiv.org/pdf/2105.10954#page=8"
     },
     "nif-ignition": {
       "type": "lab_release",
-      "title": "National Ignition Facility Achieves Fusion Ignition",
-      "url": "https://www.llnl.gov/news/national-ignition-facility-achieves-fusion-ignition"
+      "title": "Lawrence Livermore National Laboratory achieves fusion ignition",
+      "url": "https://www.llnl.gov/article/49306/national-ignition-facility-achieves-fusion-ignition"
     },
     "iter": {
       "type": "program_site",
       "title": "ITER Organization official project information",
-      "url": "https://www.iter.org/"
+      "url": "https://www.iter.org/sites/default/files/media/2026-01/vol.1_ch.04_role_and_distinctive_feature_dv4qgd_v2_0.pdf#page=21"
     },
     "cfs-sparc": {
       "type": "program_site",
@@ -86,28 +95,34 @@
       "url": "https://www.cfs.energy/"
     },
     "candu-reactor-data": {
-      "type": "industry_reference",
-      "title": "CANDU reactor tritium production and handling data"
+      "type": "reference",
+      "title": "Canadian Nuclear Safety Commission, INFO-0766, §1.1",
+      "url": "https://www.cnsc-ccsn.gc.ca/eng/nuclear-safety-security/science-research-health/health/tritium/standards-and-guidelines-for-tritium-in-drinking-water/"
     },
     "oceanographic-deuterium-data": {
       "type": "reference",
-      "title": "Oceanographic deuterium abundance reference data"
+      "title": "ITER FAQ, Will fusion run out of fuel?",
+      "url": "https://www.iter.org/faqs"
     },
     "heavy-water-production": {
-      "type": "industry_reference",
-      "title": "Industrial heavy-water production references"
+      "type": "reference",
+      "title": "DP-400, History of Heavy Water Manufacture, PDF p. 14",
+      "url": "https://digital.library.unt.edu/ark%3A/67531/metadc1020123/m2/1/high_res_d/4229686.pdf#page=14"
     },
     "heavy-water-history": {
-      "type": "historical_reference",
-      "title": "Historical references on heavy water in the Manhattan Project and Norwegian sabotage operations"
+      "type": "reference",
+      "title": "US Department of Energy, Linking Legacies, Appendix B, PDF p. 157",
+      "url": "https://www.energy.gov/sites/prod/files/2014/03/f8/Linking_Legacies.pdf#page=157"
     },
     "hero-aeolipile-history": {
-      "type": "historical_reference",
-      "title": "Historical references on Hero of Alexandria's aeolipile"
+      "type": "reference",
+      "title": "Hero of Alexandria, Pneumatics, English translation, §50 and Fig. 50",
+      "url": "https://www.gutenberg.org/files/77400/77400-h/77400-h.htm"
     },
     "thz-sensor-literature": {
-      "type": "background",
-      "title": "Terahertz generation, detection, and sensor gap literature"
+      "type": "reference",
+      "title": "Neu and Schmuttenmaer (2018), J. Appl. Phys. 124, 231101, §§I and V",
+      "url": "https://thz.yale.edu/sites/default/files/tutorial.pdf"
     },
     "takakura-cnt-2019": {
       "type": "peer_reviewed_aux",
@@ -115,24 +130,29 @@
       "url": "https://doi.org/10.1038/s41467-019-10959-7"
     },
     "materials-strength-theory": {
-      "type": "background",
-      "title": "Theoretical materials-strength limit literature (ultimate strength ~E/10)"
+      "type": "reference",
+      "title": "Nie et al. (2019), Approaching diamond’s theoretical elasticity and strength limits, Introduction, first paragraph and stress–strain discussion",
+      "url": "https://www.nature.com/articles/s41467-019-13378-w"
     },
     "qcd-reference": {
-      "type": "background",
-      "title": "Quantum chromodynamics reference literature"
+      "type": "reference",
+      "title": "Particle Data Group (2024), Quantum Chromodynamics, §§9.1–9.1.1, Eq. (9.25), PDF pp. 1–3 and 39",
+      "url": "https://pdg.lbl.gov/2024/reviews/rpp2024-rev-qcd.pdf#page=39"
     },
     "qgp-collider-literature": {
-      "type": "background",
-      "title": "RHIC/LHC quark-gluon plasma experimental literature"
+      "type": "reference",
+      "title": "CERN, ATLAS observes top quarks in lead–lead collisions (15 Nov 2024), paragraph on QGP lifetime",
+      "url": "https://home.cern/atlas-observes-top-quarks-lead-lead-collisions/"
     },
     "semiconductor-history": {
-      "type": "historical_reference",
-      "title": "Historical references on semiconductor theory, transistor, and integrated circuit development"
+      "type": "reference",
+      "title": "Bardeen, Semiconductor research leading to the point contact transistor (1956 Nobel Lecture), PDF p. 1",
+      "url": "https://www.nobelprize.org/uploads/2018/06/bardeen-lecture.pdf"
     },
     "hts-history": {
-      "type": "historical_reference",
-      "title": "Historical references on superconductivity, high-temperature superconductors, and HTS magnets"
+      "type": "reference",
+      "title": "Bednorz and Müller, Perovskite-type oxides (1987 Nobel Lecture), PDF pp. 1 and 9–10, Fig. 1.5",
+      "url": "https://www.nobelprize.org/uploads/2018/06/bednorz-muller-lecture.pdf"
     },
     "shalaev-optical-metamaterials-2007": {
       "type": "peer_reviewed_aux",
@@ -145,12 +165,13 @@
       "doi": "10.1038/nphoton.2006.49"
     },
     "analog-gravity-literature": {
-      "type": "background",
-      "title": "Analog gravity and metamaterial curved-spacetime simulation literature"
+      "type": "reference",
+      "title": "Barceló, Liberati and Visser, Analogue gravity, arXiv v4 (2024), PDF pp. 10–11, 125",
+      "url": "https://arxiv.org/pdf/gr-qc/0505065v4#page=125"
     },
     "abduction-schema-corpus-2026": {
       "type": "research_note",
-      "title": "Primary-source-weighted synthesis of recurring abduction and craft descriptors (user-supplied corpus, 2026-03-27)"
+      "title": "Unpublished author notes on reported motifs, March 2026"
     },
     "weinberg-1989": {
       "type": "peer_reviewed_aux",
@@ -247,11 +268,11 @@
     },
     "aaro-ornl-supplement-2024": {
       "type": "government_aux",
-      "title": "Supplement to Oak Ridge National Laboratory's Analysis of a Metallic Specimen (AARO, July 2024; Black Vault mirror)",
+      "title": "AARO supplement to the ORNL analysis of a metallic specimen, July 2024",
       "url": "https://documents2.theblackvault.com/documents/dod/AAROs_Supplement_to_ORNLs_Analysis_of_a_Metallic_Specimen.pdf"
     },
     "taylor-cnt-fibre-2021": {
-      "type": "peer_reviewed_aux",
+      "type": "journal_letter",
       "title": "Improved properties, increased production, and the path to broad adoption of carbon nanotube fibers",
       "url": "https://doi.org/10.1016/j.carbon.2020.07.058",
       "doi": "10.1016/j.carbon.2020.07.058"
@@ -269,7 +290,7 @@
     "iaea-dt-q": {
       "type": "reference",
       "title": "IAEA Technical Reports Series 357, D-T reaction Q-value",
-      "url": "https://nds.iaea.org/publications/tecdocs/technical-reports-series-357.pdf#page=59"
+      "url": "https://nds.iaea.org/records/a8fmf-nx198/files/technical-reports-series-357.pdf?download=1#page=59"
     },
     "nist-hydrogen": {
       "type": "reference",
@@ -402,13 +423,6 @@
       ],
       "auxiliary_ids": []
     },
-    "ref-021": {
-      "section": "s02",
-      "src_ids": [],
-      "auxiliary_ids": [
-        "hibex-program-records"
-      ]
-    },
     "ref-022": {
       "section": "s02",
       "src_ids": [
@@ -486,13 +500,6 @@
         "reentry-plasma-literature"
       ]
     },
-    "ref-032": {
-      "section": "s02",
-      "src_ids": [],
-      "auxiliary_ids": [
-        "dod-stealth-program-records"
-      ]
-    },
     "ref-033": {
       "section": "s02",
       "src_ids": [
@@ -566,13 +573,6 @@
       "src_ids": [],
       "auxiliary_ids": [
         "supercavitation-literature"
-      ]
-    },
-    "ref-043": {
-      "section": "s02",
-      "src_ids": [],
-      "auxiliary_ids": [
-        "russian-shkval-spec"
       ]
     },
     "ref-044": {
@@ -860,7 +860,6 @@
         "src-047"
       ],
       "auxiliary_ids": [
-        "standard-thermochemistry-and-nuclear-data",
         "iaea-dt-q"
       ]
     },
@@ -899,7 +898,8 @@
       "section": "s04",
       "src_ids": [],
       "auxiliary_ids": [
-        "candu-reactor-data"
+        "candu-reactor-data",
+        "standard-thermochemistry-and-nuclear-data"
       ]
     },
     "ref-076": {
@@ -907,9 +907,7 @@
       "src_ids": [
         "src-039"
       ],
-      "auxiliary_ids": [
-        "fusion-plasma-physics"
-      ]
+      "auxiliary_ids": []
     },
     "ref-077": {
       "section": "s04",
@@ -1408,13 +1406,6 @@
       ],
       "auxiliary_ids": []
     },
-    "ref-135": {
-      "section": "s09",
-      "src_ids": [],
-      "auxiliary_ids": [
-        "abduction-schema-corpus-2026"
-      ]
-    },
     "ref-136": {
       "section": "s09",
       "src_ids": [
@@ -1459,8 +1450,6 @@
         "src-059"
       ],
       "auxiliary_ids": [
-        "standard-thermochemistry-and-nuclear-data",
-        "nif-ignition",
         "iaea-dt-q",
         "nist-hydrogen",
         "nif-power"

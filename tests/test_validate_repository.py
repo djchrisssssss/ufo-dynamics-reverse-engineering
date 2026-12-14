@@ -535,7 +535,8 @@ class DocumentationExpectationTests(unittest.TestCase):
         for lang in ("en", "zh-TW"):
             report = expected[f"docs/{lang}/verification-report.md"]
             self.assertTrue(any("42/45" in snippet for snippet in report))
-            self.assertTrue(any("44/44" in snippet for snippet in report))
+            checks = f"{stats['source_cross_checked_points']}/{stats['active_points']}"
+            self.assertTrue(any(checks in snippet for snippet in report))
             self.assertTrue(any("| 3 | 37.5% |" in snippet for snippet in report))
             self.assertTrue(any("| 5 | 62.5% |" in snippet for snippet in report))
             for section in ("s02", "s03", "s04", "s06"):

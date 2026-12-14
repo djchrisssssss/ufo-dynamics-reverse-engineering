@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Auxiliary evidence review — 2026-12-14
+
+- Trace all 49 auxiliary IDs from draft 7ad8f1c in Appendix G. Separate 25 identifiable sources from 20 replacement references and four records without inspectable evidence. The manuscript and reading guides distinguish new evidence from the original attribution.
+- Limit human acceleration, plasma, materials and radiation claims to the cited conditions. Recalculate the seven energy comparisons and document the mass basis. Define the historical cosmological constant example using Weinberg’s own cutoff.
+- Withdraw s02-004, s02-008, s02-012 and s04-013. Keep their IDs, historical flags and reasons. Retire inline notes ref-021, ref-032, ref-043 and ref-135 without renumbering other notes.
+- Data migration. Read the metric and unit alongside the value. In particular s04-015 is now the illustrative one-field term in natural units, s04-016 the required decimal precision of cancellation, s06-004 a wall-specific example and s06-010 the coupling at the Z mass. Do not compare these directly with the earlier fields.
+- Run the new offline evidence checks in repository validation. The two appendix generators can be run independently.
+
 ### Source review — 2026-12-14
 
 - Document the claim, source location and limitations for all 75 numbered entries in draft 9ba7c35. Access included 66 original passages, four excerpts or supplements, two abstracts and three catalogue or contents records.

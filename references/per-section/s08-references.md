@@ -5,7 +5,7 @@
 1. [src-016] Wilson et al. 2011 — Laboratory superconducting-circuit DCE; not a warp proxy
 2. [src-004] Lentz 2021 / [src-005] Santiago, Schuster & Visser 2022 — Open question on positive-energy warp
 3. [src-031] ODNI 2021 — Sensor data quality gaps documented
-4. [nif-ignition] NIF — Compact fusion as enabling technology
+4. [nif-ignition] LLNL, December 2022 target gain only
 5. [iter] ITER — Magnetic confinement fusion pathway
 6. [cfs-sparc] CFS — HTS magnet breakthrough
 7. [src-040] Green, K. "Anomalous Acute and Subacute Field Effects on Human Biological Tissues." DIRD #26.
@@ -26,7 +26,7 @@
 | Physically realizable controlled target stress-energy? | Source, formation, conservation and stability unresolved | src-014, src-015, src-002 |
 | Positive-energy warp-type transport? | Numerical tests leave transport and acceleration open | src-004, src-005, src-007, src-062, src-074 |
 | Actual UAP EM spectrum? | Underdetermined hypotheses | src-031, src-040 |
-| Explicit metric-specific energy budget? | No geometry-independent fusion-to-warp ratio | src-001, src-002, nif-ignition |
+| Explicit metric-specific energy budget? | No geometry-independent fusion-to-warp ratio | src-001, src-002 |
 
 ## Definitive Evidence Criteria
 
@@ -41,5 +41,5 @@
 ## Notes
 
 - Synchronized calibrated multi-sensor collection with full metadata is the highest priority; THz is one optional band, not a privileged warp signature.
-- Analog-gravity systems test their stated analog dynamics, not Einstein-equation sourcing or propulsion.
+- [Barceló et al., PDF p. 125](https://arxiv.org/pdf/gr-qc/0505065v4#page=125) explain why a condensate cannot be assumed to satisfy the Einstein equations.
 - Modified gravity theories (f(R), scalar-tensor) may relax warp energy conditions — active research area.

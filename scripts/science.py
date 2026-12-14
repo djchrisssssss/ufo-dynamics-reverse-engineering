@@ -1,4 +1,4 @@
-"""Small, deterministic calculations for §§2.2, 3.4, 7.2 and 9. SI unless noted.
+"""Small, deterministic calculations for §§2–4, 6, 7.2 and 9. SI unless noted.
 
 Run as python3 scripts/science.py. The reported track inputs are from Knuth,
 Powell & Reali (2019), Fig. 3B, not independently measured trajectories.
@@ -69,9 +69,44 @@ def casimir(gap_m: float = GAP) -> float:
 NIF_SHOTS = ((2.05, 3.15), (2.05, 3.88), (2.20, 5.2), (2.08, 8.6))
 
 
+def reaction_specific_energy(mev: float, mass_u: float) -> float:
+    """Convert MeV per reactant pair or fission to J/kg of the specified mass."""
+    return mev * 1.602176634e-13 / (mass_u * 1.66053906892e-27)
+
+
 def dt_specific_energy() -> float:
-    """IAEA Q-value in MeV, NIST combined D + T atomic mass in u. Result in J/kg."""
-    return 17.589 * 1.602176634e-13 / ((2.01410177812 + 3.0160492779) * 1.66053906892e-27)
+    """IAEA Q-value and combined NIST D + T atomic masses."""
+    return reaction_specific_energy(17.589, 2.01410177812 + 3.0160492779)
+
+
+def energy_comparison() -> list[tuple[float, float]]:
+    """§4.1 values in display order. Ratios use unrounded inputs."""
+    chemical = 241826 / 0.0180153  # H2 + 1/2 O2 to water vapour
+    energies = (
+        chemical, 200 * 3600,  # 200 Wh per kg of cells
+        reaction_specific_energy(200, 235),  # DOE reactor heat
+        dt_specific_energy(),
+        reaction_specific_energy((3.27 + 4.03) / 2, 2 * 2.01410177812),
+        reaction_specific_energy(8.7, 12),
+        C**2,
+    )
+    return [(float(f"{value:.{digits}g}"), float(f"{value / chemical:.2g}"))
+            for value, digits in zip(energies, (3, 2, 2, 3, 2, 2, 1))]
+
+
+def auxiliary_values() -> dict[str, tuple[float, str]]:
+    """Conversions or illustrations. References and assumptions are in Appendix G and the statistics."""
+    calculated = {
+        "s02-007": (round((3000 - 32) * 5 / 9, -1), "degrees_C"),
+        "s02-010": (round(998 / 1.20, -1), "dimensionless (ratio)"),
+        "s02-011": (round(0.5 * 998 * 100**2 / 1e6), "MPa"),
+        "s04-012": (float(f"{33 * 1.335e9 * 1e9 / 1e6:.2g}"), "tonnes"),
+        "s06-004": (round(63e9 / 2200 / 1000, -3), "kN·m/kg"),  # assumed wall density
+    }
+    for sid, (energy, _) in zip((1, None, 2, 3, 4, 5, 6), energy_comparison()):
+        if sid is not None:
+            calculated[f"s04-{sid:03}"] = (energy, "J/kg")
+    return calculated
 
 
 def target_gains() -> list[float]:
@@ -117,6 +152,8 @@ if __name__ == "__main__":
         "ideal_100_nm_J_m3": casimir(),
         "s03_003_mass_to_abs_J_at_unit_speed": 6.2e62 * C**2,
         "dt_J_per_kg": dt_specific_energy(),
+        "energy_and_ratio": energy_comparison(),
+        "auxiliary_examples": auxiliary_values(),
         "nif_target_gains": target_gains(),
         "shell_centre": profile(0, 6),
         "axis_wall_factor": wall_factor(1, 0, 0, 6),

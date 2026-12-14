@@ -35,6 +35,7 @@
 
 | Question / 問題 | Where to start / 從這裡讀 |
 |---|---|
+| Auxiliary evidence / 輔助來源審核 | [English](docs/en/auxiliary-audit.md) / [繁體中文](docs/zh-TW/auxiliary-audit.md) · Appendix G |
 | What did each source establish? / 逐篇引文審核 | [English](docs/en/source-audit.md) / [繁體中文](docs/zh-TW/source-audit.md) · Appendix F |
 | What can the observations establish? / 觀測能支持哪些結論？ | [Case comparison](docs/en/full-text.md#cases) / [案例比較](docs/zh-TW/full-text.md#cases) · §§2.2, 2.8 |
 | What would count against a model? / 怎樣的結果能排除模型？ | Appendix E / 附錄 E |
@@ -83,7 +84,7 @@ Claims such as instantaneous acceleration, transmedium travel, and absence of so
 | 2 | Observable Characteristics | 可觀測特徵 | Five Observables; data quality assessment; geodesic equation; equivalence principle; alternative frameworks |
 | 3 | Propulsion Mechanisms | 推進機制 | Alcubierre metric; ray-tracing requirements; exotic matter; wormholes |
 | 4 | Energy Sources | 能量來源 | DT/DD fusion; NIF ignition; heavy water; vacuum energy |
-| 5 | Electromagnetic Signatures | 電磁特徵 | Dynamical Casimir; Unruh; Hawking; THz gap; biological effects |
+| 5 | Electromagnetic Signatures | 電磁特徵 | Dynamical Casimir; Unruh; Hawking; THz spectroscopy; biological effects |
 | 6 | Advanced Materials | 先進材料 | Metamaterials; CNT; graphene; AARO/ORNL specimen; subatomic bonding claims |
 | 7 | Integrated Model | 整合模型 | Requirements map; constraint classification |
 | 8 | Intelligence Gaps | 情報缺口 | Research priorities; definitive evidence criteria |
@@ -116,6 +117,11 @@ Edit [the audit records](references/source-audit.json) and run the following com
 更新[審核紀錄](references/source-audit.json)後以同一指令重建中英文與 LaTeX 附錄。CI 檢查完整性和同步狀態，判斷引文能否支持主張仍需閱讀原文。
 
     python3 scripts/source_audit.py --write
+    python3 scripts/auxiliary_audit.py --write
+
+[Appendix G](docs/en/auxiliary-audit.md) records the 49 auxiliary IDs in draft 7ad8f1c. Edit [the auxiliary assessments](references/auxiliary-audit.json) to update these guides. Replacement sources are identified separately from original citations.
+
+[附錄 G](docs/zh-TW/auxiliary-audit.md)逐一審查 7ad8f1c 的 49 個輔助來源 ID，分開標示原始引用與後補依據。更新[輔助來源判讀](references/auxiliary-audit.json)後執行上列指令。
 
 The maintained Markdown documents use stable inline note IDs such as `[ref-058]` and `[KJ-3]`. These labels are note identifiers, not bibliography item numbers.
 
@@ -207,7 +213,8 @@ Run from the repository root with Python 3.11. CI runs unit tests, offline check
 | Scope / 範圍 | Check / 驗證 |
 |---|---|
 | §2.2 | Symmetric descent, Gaussian mode and timing sensitivity / 對稱加減速、常態輸入眾數與時間敏感度 |
-| §4 | D–T specific energy and four NIF target gains / 氘氚比能量與四次標靶增益 |
+| §§2, 6 | Temperature, dynamic pressure, density ratio and illustrative wall-specific strength / 溫度、動壓、密度比及管壁比強度算例 |
+| §4 | Specific energies, ocean extrapolation and four NIF target gains / 比能量、海洋總量外推與四次標靶增益 |
 | §§3.4, 7.2 | Ideal plate density and mass–energy conversion / 理想平行板能量密度與質能換算 |
 | §§9.3, 9.8–9.9 | Axis, centre, asymptotic surface term and SI dimensions / 運動軸、中心、遠場表面項與量綱 |
 | Editions / 各版 | Selected values and equations across Markdown, JSON and LaTeX, plus citations and author metadata / 關鍵數值、公式、引文和作者資料 |
@@ -287,9 +294,9 @@ This project was produced through a structured collaboration between the human a
 
 **所有科學判斷、評估及結論均為人類作者之獨立意見。**
 
-The 44 active records include two entries for the same Nimitz scenario. The withdrawn ratio (s03-004) remains in the archive. The historical 42/45 flag counted source checks. Source support, evidence type and calculation status now have separate fields. None of these counts measures the fraction of UAP reports confirmed. [Verification report](docs/en/verification-report.md)
+The 40 active records include two entries for the same Nimitz scenario. Five withdrawn records retain their IDs and reasons for withdrawal. The historical 42/45 flag counted source checks. Source support, evidence type and calculation status now have separate fields. None of these counts measures the fraction of UAP reports confirmed. [Verification report](docs/en/verification-report.md)
 
-44 筆現役紀錄中，兩筆來自同一個尼米茲號情境。已撤回的比值（s03-004）另行保留。舊版 42/45 統計來源核對標記。新版分別記錄來源支持程度、證據類型及計算重現狀態，這些計數無法用來估算 UAP 通報的實證確認率。[資料驗證報告](docs/zh-TW/verification-report.md)
+40 筆現役紀錄中，兩筆來自同一個尼米茲號情境。另保留 5 筆已撤回紀錄的編號與撤回理由。舊版 42/45 統計來源核對標記。新版分別記錄來源支持程度、證據類型及計算重現狀態，這些計數無法用來估算 UAP 通報的實證確認率。[資料驗證報告](docs/zh-TW/verification-report.md)
 
 ---
 

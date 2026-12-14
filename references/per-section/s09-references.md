@@ -48,7 +48,6 @@
 | ref-133a | ADM definition used in the authors’ far-field calculation | src-075 |
 | ref-055b | Coordinate shift and physical transport, a preprint critique | src-074 |
 | ref-134 | Geodesic deviation and tidal-habitability bound | src-048, src-049 |
-| ref-135 | Proposed coupling diagnostic, untested | abduction-schema-corpus-2026 |
 | ref-136 | Word-list errors and sleep paralysis, neither a clock test nor a validation of the proposed model | src-060, src-061 |
 
 ## Data Points Referenced
@@ -60,5 +59,5 @@ This section is intentionally formula-centric and currently introduces no standa
 - The report-specific `Gamma_rel` geometric relief factor is a derived diagnostic introduced by this repository, not a term imported from the cited literature.
 - Section 9 is designed to formalize model requirements before any future observation-fitting or simulation work is attempted.
 - Fowler is narrative background only. No particular design feature is traceable to a verified page of the book.
-- `abduction-schema-corpus-2026` refers to the user-supplied primary-source-weighted synthesis of recurring abduction and craft descriptors provided on 2026-03-27; it is used only as structured phenomenology, not as physical proof.
+- The unpublished notes could not be checked. The analogies, geometry and proposed induction diagnostic are the authors’ conjectures.
 - The field-shell extension explores boundary conditions motivated by narratives. Neither a material source nor positive ADM energy follows from the chosen profile.

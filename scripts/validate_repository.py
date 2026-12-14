@@ -1167,11 +1167,14 @@ def main() -> int:
         if __name__ == "__main__" and not __package__:
             from validate_science import validate_science
             from source_audit import run as validate_source_audit
+            from auxiliary_audit import run as validate_auxiliary_audit
         else:
             from scripts.validate_science import validate_science
             from scripts.source_audit import run as validate_source_audit
+            from scripts.auxiliary_audit import run as validate_auxiliary_audit
         errors.extend(validate_science(ROOT))
         errors.extend(validate_source_audit(ROOT))
+        errors.extend(validate_auxiliary_audit(ROOT))
 
     if args.check_urls:
         summary = check_urls(args.url_timeout, args.enforce_url_status, errors)

@@ -144,7 +144,7 @@ def guide(audit, sources, revised, lang):
 def tex_escape(s):
     chars = {"§": r"\S{}", "×": r"\(\times\)", "μ": r"\(\mu\)", "≈": r"\(\approx\)",
              "−": r"\(-\)", "±": r"\(\pm\)", "″": r"\(^{\prime\prime}\)", "’": "'",
-             "–": "--", "—": "---", "ü": r'\"u', "ö": r'\"o', "á": r"\'a",
+             "–": "--", "—": "---", "ó": r"\'o", "ü": r'\"u', "ö": r'\"o', "á": r"\'a",
              "≤": r"\(\leq\)", "≥": r"\(\geq\)", "~": r"\(\sim\)", "^": r"\textasciicircum{}"}
     s = "".join(chars.get(c, "\\" + c if c in "&%#_{}$" else c) for c in s)
     digits = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹⁻", "0123456789-")

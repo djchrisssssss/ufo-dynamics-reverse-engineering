@@ -28,7 +28,7 @@ What can public records establish about the reported motion of unidentified aeri
 
 **Principal finding:** In our assessment, no reported UAP behavior examined here is directly excluded by a known conservation law or no-go theorem, and general relativity admits spacetime geometries with the unusual coordinate motion the reports describe. This is a statement of physical admissibility, not of occurrence or feasibility: public UAP data are generally too poorly calibrated to establish the extreme kinematics and absent signatures used as inputs, and no physically realizable, conserved, stable, and controllable source for the required stress-energy has been demonstrated. The remaining gap is of two kinds. Compact power, materials, and thermal management are engineering problems; realizing and controlling the source of a target metric is an open physics problem with no known route, not an engineering shortfall. GR already couples stress-energy to curvature, so the unresolved issue is source realization and control, not a separate energy-to-curvature conversion interaction. Claims of medium isolation, universal THz/DCE emission, or morphology–velocity sequences are not derived by the cited literature. A missing signal constrains a model only if its predicted strength and the calibrated detection limits make the signal observable (Appendix E).
 
-> This document is an independent scientific assessment. No classified information was used. Source access varies. [Appendix F](source-audit.md) records the passages reviewed. An unpublished author compilation informs only the exploratory model in Sections 9.7–9.10.
+> This document is an independent scientific assessment. No classified information was used. Source access varies. [Appendix F](source-audit.md) covers the numbered bibliography. [Appendix G](auxiliary-audit.md) covers the auxiliary evidence. The authors’ unpublished notes could not be independently checked. They inform only the exploratory model in Sections 9.7–9.10.
 
 <a id="cases"></a>
 
@@ -70,7 +70,7 @@ Each claim is evaluated against the hierarchy of scientific evidence, annotated 
 
 **Evidence and scope.** We use agency records for what the agencies reported, and experiments for what was measured under their stated conditions. AARO describes the Defense Intelligence Reference Documents (DIRDs) as exploratory papers without thorough peer review. We use them to identify proposals and check their physical claims separately. Preprints are provisional. See the [verification report](verification-report.md).
 
-**Intelligence Cutoff Date:** March 2026
+**Case evidence cutoff.** March 2026. Later checks of scientific and documentary references do not extend the case survey.
 
 **How to read the assessment.** Section 2.2 tests how timing affects the Nimitz estimate. Section 2.8 examines alternative explanations. Sections 3–7 test candidate mechanisms against physical constraints. Appendix E defines model-specific rejection criteria. Sections 9.7–9.10 form a separate exploratory extension. The literature selection is targeted and makes no claim to exhaustive systematic coverage.
 
@@ -112,17 +112,17 @@ Intelligence Community Directive (ICD) 203 §D.6.e(2) distinguishes confidence i
 
 **3.** We assess with **high confidence** that a chosen geodesic worldline has zero proper acceleration. This does **not** imply zero tidal loading across a finite vehicle, nor does it validate the source-dependent Nimitz acceleration estimate. Habitability requires a specified dynamical metric and explicit bounds on geodesic deviation throughout the occupied volume. [KJ-4]
 
-**4.** We assess with **high confidence** that deuterium–tritium fusion releases approximately 3.37 × 10¹⁴ J/kg of combined reactants and that selected NIF shots achieved target gain above one. Neither result establishes a viable power source for metric engineering. [KJ-5] Compact, mobile fusion remains undemonstrated and its timeline is uncertain.
+**4.** We assess with **high confidence** that deuterium–tritium fusion releases approximately 3.37 × 10¹⁴ J/kg of combined reactants and that selected NIF shots achieved target gain above one. Neither result establishes a viable power source for metric engineering. [KJ-5] The studies reviewed here do not demonstrate a compact mobile power system.
 
 **5.** We assess with **high confidence** that the cited dynamical Casimir experiment demonstrates microwave photon production in a deliberately time-modulated superconducting boundary. We also assess with **high confidence** that this result does not, by itself, predict any electromagnetic spectrum for a hypothetical warp metric: no cited calculation establishes broadband, terahertz, or soft-X-ray emission from a subluminal warp configuration. [KJ-6]
 
-**6.** We assess with **high confidence** that some reported symptoms, such as erythema or burns, can be produced by sufficiently intense electromagnetic exposure, but we have **low confidence** in attributing any reported case to such exposure, because the symptoms are nonspecific and public cases generally lack measured field spectra, dose, clinical documentation, controls, and exclusion of alternative causes. Neither electromagnetic exposure nor UAP causation is established. [KJ-7]
+**6.** We have **high confidence** that sufficiently strong radiofrequency fields can heat tissue and that low-frequency fields can induce electrical stimulation of nerves. We have **low confidence** in attributing specific reports to these mechanisms. The cited accounts do not establish individual exposure, dose or causation. [KJ-7]
 
 **7.** We assess with **high confidence** that the tested magnesium-alloy specimen was manufactured on Earth. ORNL found the proposed bismuth terahertz waveguide function highly unlikely. AARO suggested historical uses in alloy research. The chain of custody and exact purpose remain unresolved. [KJ-8]
 
 **8.** We assess with **high confidence** that the reviewed mechanisms provide no validated common explanation for the full set of reported traits. Cases can have different causes. A joint explanation requires evidence that the traits occurred together for the same object in the same time window. [KJ-9]
 
-**9.** We assess with **high confidence** that the gap between the reported behaviors and present capability is of two kinds. Compact power sources, structural and optical materials, and thermal management are engineering and materials problems: the underlying physics is demonstrated, and the shortfall is scale, efficiency, and integration. Realizing the source of a target metric is not an engineering problem. Mathematical validity of a warp metric is not evidence of physical realizability, and energy-condition violations, quantum inequalities, formation, stability, matter coupling, and control are foundational constraints with no known route to satisfying them, which materials improvements alone do not resolve. [KJ-10a]
+**9.** We assess with **high confidence** that scaling demonstrated devices and finding a physical source for a proposed metric are distinct problems. Power, materials and thermal management constrain any proposed vehicle. The feasibility of a specific design depends on its requirements. A metric also needs a consistent source and an account of formation, stability, coupling to matter and control. Advances in materials alone cannot establish that these conditions can be met. [KJ-10a]
 
 **10.** We assess with **moderate confidence** that the most productive UAP research priority is calibrated, synchronized, multi-sensor collection with complete metadata and quantified uncertainties. Fusion, materials, quantum-field experiments, and analog gravity remain valuable independent research programs, but none is presently a validated proxy for UAP propulsion and no universal terahertz signature has been derived. [KJ-10c]
 
@@ -148,9 +148,9 @@ Intelligence Community Directive (ICD) 203 §D.6.e(2) distinguishes confidence i
 >
 > [KJ-8] AARO/ORNL Synopsis: "Analysis of a Metallic Specimen." ORNL assessed terrestrial manufacture with high confidence and a bismuth THz-waveguide function as highly unlikely; chain of custody and original purpose remain unresolved. [VERIFIED laboratory analysis]
 >
-> [KJ-9] Assessment limited to the works reviewed through March 2026 and the case evidence in Section 2.2. [ASSESSED]
+> [KJ-9] Assessment of the cases in Section 2.2 through March 2026, subject to the assumptions of the cited works. [ASSESSED]
 >
-> [KJ-10a] Pfenning and Ford bound the wall thickness for a particular Alcubierre profile and sampling time. Santiago, Schuster and Visser establish null-energy-condition violation for nontrivial Natário-class flows under their hypotheses. These constraints depend on the model. The physical task is to realize and control the required source. [THEORETICAL and model-dependent]
+> [KJ-10a] ITER sets fusion performance targets. [Shalaev (2007)](https://doi.org/10.1038/nphoton.2006.49) reviews negative-index optical experiments and their losses. Neither establishes vehicle performance. Pfenning and Ford bound the wall thickness for a particular Alcubierre profile and sampling time. Santiago, Schuster and Visser establish null-energy-condition violation for nontrivial Natário-class flows under their hypotheses. These constraints depend on the model. The physical task is to realize and control the required source. [THEORETICAL and model-dependent]
 >
 > [KJ-10b] The Einstein field equations, G<sub>μν</sub> + Λg<sub>μν</sub> = (8πG/c⁴)T<sub>μν</sub>, already couple the full stress-energy tensor to spacetime curvature (Misner, Thorne & Wheeler 1973; Wald 1984). No separate energy-to-curvature interaction is missing; whether a conserved, stable source matching a chosen target metric can be physically realized, dynamically formed, and controlled is not established (see Sections 3 and 9). [THEORETICAL — standard GR relation; source realizability unverified]
 >
@@ -185,7 +185,7 @@ In set-theoretic terms: **UFO ⊂ UAP**. Every UFO is a UAP, but not every UAP i
 
 AARO dates Project Sign to January 1948, Project Grudge to February 1949 and Project Blue Book to March 1952–December 1969. The Blue Book holdings included 12,618 sightings covering 1947–1969, of which 701 remained unidentified. The University of Colorado study led by Edward Condon questioned the scientific value of further extensive studies. [ref-010]
 
-In December 2017 the *New York Times* reported a Pentagon initiative called AATIP, dating it to 2007–2012. [ref-011] AARO dates the official DIA-managed AAWSAP program to 2009–2012, citing $22 million appropriated in fiscal years 2008 and 2010. The two names appeared interchangeably on some documents. AARO distinguishes the contract from later informal work under the AATIP name. [ref-014]
+In December 2017 the [*New York Times*](https://cdn.lesliekean.com/wp-content/uploads/2018/03/The_New_York_Times_December_17_2017-extract.pdf#page=2) traced the initiative it called AATIP to 2007. Pentagon officials said it ended in 2012. Elizondo said only its funding ended then. [ref-011] AARO dates the official DIA-managed AAWSAP program to 2009–2012, citing $22 million appropriated in fiscal years 2008 and 2010. The two names appeared interchangeably on some documents. AARO distinguishes the contract from later informal work under the AATIP name. [ref-014]
 
 ODNI’s 2021 preliminary assessment covered 144 reports, primarily of events from November 2004 to March 2021. [ref-012] Its 2022 annual report counted 510 reports by August 30, 2022. The 366 additions comprised 247 new reports and 119 about earlier events. Analysts provisionally grouped 163 with balloons, 26 with uncrewed aircraft and 6 with clutter. Those labels were preliminary. Of the remaining 171 uncharacterized reports, some appeared to involve unusual performance and needed further analysis. [ref-013]
 
@@ -206,7 +206,7 @@ The DIRDs covered a remarkable breadth of topics:
 - **Detection and effects:** Hypersonic vehicle tracking, invisibility cloaking, biological field effects
 - **Other:** Brain-machine interfaces, quantum computing, quantum entanglement communications, the Drake equation
 
-DIA’s March 25, 2022 response to FOIA-00159-2018 identified 37 records (1,473 pages) and withheld portions under exemptions (b)(3) and (b)(6). The two inventories have different numbering systems (Appendix C). [ref-016]
+DIA’s March 25, 2022 response to FOIA-00159-2018 identified 37 records (1,473 pages) and withheld portions under exemptions (b)(3) and (b)(6). The archive file numbers differ from those in the 2018 list (Appendix C). [ref-016]
 
 These documents are used here as a survey of frontier and speculative aerospace topics commissioned under AAWSAP. AARO reports that UAP investigation was not specifically part of the contract's statement of work and that these exploratory papers were never thoroughly peer reviewed; they are therefore not treated as an official mapping of UAP observables onto physics. [ref-015]
 
@@ -229,7 +229,7 @@ The goal is not to prove or disprove any specific claim about UAP, but to provid
 
 ### 2.1 The Five Observables Taxonomy
 
-We use five categories popularized by Luis Elizondo to organize reported behavior. His [public presentation](https://www.youtube.com/watch?v=sstBSuXIW0I) (HISTORY, June 2019) predates his memoir. We use the memoir as background. This taxonomy carries no official status in our analysis, and the evidence varies by case. [ref-017]
+We use five categories popularized by Luis Elizondo to organize reported behavior. His [public presentation](https://www.youtube.com/watch?v=sstBSuXIW0I) (HISTORY, June 2019) predates his memoir. HISTORY’s [companion article](https://www.history.com/articles/ufo-sightings-speed-appearance-movement?sf103068032=1) lists the five names. We adapt the definitions for this analysis and use the memoir only for background. The categories have no official status here. The evidence varies by case. [ref-017]
 
 1. **Instantaneous acceleration** — Sudden changes in velocity without apparent transitional acceleration
 2. **Hypersonic velocity without signatures** — Speeds exceeding Mach 5 with no sonic boom, exhaust plume, or thermal signature
@@ -237,7 +237,7 @@ We use five categories popularized by Luis Elizondo to organize reported behavio
 4. **Anti-gravity lift** — Sustained flight without visible wings, rotors, exhaust, or other conventional lift mechanisms
 5. **Transmedium travel** — Seamless transition between air, water, and potentially space without performance degradation
 
-To these, subsequent analyses have added:
+We also examine two types of reported effects.
 
 6. **Biological effects** — Physiological symptoms reported by individuals in proximity to UAP
 7. **Electromagnetic interference** — Disruption of electronic systems and communications near UAP
@@ -269,9 +269,9 @@ Both curves assume 8,530 m of descent from rest to rest. (A) Distance fallen ver
 
 The most dramatic claimed observable is extreme acceleration. For the 2004 USS *Nimitz* encounter, Knuth, Powell & Reali used witness-reported parameters for a descent from approximately 28,000 feet to 50 feet in 0.78 ± 0.08 seconds and obtained a model-dependent modal estimate of 5,370 (+1,430/−820) g. Detailed radar tracks are not public, so the value is a source-dependent scenario estimate rather than a measurement (see Section 2.2). [ref-018]
 
-**Biological constraints.** Human tolerance depends on acceleration direction, duration, onset rate and support. Values near 9 g with protective measures [ref-019] or about 20 g in brief exposures [ref-020] apply to particular human exposure conditions. Deguchi et al. observed microbial growth under centrifugation at up to 403,627 g. [ref-020a] Those experiments cannot establish human tolerance to a transient maneuver. Assessing occupants in the Nimitz scenario would require the actual load history across their bodies.
+**Biological constraints.** Human tolerance depends on acceleration direction, duration, onset rate and support. [NASA](https://www.nasa.gov/wp-content/uploads/2023/07/acceleration-technical-brief-ochmo.pdf#page=11) describes inability to lift the head during sustained acceleration of +9 g along the x axis. [ref-019] In separate [restrained impact tests](https://ntrs.nasa.gov/api/citations/20080018587/downloads/20080018587.pdf#page=9), 20 g was one of four peak settings. [ref-020] Neither value defines a general human tolerance limit. Deguchi et al. observed microbial growth under centrifugation at up to 403,627 g. [ref-020a] Those experiments cannot establish human tolerance to a transient maneuver. Assessing occupants in the Nimitz scenario would require the actual load history across their bodies.
 
-**Structural constraints.** Rocket-boosted interceptors have demonstrated accelerations of a few hundred g (≈400 g reported for the HIBEX booster). [ref-021] Gun-launched projectiles, including their hardened fuzes and guidance electronics, survive >10,000 g, but only for milliseconds during launch; laboratory ultracentrifuges sustain ~10⁶ g only for small, purpose-built rotors. Neither corresponds to sustained maneuvering of a complex vehicle.
+**Structural constraints.** A trajectory estimate alone cannot determine the stress in a vehicle. Such a calculation requires its mass distribution, the points where forces act and the duration of the loads.
 
 **Proper acceleration and tidal loading.** MICROSCOPE tested the weak equivalence principle at the 10⁻¹⁵ level by comparing free fall of titanium and platinum alloys. [ref-022] A freely falling point particle follows a geodesic and its accelerometer reads zero proper acceleration. Extending this statement to a finite craft requires a separate tidal calculation. [ref-023]
 
@@ -290,12 +290,12 @@ An ideal freely orbiting test body follows a geodesic. Its accelerometer reads z
 Conventional flight through air at hypersonic speeds (Mach 5+) raises several distinct observational questions.
 
 - **Sonic boom.** Motion faster than the local speed of sound (~343 m/s in air at 20 °C) produces shocks. Whether an observer hears a boom also depends on propagation and location. [ref-027]
-- **Thermal signature.** Heating depends on speed, air density, geometry and exposure time. The Space Shuttle's thermal protection system experienced temperatures up to ~1,650°C during reentry at approximately Mach 25. [ref-028]
+- **Thermal signature.** Heating depends on speed, air density, geometry and exposure time. [NASA](https://www3.nasa.gov/centers/kennedy/pdf/91372main_tps.pdf) reports external surface temperatures up to 3,000 °F (about 1,650 °C) during Space Shuttle reentry. [ref-028]
 - **Exhaust plume.** An operating combustion engine can produce a visible or infrared plume. A coasting object need not have active exhaust.
 
 A missing signal constrains a model only if its predicted signal would have exceeded the instrument's threshold under the actual observing conditions (Appendix E).
 
-**Conventional explanations.** Plasma sheath formation at hypersonic speeds can partially absorb radar signals and modify the electromagnetic signature of a vehicle — this is a well-studied phenomenon in re-entry vehicle design. [ref-029] However, plasma formation does not eliminate sonic booms or thermal signatures; if anything, it intensifies them.
+**Communications during reentry.** [NASA](https://www.nasa.gov/history/5-years-ago-orion-flies-its-first-mission/) attributes a communications blackout during Orion’s first reentry to ionized gases caused by heating. [ref-029] The observation does not predict the strength of a sonic boom or the visibility of other signals.
 
 **Matter coupling in a warp metric.** Being locally at rest in a coordinate construction does not make a vehicle impermeable to surrounding matter. The Alcubierre metric alone supplies no material boundary and does not establish that air is excluded from the bubble. Particle trajectories and interactions must be solved for the chosen metric and quantum/classical state. [ref-030]
 
@@ -307,15 +307,13 @@ A missing signal constrains a model only if its predicted signal would have exce
 
 ### 2.5 Low Observability
 
-Low observability — reduced detectability by radar and/or visual means — is the most readily explicable of the Five Observables, as significant conventional technology exists in this domain.
-
-**Radar cross-section reduction** is a mature technology. The F-117 Nighthawk (operational 1983–2008) achieved radar cross-sections reportedly on the order of 0.001–0.01 m², compared to ~5–100 m² for conventional fighter aircraft. [ref-032] Modern stealth technology employs geometric shaping, radar-absorbing materials (RAM), and active cancellation systems.
+The term describes a reported difficulty in observing an object. A missing signal alone cannot distinguish an observational limitation from a property of the object.
 
 **Metamaterial cloaking.** Pendry, Schurig and Smith proposed guiding waves around a region using transformation optics. [ref-033] Schurig et al. measured reduced scattering from a cylinder in a two-dimensional microwave experiment. [ref-034] This geometry and frequency band give no evidence for broadband optical concealment of a vehicle.
 
 **Lensing and visibility.** Gravity can change the apparent position of a light source. Predicting reduced visibility requires tracing rays for a specified geometry, source and observer. The eclipse evidence in Section 2.6 establishes light deflection alone. [ref-035]
 
-**Assessment:** Low observability is **achievable** with conventional technology and does not require exotic physics. Metamaterial-based invisibility is **theoretically sound** but technologically immature. Gravitational lensing as a concealment mechanism is **speculative** and energetically implausible.
+**Assessment.** The experiments establish changes in scattering under specified conditions. They cannot establish why a particular object was difficult to observe.
 
 ### 2.6 Gravitational Lensing Effect
 
@@ -335,9 +333,9 @@ For the eclipse of 29 May 1919, Dyson, Eddington and Davidson reported solar-lim
 
 Perhaps the most challenging observable from a conventional physics perspective is the reported ability to transition seamlessly between air and water without performance degradation.
 
-**The density barrier.** Water is approximately 830 times denser than air at sea level. An object entering water from air at high speed encounters an enormous dynamic pressure discontinuity: $q = \frac{1}{2}\rho v^2$. At 100 m/s, the dynamic pressure in air is ~6 kPa; in water, it is ~5 MPa — approximately 830 times greater, matching the density ratio (since $q \propto \rho$ at fixed velocity). [ref-041] This represents an effectively instantaneous structural load that would destroy most aerospace vehicles.
+**Dynamic pressure.** At 20 °C and 1 atm we use rounded densities of 1.20 kg/m³ for dry air and 998 kg/m³ for water. At 100 m/s, $q = \frac{1}{2}\rho v^2$ gives about 6 kPa in air and 5 MPa in water, a ratio near 830. [ref-041] These estimates compare separate flows at equal speed. Predicting impact loads or structural failure during water entry would require a transient model and the geometry of the object.
 
-**Supercavitation.** Supercavitation — creating a gas cavity envelope around an underwater vehicle — reduces hydrodynamic drag by approximately 90%. [ref-042] The Russian VA-111 Shkval torpedo uses this principle to achieve speeds of ~200 knots underwater. [ref-043] However, supercavitation requires deliberate cavitator design, does not eliminate drag entirely, and does not address the transition dynamics at the air-water boundary.
+**Supercavitation.** In [NASA towing-tank tests](https://ntrs.nasa.gov/api/citations/19980228054/downloads/19980228054.pdf#page=11), drag coefficients for two supercavitating hydrofoils varied with flow conditions. [ref-042] These measurements establish neither a fixed drag reduction nor a seamless transition between media.
 
 **Matter coupling across media.** A warp coordinate construction does not decouple a vehicle from air or water and supplies no impermeable interface. Whether matter enters, accumulates, shocks, or transfers momentum depends on a specified metric, vehicle boundary, and interaction model. [ref-044] Consequently, it does not by itself predict:
 
@@ -459,20 +457,21 @@ Here $\Phi(r)$ is the redshift function and $b(r)$ the shape function. At a regu
 
 ### 4.1 Energy Density Comparison
 
-We compare approximate energy per unit mass. The table combines standard fuel data and reaction-energy estimates. DIRDs #11 and #30 discuss propulsion concepts and selected reactions. They supply no common table of fuel or system performance. [ref-068]
+For a stoichiometric hydrogen–oxygen mixture forming water vapour, [NIST](https://webbook.nist.gov/cgi/cbook.cgi?Name=water&cTC=on&cTG=on) gives a formation enthalpy of −241.826 kJ/mol. Dividing its magnitude by 0.0180153 kg/mol gives 13.4 MJ per kilogram of both reactants. Ratios use unrounded estimates. The [battery example](https://www.nasa.gov/wp-content/uploads/2024/01/performance-of-commercial-high-energy-and-high-power-li-ion-cells-in-jovian-missions-encountering-high-radiation-environments.pdf#page=11) assumes 200 Wh/kg of cell mass. DIRDs #11 and #30 discuss selected reactions and propulsion concepts. [ref-068]
+
+We use [200 MeV of reactor heat per fission](https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1019-93_VOL1.pdf#page=85) and approximate uranium-235 by 235 u. For D–D we weight the two primary channels equally and exclude subsequent burning. For proton–boron-11 we use 12 u per pair. Complete conversion of the combined matter and antimatter rest mass would give $c^2$ per kilogram.
 
 | Energy Source | Specific Energy (J/kg) | Ratio to Chemical |
 |--------------|----------------------|-------------------|
-| Chemical combustion (hydrogen-oxygen) | ~1.4 × 10⁷ | 1× |
-| Lithium-ion battery | ~7 × 10⁵ | 0.05× |
-| Uranium-235 fission | ~8.2 × 10¹³ | ~6 × 10⁶× |
-| Deuterium-tritium fusion | ~3.4 × 10¹⁴ | ~2.4 × 10⁷× |
-| Deuterium-deuterium fusion | ~8.7 × 10¹³ | ~6 × 10⁶× |
-| Proton-boron-11 (aneutronic) | ~7.0 × 10¹³ | ~5 × 10⁶× |
-| Matter-antimatter annihilation (per kg of total annihilated mass) | ~9 × 10¹⁶ | ~6 × 10⁹× |
-| Vacuum energy (theoretical max) | Unknown | — |
+| Chemical combustion (hydrogen-oxygen) | ~1.34 × 10⁷ | 1× |
+| Lithium-ion battery | ~7.2 × 10⁵ | 0.054× |
+| Uranium-235 fission | ~8.2 × 10¹³ | ~6.1 × 10⁶× |
+| Deuterium-tritium fusion | ~3.37 × 10¹⁴ | ~2.5 × 10⁷× |
+| Deuterium-deuterium fusion | ~8.7 × 10¹³ | ~6.5 × 10⁶× |
+| Proton-boron-11 (aneutronic) | ~7.0 × 10¹³ | ~5.2 × 10⁶× |
+| Matter-antimatter annihilation (per kg of total annihilated mass) | ~9 × 10¹⁶ | ~6.7 × 10⁹× |
 
-Using the [IAEA reaction energy](https://nds.iaea.org/publications/tecdocs/technical-reports-series-357.pdf#page=59) of 17.589 MeV and the [NIST isotope masses](https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=1) (together about 5.030 u), we estimate that the D–T reaction yields approximately $3.37\times10^{14}$ J/kg of combined reactants, about $2.4\times10^7$ times the table’s hydrogen–oxygen value. Matter–antimatter annihilation gives a higher ideal yield per unit total mass. The table omits production and storage costs, reactor mass, breeding, shielding, heat rejection and thrust coupling. [ref-069]
+Using the [IAEA reaction energy](https://nds.iaea.org/records/a8fmf-nx198/files/technical-reports-series-357.pdf?download=1#page=59) of 17.589 MeV and the [NIST isotope masses](https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=1) (together about 5.030 u), we estimate that the D–T reaction yields approximately $3.37\times10^{14}$ J/kg of combined reactants, about $2.5\times10^7$ times the table’s hydrogen–oxygen value. Matter–antimatter annihilation gives a higher ideal yield per unit total mass. The table omits production and storage costs, reactor mass, breeding, shielding, heat rejection and thrust coupling. [ref-069]
 
 ### 4.2 Deuterium-Tritium Fusion
 
@@ -482,13 +481,13 @@ $${}^2_1\text{D} + {}^3_1\text{T} \rightarrow {}^4_2\text{He} \,(3.5 \text{ MeV}
 
 The reaction releases 17.6 MeV per event (2.8 × 10⁻¹² J), with 80% of the energy carried by the neutron.
 
-**Lawson criterion.** For ignition — alpha-particle heating alone balancing energy losses in a 50:50 D–T plasma — the plasma must satisfy the Lawson criterion: [ref-071]
+**Lawson criterion.** Assume a uniform equimolar D–T plasma with common ion and electron temperature $T$ and full alpha deposition. Let $n$ be the total ion density, $\tau_E$ the transport energy confinement time, $E_{ch}$ the alpha energy and $\langle\sigma v\rangle$ the thermal reactivity. For steady ignition neglecting radiation losses, [Wurzel and Hsu](https://arxiv.org/pdf/2105.10954#page=8), Eq. (16), reduces to the following condition. [ref-071]
 
 $$n \tau_E \ge \frac{12 k_B T}{E_{ch} \langle\sigma v\rangle}$$
 
-where $n$ is plasma density, $\tau_E$ is energy confinement time, $T$ is plasma temperature, $E_{ch}\approx3.5$ MeV is the charged-particle (alpha) energy retained in the plasma per reaction (the 14.1 MeV neutron escapes), and $\langle\sigma v\rangle$ is the temperature-averaged reactivity. The minimum is $n\tau_E\approx1.5\times10^{20}$ s/m³ near 25 keV; the triple product $nT\tau_E\gtrsim3\times10^{21}$ keV·s/m³ is minimized near 14 keV (≈1.6 × 10⁸ K), where $n\tau_E\approx2\times10^{20}$ s/m³.
+With bremsstrahlung included, their Tables II and III give different ignition minima for $n\tau_E$ and $n(k_B T)\tau_E$. The first is $1.6\times10^{20}$ s/m³ at 26 keV and the second is $2.9\times10^{21}$ keV·s/m³ at 14 keV.
 
-**Target gain.** At the National Ignition Facility (NIF), 2.05 MJ delivered to the target yielded 3.15 MJ of fusion energy on December 5, 2022. LLNL reports 8.6 MJ (uncertainty 0.45 MJ) from 2.08 MJ on April 7, 2025. The table shows selected shots. Its last column divides fusion yield by laser energy at the target. [ref-072]
+**Target gain.** At the National Ignition Facility (NIF), 2.05 MJ delivered to the target yielded 3.15 MJ of fusion energy on [December 5, 2022](https://www.llnl.gov/article/49306/national-ignition-facility-achieves-fusion-ignition). LLNL reports 8.6 MJ (uncertainty 0.45 MJ) from 2.08 MJ on April 7, 2025. The table shows selected shots. Its last column divides fusion yield by laser energy at the target. [ref-072]
 
 | Date | Laser Input (MJ) | Fusion Output (MJ) | Gain |
 |------|------------------|--------------------|----- |
@@ -499,15 +498,15 @@ where $n$ is plasma density, $\tau_E$ is energy confinement time, $T$ is plasma 
 
 **Electrical input.** LLNL's [power conditioning description](https://lmf.llnl.gov/about/how-nif-works/power-conditioning-system) gives approximately 400 MJ stored and nearly 330 MJ delivered to flashlamps per shot. These equipment figures give the scale of the electrical input. They do not specify total facility consumption for the April shot. A target gain of 4.13 therefore does not establish electrical breakeven. [ref-073]
 
-**ITER** (International Thermonuclear Experimental Reactor), under construction in southern France, retains a mission target of $Q\ge10$ (500 MW fusion from 50 MW heating). Under the approved 2024 baseline, deuterium–tritium operation begins in 2039. High-temperature superconducting magnets are a potentially important tokamak technology, but no HTS tokamak has yet demonstrated fusion power gain. [ref-074]
+[ITER](https://www.iter.org/sites/default/files/media/2026-01/vol.1_ch.04_role_and_distinctive_feature_dv4qgd_v2_0.pdf#page=21) targets about 500 MW of fusion power and a ratio of fusion power to external heating power of at least 10. Its [July 2024 schedule](https://www.iter.org/sites/default/files/media/2024-07/baseline_press_conference_summary_july-2024_b.pdf#page=2) targeted 2039 for the start of D–T operation. [Commonwealth Fusion Systems](https://www.cfs.energy/) describes high-temperature superconducting magnets for SPARC. These descriptions provide no measured gain for either machine. [ref-074]
 
 ### 4.3 Deuterium-Deuterium and Aneutronic Fusion
 
-**DD fusion** eliminates the tritium supply bottleneck (global tritium production is ~4 kg/year from CANDU reactors, with a 12.3-year half-life). [ref-075] The DD reaction proceeds through two channels with approximately equal probability:
+**D–D fusion** requires no initial tritium, although one branch produces it. The [Canadian Nuclear Safety Commission](https://www.cnsc-ccsn.gc.ca/eng/nuclear-safety-security/science-research-health/health/tritium/standards-and-guidelines-for-tritium-in-drinking-water/) identifies tritium as a CANDU by-product with a half-life of 12.3 years. We use the following [primary D–D reaction energies](https://aries.pppl.gov/LIB/MEETINGS/0407-Erice/Maisonnier.pdf#page=7). [ref-075]
 
-$${}^2_1\text{D} + {}^2_1\text{D} \rightarrow {}^3_2\text{He} \,(0.82 \text{ MeV}) + n \,(2.45 \text{ MeV})$$
+$${}^2_1\text{D} + {}^2_1\text{D} \rightarrow {}^3_2\text{He} + n + 3.27 \text{ MeV}$$
 
-$${}^2_1\text{D} + {}^2_1\text{D} \rightarrow {}^3_1\text{T} \,(1.01 \text{ MeV}) + p \,(3.02 \text{ MeV})$$
+$${}^2_1\text{D} + {}^2_1\text{D} \rightarrow {}^3_1\text{T} + p + 4.03 \text{ MeV}$$
 
 In Winterberg’s particular ignition model (DIRD #11), the D–D temperature estimate is about ten times the D–T estimate. This ratio depends on the ignition criterion and plasma conditions. [ref-076]
 
@@ -519,13 +518,13 @@ Teofilo’s illustrative comparison uses ion energies of 300 keV for p-¹¹B and
 
 ### 4.4 Heavy Water (D₂O) as Fuel Reservoir
 
-Deuterium is one of the most abundant isotopes in the universe. In Earth's oceans, approximately 1 in every 6,420 hydrogen atoms is deuterium (D/H ≈ 156 ppm), yielding ~34 g of deuterium per m³ of seawater. [ref-078] The world's oceans contain approximately 4.6 × 10¹³ tonnes of deuterium — enough to power DD fusion for billions of years at current global energy consumption rates.
+[ITER](https://www.iter.org/faqs) gives about 33 g of deuterium per cubic metre of seawater. Applying this concentration uniformly to [NOAA's estimated ocean volume](https://oceanservice.noaa.gov/facts/wherewater.html) of $1.335\times10^9$ km³ gives about $4.4\times10^{13}$ tonnes. This inventory alone cannot predict recoverable fuel or operating lifetime. [ref-078]
 
-Heavy water (D₂O) — water in which both hydrogen atoms are replaced by deuterium — is the most convenient form for deuterium storage and extraction. It is produced industrially via the Girdler sulfide process and electrolysis, with global production capacity of hundreds of tonnes per year. [ref-079]
+Heavy water (D₂O) contains deuterium at both hydrogen sites. A [historical account](https://digital.library.unt.edu/ark%3A/67531/metadc1020123/m2/1/high_res_d/4229686.pdf#page=14) describes early production by electrolysis. It does not establish present world capacity. [ref-079]
 
-**Historical note:** The strategic importance of heavy water was recognized during the Manhattan Project and the Norwegian heavy water sabotage operations of 1942–1944. Today, heavy water serves as a neutron moderator in CANDU fission reactors and as a potential fuel feedstock for future fusion systems. [ref-080]
+The [US Department of Energy](https://www.energy.gov/sites/prod/files/2014/03/f8/Linking_Legacies.pdf#page=157) documents a wartime heavy-water plant at Trail, British Columbia, built for the Manhattan Project. [ref-080]
 
-The transition from chemical to nuclear energy in propulsion echoes a long arc of engineering history. Hero of Alexandria's aeolipile (1st century CE) — a simple steam-powered rotating sphere — contained the essential principle of reaction propulsion, yet nearly two millennia elapsed before the steam turbine became a practical power source. [ref-081] Similarly, the physics of nuclear fusion is well understood, but the engineering required to harness it for compact propulsion systems remains formidable.
+[Hero's Pneumatics](https://www.gutenberg.org/files/77400/77400-h/77400-h.htm), §50, describes a sphere rotated by escaping steam. We use it to illustrate reaction motion. The example gives no timescale for compact fusion propulsion. [ref-081]
 
 ### 4.5 Compact Fusion Reactor Concepts
 
@@ -535,7 +534,7 @@ These studies do not establish net electric power in a mobile reactor. A propuls
 
 ### 4.6 Exotic Energy Sources
 
-**Vacuum energy.** Quantum field theory predicts that the quantum vacuum possesses a non-zero energy density. The naive calculation with a Planck-scale cutoff yields a spectacularly large value — of order the Planck energy density, ~4.6 × 10¹¹³ J/m³ — roughly 10¹²³ times the observed dark-energy density (~6 × 10⁻¹⁰ J/m³); the commonly quoted "~10¹²⁰" discrepancy depends on the cutoff convention. This discrepancy, known as the "cosmological constant problem," is one of the deepest unsolved problems in physics. [ref-084]
+**Vacuum energy.** In a historical illustration of the cosmological constant problem, [Weinberg (1989), Eqs. (3.5)–(3.6)](https://doi.org/10.1103/RevModPhys.61.1), estimates the zero-point contribution of one field as $\Lambda^4/(16\pi^2)$ in units with $\hbar=c=1$. His illustrative cutoff $\Lambda\sim(8\pi G)^{-1/2}$ gives about $2\times10^{71}$ GeV⁴. Comparing this term with the then upper bound of about $10^{-47}$ GeV⁴ on the magnitude of the total requires cancellation to better than 118 decimal places. The estimate depends on the cutoff and supplies no extractable energy budget. [ref-084]
 
 DIRD #24 discusses energy extraction. DIRD #36 (2011) addresses how to measure fluctuations and characterize negative energy states. A measurement of a field correlation alone supplies no usable power budget. [ref-085]
 
@@ -565,13 +564,9 @@ Here $a$ is the detector's **proper** acceleration. If the scenario value of 5,3
 
 ### 5.2 Terahertz Radiation Analysis
 
-The terahertz frequency band (0.1–10 THz, wavelength 30 μm–3 mm) occupies the "THz gap" between microwave electronics and infrared photonics. Both generation and detection of THz radiation remain technically challenging, which means: [ref-095]
+We use 0.1–10 THz as a working interval. [Neu and Schmuttenmaer (2018)](https://doi.org/10.1063/1.5047659) describe laboratory time-domain spectroscopy and how usable bandwidth and noise vary with the apparatus. Their measurements do not describe the instruments deployed in the reported cases. [ref-095]
 
-1. A source emitting primarily in the THz band could be missed by sensor suites without that coverage
-2. Purpose-built THz detectors may add useful information when integrated with calibrated multi-band instruments
-3. No parameter set in the cited warp literature establishes a preferential 0.1–10 THz band
-
-THz instrumentation can close a real sensor-coverage gap, but no cited warp calculation predicts a THz flux above detector backgrounds. THz observations should therefore be justified as broad spectral characterization, not as a privileged DCE or warp-propulsion test. [ref-096]
+For a future observation, we would document the calibrated band and noise floor. An observation outside that band cannot constrain emission in it. None of the cited calculations predicts a preferential THz band or a detectable flux from the proposed shell. [ref-096]
 
 ### 5.3 Biological Effects of Electromagnetic Radiation
 
@@ -607,7 +602,7 @@ $$\varepsilon'^{ij} = [\det(\Lambda)]^{-1} \, \Lambda^i{}_k \, \Lambda^j{}_l \, 
 
 where $\Lambda^i{}_k = \partial x'^i / \partial x^k$ is the coordinate transformation Jacobian; for a cloak designed from free space (ε = μ = 1 in relative units), ε′ = μ′.
 
-**Experimental limits.** Scattering from a cylinder was reduced at microwave frequencies. Optical carpet cloaks such as [Valentine et al. (2009)](https://doi.org/10.1038/nmat2461) and [Ergin et al. (2010)](https://doi.org/10.1126/science.1186351) imitate reflection from a flat surface. Monticone and Alù (2016) quantified the trade-off between bandwidth and scattering reduction for passive linear cloaks, including planar and spherical examples. [ref-107]
+**Experimental limits.** Scattering from a cylinder was reduced at microwave frequencies. [Valentine et al. (2009)](https://doi.org/10.1038/nmat2461) recovered a near-flat reflection profile in a waveguide experiment. [Ergin et al. (2010)](https://doi.org/10.1126/science.1186351) reduced the visibility of a bump on a reflector in a three-dimensional optical experiment. Both results are specific to the tested conditions. Monticone and Alù (2016) quantified the trade-off between bandwidth and scattering reduction for passive linear cloaks, including planar and spherical examples. [ref-107]
 
 **Relevance to UAP.** A demonstration in one geometry and frequency band cannot establish broadband optical invisibility for a freely moving vehicle.
 
@@ -621,9 +616,9 @@ Whatever the propulsion hypothesis, a vehicle's structure must carry the loads i
 
 - **Graphene.** Lee et al. (2008) measured a breaking strength of 42 N/m and an in-plane stiffness of 340 N/m by nanoindentation of suspended monolayers. With a nominal thickness of 0.335 nm these correspond to an intrinsic strength of about 130 GPa and a Young's modulus of about 1 TPa. [ref-109]
 
-- **Ideal-strength estimate:** The ideal (theoretical) strength of a defect-free crystal is of order E/10, where E is the Young's modulus — an order-of-magnitude estimate set by interatomic bonding, not a strict upper bound. [ref-110] For sp² carbon (E ~ 1 TPa) it gives ~100 GPa, comparable to the measured intrinsic strength of defect-free graphene (~130 GPa ≈ E/8).
+- **Ideal strength.** [Nie et al. (2019)](https://doi.org/10.1038/s41467-019-13378-w) describe a tensile-strength scale of order E/10, where E is Young’s modulus. We could not verify this passage in Orowan (1949). For E ≈ 1 TPa the estimate gives about 100 GPa. Graphene’s measured value of about 130 GPa illustrates why this scale cannot serve as a strict upper bound. [ref-110]
 
-**From tubes to fibres.** [Takakura et al. (2019)](https://doi.org/10.1038/s41467-019-10959-7) measured 25–66 GPa in 16 individual single-walled nanotubes and cited theoretical strengths of 100–200 GPa for ideal tubes. [Taylor et al. (2021)](https://doi.org/10.1016/j.carbon.2020.07.058) reported 4.2 GPa for a solution-spun CNT fibre. These values describe different specimens and test conditions. They establish no general upper limit for fibres. [ref-111]
+**From tubes to fibres.** [Takakura et al. (2019)](https://doi.org/10.1038/s41467-019-10959-7) measured 25–66 GPa in 16 individual single-walled nanotubes and cited theoretical strengths of 100–200 GPa for ideal tubes. [Taylor et al. (2021)](https://doi.org/10.1016/j.carbon.2020.07.058) reported 4.2 GPa for a solution-spun CNT fibre. [Taylor’s updated thesis chapter](https://repository.rice.edu/bitstreams/1ef50c64-cd74-400c-b8d7-747066d18988/download#page=58) identifies the fibre value as a nominal strength fitted with a Weibull distribution. These values describe different specimens and test conditions. They establish no general upper limit for fibres. [ref-111]
 
 ### 6.3 Bismuth-Magnesium Layered Materials
 
@@ -644,13 +639,13 @@ AARO commissioned tests of a layered alloy alleged to have come from a 1947 cras
 
 Could interactions below the atomic scale enhance bulk tensile strength? Testing this hypothesis requires a model of the material.
 
-**Strong nuclear force basics.** The strong interaction, described by quantum chromodynamics (QCD), operates between quarks via gluon exchange. Its key feature is confinement: quarks cannot exist in isolation and are permanently bound into hadrons (protons, neutrons, and other composite particles). [ref-114] The QCD coupling runs with energy scale and becomes non-perturbative near confinement. Comparing a rough order-unity QCD coupling with the electromagnetic fine-structure constant does not yield a ratio of bond or material strengths.
+**Strong interaction.** Quantum chromodynamics (QCD) describes the interactions of quarks and gluons. Its coupling depends on the energy scale. At the Z boson mass, the [Particle Data Group](https://pdg.lbl.gov/2024/reviews/rpp2024-rev-qcd.pdf#page=39) gives $\alpha_s(m_Z^2)=0.1180\pm0.0009$ (Eq. 9.25). This value cannot be extrapolated unchanged to low energies. [ref-114]
 
-**Quark matter.** At temperatures of roughly 1.8 × 10¹² K (T ≈ 155 MeV) and low net-baryon density — and possibly at several (~5–10) times nuclear density in cold matter — hadronic matter converts to a quark-gluon plasma (QGP) in which quarks and gluons are deconfined; lattice QCD shows that at near-zero baryon density this is a smooth crossover rather than a sharp phase transition. [ref-115] QGP has been produced at RHIC (Brookhaven) and the LHC (CERN), but only for ~10⁻²³ seconds in heavy-ion collisions.
+**Quark matter.** At zero chemical potential, [Aoki et al. (2006)](https://arxiv.org/pdf/hep-lat/0611014v1) found lattice evidence for a smooth crossover. [Bazavov et al. (2019)](https://arxiv.org/pdf/1812.08235v2#page=7) put the chiral crossover temperature at 156.5 ± 1.5 MeV. [Brookhaven](https://www.bnl.gov/newsroom/news.php?a=110303&lang=en) reports liquid-like behaviour in RHIC heavy-ion collisions. [CERN](https://home.cern/atlas-observes-top-quarks-lead-lead-collisions/) describes a characteristic quark–gluon plasma lifetime of order 10⁻²³ s in heavy-ion collisions. Researchers infer plasma properties from collision products. [ref-115]
 
 **Hypotheses about dense matter.** Bodmer (1971) considered compact nuclei of lower energy than ordinary nuclei. Witten (1984) examined a cosmological scenario in which dense quark nuggets could survive if their energy per baryon were below 938 MeV. [ref-116] Neither hypothesis establishes that such matter exists or can serve as a structural material.
 
-**Relevance to materials:** Nuclear binding energies are typically MeV per nucleon whereas chemical bonds are eV-scale, but nuclear interactions act over femtometre distances and stable ordinary solids are organized by electromagnetic bonding. Neither the energy-scale comparison nor a coupling-constant ratio predicts macroscopic tensile strength. No cited source supports a material that is “100× stronger” because it uses subatomic bonding. [ref-117]
+**Relevance to materials.** A coupling constant alone cannot predict a material’s tensile strength. In particular, dividing a QCD coupling by the [electromagnetic fine-structure constant](https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=45) gives no basis for a hundredfold increase in strength. The cited QCD studies do not specify how the proposed material would carry a tensile load. [ref-117]
 
 **Assessment:** While the strong force is **verified** physics, the concept of macroscopic materials bonded by subatomic forces is **speculative** with no known physical mechanism for realization.
 
@@ -694,15 +689,15 @@ Calling every discrepancy a materials gap conflates measured engineering limitat
 |----------------------|------------------|----------------------------|
 | Quantum-inequality wall bound in Pfenning–Ford | Derived for a specific idealized profile; order a few hundred Planck lengths for $v\sim c$ | Model-dependent semiclassical constraint, not a lithography target |
 | Macroscopic negative stress-energy | Ideal Casimir plates give −4.33 J/m³ at 100 nm; no freely configurable macroscopic source demonstrated | Fundamental/source-realization problem; no universal gap factor |
-| Compact fusion power | Fusion reactions and target gain demonstrated; no compact mobile net-electric reactor | Reactor engineering problem, not a demonstrated warp power chain |
+| Compact fusion power | The cited shots show target gain only. They do not demonstrate a mobile power plant. | Reactor engineering problem, not a demonstrated warp power chain |
 | Extreme structural loading | Material strengths are measured, but UAP loads and tidal tensor are not | Load case undefined; no defensible strength-gap factor |
 | Optical metamaterial cloaking | Limited demonstrations with loss and bandwidth constraints | Materials and optical-engineering problem; passive broadband cloaking of large objects is additionally bounded by passivity and causality |
-| THz coverage | Detectors exist but coverage can be sparse | Instrumentation issue, not evidence for a propulsion signature |
+| THz coverage | Usable bandwidth varies by instrument | Instrumentation issue, not evidence for a propulsion signature |
 | Controlled target stress-energy | No physically realizable source or formation/control model specified | Foundational source/configuration/control problem |
 
 **1. Mathematical existence is not physical realization.** A solution of the Einstein equations can require stress-energy that violates classical energy conditions or semiclassical quantum bounds. This is qualitatively different from scaling a demonstrated device. [ref-120a]
 
-**2. Historical analogies do not set a probability of closure.** Semiconductor and superconductor development cannot establish that negative-energy, horizon, or stress-tensor constraints will yield to materials research. Such analogies may motivate investigation but are not evidence for feasibility. [ref-120b]
+**2. Limits of historical analogies.** [Bardeen](https://www.nobelprize.org/uploads/2018/06/bardeen-lecture.pdf) describes the development of the point-contact transistor. [Bednorz and Müller](https://www.nobelprize.org/uploads/2018/06/bednorz-muller-lecture.pdf) recount their search for superconductivity in copper oxides. We see no basis in either history for assigning a probability that materials advances will overcome the source constraints of a proposed metric. [ref-120b]
 
 **3. Casimir measurements do not define a warp-material roadmap.** They support boundary-dependent vacuum stress in specific geometries; they neither create a stockpileable substance nor justify a fixed amplification factor. [ref-120c]
 
@@ -765,9 +760,9 @@ The following represent the most significant gaps in our understanding:
 
 2. **Modified gravity theories:** Frameworks beyond standard GR (e.g., f(R) gravity, scalar-tensor theories) may relax energy conditions for warp geometries. This is an active area of theoretical research.
 
-3. **Compact fusion:** While the path to commercial fusion is long, even partial success in compact reactor design (e.g., HTS tokamaks) would dramatically advance the energy-density frontier.
+3. **Compact fusion.** Compare net electrical output per unit of total system mass and the heat that the complete system must reject.
 
-4. **Laboratory analogues.** Superconducting circuits and transformation optics probe electromagnetic fields under prescribed boundary conditions. Steinhauer (2016) reported correlations across an acoustic horizon in an atomic Bose–Einstein condensate. [ref-121] These systems test different models. None demonstrates a source for a propulsion metric in general relativity.
+4. **Laboratory analogues.** Superconducting circuits and transformation optics probe electromagnetic fields under prescribed boundary conditions. Steinhauer (2016) reported correlations across an acoustic horizon in an atomic Bose–Einstein condensate. [Barceló et al.](https://arxiv.org/pdf/gr-qc/0505065v4#page=125) explain why the condensate’s equations of motion differ from Einstein’s field equations. [ref-121] None demonstrates a source for a propulsion metric in general relativity.
 
 ### 8.4 What Would Constitute Definitive Evidence
 
@@ -898,11 +893,11 @@ $$
 
 The terms denote electromagnetic fields, boundary plasma, shell material, an interior support medium and a possible semiclassical correction. A source model must supply their dynamics and show that their sum is conserved and agrees with the tensor required by the metric. The decomposition is our proposal. A momentum budget must specify the system boundary and any external fluxes.
 
-These are our analogies from the unpublished compilation. Reports of silence or pressure suggest an acoustic boundary, small luminous spheres suggest probes or localized fields, and suspension suggests a freely falling interior. We associate hoods, viscous material and head pressure with a hypothetical life-support interface and a large cylinder with a carrier for power, control and deployment. These analogies supply no measured parameters or evidence for a shared cause. [ref-131]
+We use two analogies as thought experiments. Silence could motivate a question about sound transmission, and a sensation of suspension could motivate a free-fall model. The unpublished notes are unavailable for independent checking. We assign no frequency, measured parameter or common cause to these motifs. [ref-131]
 
 ### 9.8 A Trial Geometry for an Oblate Shell
 
-Disc and oval silhouettes, curved interiors, smooth hulls and luminous bands motivate a trial oblate geometry of our choosing. [ref-132] An apparent outline also depends on the observer and light propagation (Section 3.3.1). We choose the aspect ratio and centre the spatial coordinates on the shell. Set
+We choose an oblate geometry to illustrate a possible oval outline. The notes cannot determine a shape or axis ratio. [ref-132] An apparent outline also depends on the observer and light propagation (Section 3.3.1). We choose the aspect ratio and centre the spatial coordinates on the shell. Set
 
 $$
 \chi^2 = \frac{x^2+y^2}{R_\perp^2} + \frac{z^2}{R_z^2}, \qquad
@@ -967,7 +962,7 @@ $$
 \Pi_{\mathrm{EMI}} = \frac{|\mathcal{E}_{\mathrm{ind}}|}{\mathcal{E}_{\mathrm{crit}}},
 $$
 
-Specify the circuit response and disturbance waveform before assigning a positive threshold $\mathcal{E}_{\mathrm{crit}}$. Induction offers a test of one coupling mechanism. Buzzing and light emission would each need a separate model. [ref-135]
+Specify the circuit response and disturbance waveform before assigning a positive threshold $\mathcal{E}_{\mathrm{crit}}$. Induction offers a test of one coupling mechanism. This ratio is our proposed diagnostic. The notes supply neither the threshold nor a link between induction, buzzing and light emission.
 
 ### 9.10 Missing-Time Decomposition and Non-Claims
 
@@ -1015,7 +1010,7 @@ Clancy et al. studied errors in word-list recall and recognition in groups defin
 | Hawking radiation | 霍金輻射 | Thermal radiation emitted by black holes due to quantum effects near the event horizon |
 | Heavy water | 重水（D₂O） | Water in which hydrogen is replaced by deuterium |
 | Hypersonic | 極音速（高超音速） | Speeds exceeding Mach 5 |
-| Lawson criterion | 勞森判據 | The condition for self-sustaining fusion: minimum product of density and confinement time |
+| Lawson criterion | 勞森判據 | A condition for fusion energy balance. The required density–confinement time product depends on fuel, temperature, losses and the gain target. |
 | Metamaterial | 超穎材料 | An artificial material whose electromagnetic response depends on its engineered structure and its constituents. |
 | Metric tensor | 度規張量 | Mathematical object defining distances and angles in spacetime |
 | Morris-Thorne metric | 莫里斯-索恩度規 | Mathematical framework for traversable wormholes |
@@ -1026,7 +1021,7 @@ Clancy et al. studied errors in word-list recall and recognition in groups defin
 | Strange matter | 奇異物質（奇夸克物質） | Hypothetical matter containing up, down, and strange quarks in equilibrium |
 | Stress-energy tensor | 應力-能量張量 | Mathematical object encoding the density and flux of energy and momentum in spacetime |
 | Supercavitation | 超空蝕 | Creating a gas cavity around an underwater vehicle to reduce drag |
-| Terahertz (THz) | 太赫茲 | Electromagnetic frequency band between microwave and infrared (0.1–10 THz) |
+| Terahertz (THz) | 太赫茲 | We use 0.1–10 THz as the working interval for this assessment. |
 | Transmedium | 跨介質 | Capability to operate across multiple physical media (air, water, space) |
 | Traversable wormhole | 可穿越蟲洞 | A topological shortcut through spacetime that permits passage |
 | Tritium | 氚（超重氫） | Hydrogen isotope with one proton and two neutrons |
@@ -1055,7 +1050,7 @@ $$ds^2 = -e^{2\Phi(r)} c^2 dt^2 + \frac{dr^2}{1 - b(r)/r} + r^2 d\Omega^2$$
 **5. Gravitational Light Deflection**
 $$\theta = \frac{4GM}{c^2 b}$$
 
-**6. Lawson Criterion**
+**6. Lawson criterion for the D–T model of Section 4.2, neglecting radiation losses**
 $$n \tau_E \ge \frac{12 k_B T}{E_{ch} \langle\sigma v\rangle}$$
 
 **7. Unruh Temperature**
@@ -1074,7 +1069,7 @@ $$E = mc^2$$
 
 ## Appendix C: Complete DIRD List
 
-Entries 01–37 use the [release archive’s file order](https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/). The [2018 DIA letter and attachment list](https://documents.theblackvault.com/documents/dia/dia-aatip-reports.pdf) use a different order. We show the additional item as entry 38. For #13, the [alternate title page](https://documents.theblackvault.com/documents/Warp_Drive_Dark_Energy_1525479960070_41686974_ver1.0.pdf#page=2) names both Obousy and Davis.
+Entries 01–37 use the [release archive’s file order](https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/). The [2018 DIA letter and attachment list](https://documents.theblackvault.com/documents/dia/dia-aatip-reports.pdf) use a different order. The letter identifies items 37 and 38 as versions of one study. We list the additional version as entry 38. For archive #13 (letter item 19), the [alternate title page](https://documents.theblackvault.com/documents/Warp_Drive_Dark_Energy_1525479960070_41686974_ver1.0.pdf#page=2) names both Obousy and Davis.
 
 | # | Title | Author(s) |
 |---|-------|-----------|
@@ -1115,7 +1110,7 @@ Entries 01–37 use the [release archive’s file order](https://documents2.theb
 | 35 | Quantum Computing and Utilizing Organic Molecules in Automation Technology | R. Genik |
 | 36 | Quantum Tomography of Negative Energy States in the Vacuum | E. Davis |
 | 37 | Aneutronic Fusion Propulsion II | W. Culbreth |
-| 38 | State of the Art and Evolution of High-Energy Laser Weapons (SECRET/NOFORN version; unreleased) | J. Albertine |
+| 38 | State of the Art and Evolution of High-Energy Laser Weapons (SECRET/NOFORN version, absent from this release) | J. Albertine |
 
 *DIA’s [FOIA-00159-2018 response](https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/FOIA%2000159-2018.pdf) records 37 partially disclosed documents totaling 1,473 pages. Entry 38 was outside this release.*
 
@@ -1177,6 +1172,12 @@ The generic label “warp bubble” is not yet a sufficiently specified empirica
 ## Appendix F. What the sources support
 
 [Read the source-by-source audit](source-audit.md). Each entry separates the material inspected from the claim it supports and lists the original and revised note IDs. The ratings concern the draft before correction. They do not rate the truth of an entire paper or the likelihood of a reported event.
+
+---
+
+## Appendix G. Auxiliary evidence
+
+[Read the 49 auxiliary assessments](auxiliary-audit.md). The review separates identified works, replacement evidence and claims that could not be traced. It records the original and revised note IDs for each entry.
 
 ---
 
@@ -1294,7 +1295,7 @@ The authors retain responsibility for scientific judgments and conclusions. AI a
 
 ### Data Verification
 
-The 44 active records include two entries for the same Nimitz scenario. The withdrawn ratio (s03-004) remains in the archive. The historical 42/45 flag counted source checks. Source support, evidence type and calculation status now have separate fields. None of these counts measures the fraction of UAP reports confirmed. See the [verification report](verification-report.md) for the following checks.
+The 40 active records include two entries for the same Nimitz scenario. Five withdrawn records retain their IDs and reasons for withdrawal. The historical 42/45 flag counted source checks. Source support, evidence type and calculation status now have separate fields. None of these counts measures the fraction of UAP reports confirmed. See the [verification report](verification-report.md) for the following checks.
 
 - Source provenance and reliability tier for all 75 bibliography entries
 - Cross-referencing of numerical values against peer-reviewed publications
@@ -1317,7 +1318,7 @@ We, the undersigned authors, certify that:
 
 1. This document is an original work of independent scientific analysis produced in collaboration with AI tools (Claude (Anthropic), Codex, GPT-5.4).
 2. No classified, proprietary, or restricted information was used in its preparation.
-3. The source review in Appendix F identifies the accessible evidence and gaps. An unpublished compilation informs the illustrative assumptions in Sections 9.7–9.10.
+3. The reviews in Appendices F and G identify the accessible evidence and gaps. An unpublished compilation informs the illustrative assumptions in Sections 9.7–9.10.
 4. The source review distinguishes published results from our calculations and conjectures. Some source passages remain inaccessible.
 5. Verification markers ([VERIFIED], [THEORETICAL], [SPECULATIVE], [ASSESSED]) accurately reflect the evidential status of each claim as of the intelligence cutoff date.
 6. The human authors retain responsibility for the scientific judgments. The AI collaboration statement describes assistance with drafting, review and calculation.

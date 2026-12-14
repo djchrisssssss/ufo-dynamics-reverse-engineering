@@ -8,7 +8,7 @@
 
 ## 1. Overview
 
-[Appendix F](source-audit.md) assesses the 75 numbered references as cited in the earlier draft. The tables here count 45 numerical records after correction. Some use auxiliary sources. The two sets have different units and denominators.
+[Appendix F](source-audit.md) reviews 75 numbered sources against draft 9ba7c35. [Appendix G](auxiliary-audit.md) reviews 49 auxiliary IDs against draft 7ad8f1c. The following counts refer to 45 statistical records after revision. One record can rely on several sources.
 
 This report documents data provenance, source quality, reproducibility checks, and known limitations for quantitative claims in the UAP Physics Assessment. A source being located does not by itself validate the physical claim made from it.
 
@@ -18,9 +18,9 @@ This report documents data provenance, source quality, reproducibility checks, a
 |--------|-------|
 | Total bibliography sources | 75 |
 | Statistical records | 45 |
-| Active / withdrawn | 44 / 1 |
-| Active records with a source check on file | 44/44 |
-| Recomputed values or tables in this revision | 5 |
+| Active / withdrawn | 40 / 5 |
+| Active records with a source check on file | 40/40 |
+| Recomputed values or tables in this revision | 15 |
 | Historical audit flags (2026-11-07) | 42/45 |
 | Tracked URLs in source registry | 34 |
 | Reachable (HTTP 2xx/3xx with content) during 2026-11-07 automated spot check | 19/34 |
@@ -48,14 +48,14 @@ Each record identifies a citable source. Provenance category and claim support a
 
 ### Layer 2 — What each field establishes
 
-- `source_cross_checked` records a documented source check. The prior audit flagged 42 records. Checking the Knuth et al. citation for the two Nimitz entries brings the active count to 44. The retired `verified` field preserves the November flags only.
+- `source_cross_checked` records a documented source check. The 40 active records exclude withdrawn comparisons s02-004, s02-008 and s02-012, the s03-004 ratio and the s04-013 annual production estimate. The November flags are historical.
 - `source_support` records how well the source supports the specific claim in this review. A historical check alone leaves the result `not_assessed`.
-- `calculation_status` covers the Nimitz time sweep, ideal Casimir density, D–T specific energy and the December 2022 and April 2025 target gains. Five records are marked as recomputed. The remaining active records have no recalculation flag.
+- `calculation_status` marks 15 recalculations. These cover the Nimitz scenario, a temperature conversion, density ratio and dynamic pressure, ideal plates, six specific energies, two target gains, the ocean extrapolation and an illustrative wall-specific strength.
 - `verification_status` records the authors' evidence classification, separate from confidence. `withdrawn` excludes a record from active totals and retains the reason in `verification_note`.
 
 | Supported | Partial | Unsupported | Not assessed |
 |-----------|---------|-------------|--------------|
-| 16 | 3 | 0 | 25 |
+| 28 | 12 | 0 | 0 |
 
 [Knuth et al., Figure 3B](https://www.mdpi.com/1099-4300/21/10/939) supports the reported model mode in `s02-001`. It supplies the inputs for `s02-013`, whose alternative times are the authors’ sensitivity scenarios. Both entries refer to the same reported descent. Neither provides an independent radar measurement.
 
@@ -67,11 +67,11 @@ The [statistics schema](../../data/schemas/statistics-schema.json) allows an ISO
 
 ## 4. Per-Section Verification Summary
 
-The confidence table includes historical records. The high confidence for `s03-004` applies to the decision to withdraw the ratio.
+The confidence table includes historical records. For a withdrawn entry, confidence concerns the withdrawal decision.
 
 | Section | Records | High | Moderate | Low |
 |---------|---------|------|----------|-----|
-| s02 | 13 | 8 | 3 | 2 |
+| s02 | 13 | 11 | 0 | 2 |
 | s03 | 4 | 2 | 2 | 0 |
 | s04 | 16 | 13 | 2 | 1 |
 | s06 | 12 | 11 | 1 | 0 |
@@ -89,15 +89,15 @@ The confidence table includes historical records. The high confidence for `s03-0
 
 ### Section 4: Energy Sources
 
-- The discrepancy factor in `s04-016` depends on the cutoff convention. Its classification is theoretical with moderate confidence.
+- Weinberg (1989), Eqs. (3.5)–(3.6) and the following paragraph, supply the cutoff example in s04-015 and the cancellation precision in s04-016. They use a historical upper bound.
 - [LLNL’s shot record](https://lmf.llnl.gov/science/achieving-fusion-ignition) gives 8.6 MJ from 2.08 MJ in April 2025. The 4.13 target gain excludes the laser system’s electrical input.
 - D–T specific energy uses the IAEA reaction energy and NIST isotope masses in Section 4.
-- Vacuum energy density is theoretical (QFT calculation with Planck-scale cutoff)
+- The hydrogen–oxygen denominator includes both reactants. The DOE fission estimate is heat. The cell example is energy per cell mass. These comparisons cannot predict net electrical performance.
 
 ### Section 6: Advanced Materials
 
 - The ideal strength estimate E/10 is a theoretical scale, with moderate confidence. It does not specify a measured breaking stress.
-- Bai et al. report about 80 GPa on a tube-wall area basis and 43 GPa engineering strength for centimetre-long bundles. Supplementary Table S7 specifies the packing correction. [Taylor et al.](https://doi.org/10.1016/j.carbon.2020.07.058) report 4.2 GPa for a specific solution-spun fibre.
+- Bai et al. report about 80 GPa on a tube-wall area basis and 43 GPa engineering strength for centimetre-long bundles. Supplementary Table S7 specifies the packing correction. [Taylor et al.](https://doi.org/10.1016/j.carbon.2020.07.058) report 4.2 GPa for a specific solution-spun fibre. In a separate data example (s06-004), [Yu et al., Table 1 and text](https://utw10193.utweb.utexas.edu/Archive/RuoffsPDFs/85.pdf#page=2) supply the upper outer-wall stress of 63 GPa. We assume a wall density of 2,200 kg/m³. The result describes the hypothetical wall only.
 - Individual structure-defined SWCNTs: 25–66 GPa (Takakura et al. 2019); the former "up to 85%" defect-reduction figure does not appear in that paper and was removed
 - Graphene 130 GPa from Lee et al. (2008) in Science
 - The former comparison between the QCD coupling and macroscopic material strength was removed because dimensionless, scale-dependent couplings are not tensile-strength multipliers
@@ -118,7 +118,7 @@ The confidence table includes historical records. The high confidence for `s03-0
 
 ## 6. DIRD Collection Verification
 
-- **37 DIRDs** (1,473 pages) released by DIA under FOIA on March 25, 2022 (FOIA-00159-2018); marked UNCLASSIFIED//FOR OFFICIAL USE ONLY and withheld in part (e.g., author names) under exemptions (b)(3) and (b)(6)
+- The March 25, 2022 FOIA response identifies **37 records** (1,473 pages) with portions withheld under exemptions (b)(3) and (b)(6).
 - [DIA’s 2018 letter](https://documents.theblackvault.com/documents/dia/dia-aatip-reports.pdf) lists 38 entries. Appendix C uses the file order in the public archive and numbers the additional entry 38. The letter uses a different order. The [March 2022 response](https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/FOIA%2000159-2018.pdf) covers only 37 records.
 - Collection mirrors checked on November 7, 2026:
   - The Black Vault directory: HTTP 200

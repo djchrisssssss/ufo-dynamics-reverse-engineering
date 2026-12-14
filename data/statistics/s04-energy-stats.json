@@ -7,24 +7,24 @@
     {
       "id": "s04-001",
       "metric": "Chemical combustion specific energy (H₂-O₂)",
-      "value": 14000000.0,
+      "value": 13400000.0,
       "unit": "J/kg",
       "date": null,
       "source": {
-        "name": "Standard thermochemistry references",
-        "url": "https://webbook.nist.gov/chemistry/",
+        "name": "NIST Chemistry WebBook, water, gas-phase formation enthalpy",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Name=water&cTC=on&cTG=on",
         "doi": null,
-        "accessed": "2026-03-20"
+        "accessed": "2026-12-14"
       },
-      "context": "Baseline: stoichiometric H2-O2 propellant mixture (~13.4 MJ/kg LHV, ~15.9 MJ/kg HHV per kg of mixture). Some chemical reactions (e.g., Be-O2, Li-F2) exceed this per kg of reactants.",
+      "context": "Stoichiometric mixture producing water vapour. Both hydrogen and oxygen count towards reactant mass.",
       "confidence": "high",
-      "verification_status": "verified",
+      "verification_status": "theoretical",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
-      "calculation_status": "not_checked",
+      "source_support": "partial",
+      "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Standard thermochemical value; widely reproduced in literature"
+      "verification_note": "241826 J/mol divided by 0.0180153 kg/mol. Ratios use the unrounded result."
     },
     {
       "id": "s04-002",
@@ -33,20 +33,20 @@
       "unit": "J/kg",
       "date": null,
       "source": {
-        "name": "Nuclear physics data tables",
-        "url": "https://www.nndc.bnl.gov/",
+        "name": "DOE Fundamentals Handbook vol. 1, Tables 6–7 and following paragraph",
+        "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1019-93_VOL1.pdf#page=85",
         "doi": null,
-        "accessed": "2026-03-20"
+        "accessed": "2026-12-14"
       },
-      "context": "Approximately 6 × 10⁶ times chemical combustion energy density. Basis of commercial nuclear fission power.",
+      "context": "Approximate reactor heat per thermal-neutron fission in the DOE accounting, including capture gamma rays and excluding escaping neutrino energy. This is thermal energy before electrical conversion.",
       "confidence": "high",
-      "verification_status": "verified",
+      "verification_status": "theoretical",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
-      "calculation_status": "not_checked",
+      "source_support": "partial",
+      "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Cross-referenced with IAEA Nuclear Data Services"
+      "verification_note": "200 MeV divided by approximately 235 u of uranium-235."
     },
     {
       "id": "s04-003",
@@ -56,11 +56,11 @@
       "date": null,
       "source": {
         "name": "IAEA Technical Reports Series 357, D-T Q-value",
-        "url": "https://nds.iaea.org/publications/tecdocs/technical-reports-series-357.pdf#page=59",
+        "url": "https://nds.iaea.org/records/a8fmf-nx198/files/technical-reports-series-357.pdf?download=1#page=59",
         "doi": null,
         "accessed": "2026-12-14"
       },
-      "context": "Approximately 2.4 × 10^7 times the listed hydrogen-oxygen value. Reactor gain, efficiency, breeding, shielding, mass, and heat rejection determine usable system performance.",
+      "context": "Approximately 2.5 × 10^7 times the listed hydrogen-oxygen value. Reactor gain, efficiency, breeding, shielding, mass, and heat rejection determine usable system performance.",
       "confidence": "high",
       "verification_status": "verified",
       "source_cross_checked": true,
@@ -77,20 +77,20 @@
       "unit": "J/kg",
       "date": null,
       "source": {
-        "name": "Nuclear physics data tables",
-        "url": "https://www.nndc.bnl.gov/",
+        "name": "EFDA, Maisonnier, Fusion Reaction, slide 7",
+        "url": "https://aries.pppl.gov/LIB/MEETINGS/0407-Erice/Maisonnier.pdf#page=7",
         "doi": null,
-        "accessed": "2026-03-20"
+        "accessed": "2026-12-14"
       },
-      "context": "In Winterberg’s ignition model the D-D temperature estimate is about ten times the D-T estimate. The ratio depends on the ignition criterion and plasma conditions.",
+      "context": "Primary reactions only. Equal branch weighting is an assumption.",
       "confidence": "high",
-      "verification_status": "verified",
+      "verification_status": "theoretical",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
-      "calculation_status": "not_checked",
+      "source_support": "partial",
+      "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Standard nuclear physics value"
+      "verification_note": "Mean of 3.27 and 4.03 MeV divided by the mass of two D atoms (2.01410177812 u each)."
     },
     {
       "id": "s04-005",
@@ -99,20 +99,20 @@
       "unit": "J/kg",
       "date": null,
       "source": {
-        "name": "Nuclear physics data tables",
-        "url": "https://www.nndc.bnl.gov/",
-        "doi": null,
-        "accessed": "2026-03-20"
+        "name": "Scientific Reports 6, 21202, primary reaction",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4756368/",
+        "doi": "10.1038/srep21202",
+        "accessed": "2026-12-14"
       },
-      "context": "The primary p-B11 branch produces three alpha particles and 8.7 MeV, allowing a possible direct-conversion route. Secondary reactions and impurities still produce a residual neutron field. Reactor-relevant temperatures are of order 1e9 K and ignition remains undemonstrated.",
+      "context": "Primary reaction only. Secondary reactions and the efficiency of power conversion are outside this calculation.",
       "confidence": "high",
-      "verification_status": "verified",
+      "verification_status": "theoretical",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
-      "calculation_status": "not_checked",
+      "source_support": "partial",
+      "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Primary reaction Q-value and products are established. 'Aneutronic' describes the dominant branch and must not be interpreted as zero neutron production in a reactor plasma."
+      "verification_note": "8.7 MeV divided by approximately 12 u of combined reactants."
     },
     {
       "id": "s04-006",
@@ -121,20 +121,20 @@
       "unit": "J/kg",
       "date": null,
       "source": {
-        "name": "E = mc² (Einstein 1905)",
-        "url": "https://doi.org/10.1002/andp.19053221004",
-        "doi": "10.1002/andp.19053221004",
-        "accessed": "2026-03-20"
+        "name": "NIST CODATA, speed of light in vacuum",
+        "url": "https://physics.nist.gov/cuu/Constants/Value/c.html",
+        "doi": null,
+        "accessed": "2026-12-14"
       },
-      "context": "Theoretical maximum for mass-to-energy conversion. Per kg of total annihilated mass (matter + antimatter); equivalent to ~1.8 × 10^17 J per kg of antimatter carried. In proton–antiproton annihilation a large fraction is carried away by neutrinos and is not usable. Antimatter production rate globally is ~nanograms/year.",
+      "context": "Complete conversion of the combined matter and antimatter rest mass.",
       "confidence": "high",
-      "verification_status": "verified",
+      "verification_status": "theoretical",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
-      "calculation_status": "not_checked",
+      "source_support": "partial",
+      "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Direct consequence of mass-energy equivalence"
+      "verification_note": "Square the speed of light in m/s (299792458) and round to one significant figure."
     },
     {
       "id": "s04-007",
@@ -144,7 +144,7 @@
       "date": null,
       "source": {
         "name": "IAEA Technical Reports Series 357, D-T Q-value",
-        "url": "https://nds.iaea.org/publications/tecdocs/technical-reports-series-357.pdf#page=59",
+        "url": "https://nds.iaea.org/records/a8fmf-nx198/files/technical-reports-series-357.pdf?download=1#page=59",
         "doi": null,
         "accessed": "2026-12-14"
       },
@@ -227,68 +227,63 @@
     {
       "id": "s04-011",
       "metric": "Deuterium concentration in seawater",
-      "value": 34,
+      "value": 33,
       "unit": "g/m³",
       "date": null,
       "source": {
-        "name": "Oceanographic data (1 in 6420 hydrogen atoms is deuterium)",
-        "url": "https://www.iaea.org/topics/isotope-hydrology",
+        "name": "ITER FAQ, Will fusion run out of fuel?",
+        "url": "https://www.iter.org/faqs",
         "doi": null,
-        "accessed": "2026-03-20"
+        "accessed": "2026-12-14"
       },
-      "context": "Deuterium is abundant: 1 in every 6,420 hydrogen atoms in ocean water (D/H ≈ 156 ppm), i.e. ~34 g of deuterium per m³ of seawater; consistent with the ~4.6e13 t ocean total in s04-012.",
+      "context": "Approximate concentration used to estimate a global inventory.",
       "confidence": "high",
       "verification_status": "verified",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
+      "source_support": "supported",
       "calculation_status": "not_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "IAEA isotope hydrology data; standard oceanographic measurement"
+      "verification_note": "ITER gives 33 grams per cubic metre of seawater."
     },
     {
       "id": "s04-012",
       "metric": "Total deuterium in Earth's oceans",
-      "value": "4.6e13",
+      "value": 44000000000000.0,
       "unit": "tonnes",
       "date": null,
       "source": {
-        "name": "Derived from ocean volume and deuterium concentration",
-        "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-water",
+        "name": "NOAA National Ocean Service, ocean volume",
+        "url": "https://oceanservice.noaa.gov/facts/wherewater.html",
         "doi": null,
-        "accessed": "2026-03-20"
+        "accessed": "2026-12-14"
       },
-      "context": "Enough to power DD fusion for billions of years at current global energy consumption rates.",
+      "context": "Uniform concentration extrapolation. Recoverability and energy supply duration are unknown.",
       "confidence": "high",
-      "verification_status": "verified",
+      "verification_status": "theoretical",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
-      "calculation_status": "not_checked",
+      "source_support": "partial",
+      "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Calculated from ocean volume (~1.335 × 10⁹ km³) and deuterium concentration"
+      "verification_note": "Multiply 1.335 × 10^9 km³ by 10^9 m³/km³ and 33 g/m³ (s04-011), then divide by 10^6 g/tonne."
     },
     {
       "id": "s04-013",
       "metric": "Global tritium production from CANDU reactors",
-      "value": 4,
-      "unit": "kg/year (approximate)",
+      "value": "not defined",
+      "unit": "kg/year",
       "date": "2024",
-      "source": {
-        "name": "CANDU reactor tritium production data",
-        "url": "https://www.cnl.ca/",
-        "doi": null,
-        "accessed": "2026-03-20"
-      },
-      "context": "Tritium supply bottleneck is a key limitation for DT fusion. Half-life of 12.3 years further constrains stockpiling.",
+      "source": "The draft cited an unspecified category and a general institutional homepage.",
+      "context": "No dated global production record was identified.",
       "confidence": "moderate",
-      "verification_status": "verified",
-      "source_cross_checked": true,
-      "source_support": "not_assessed",
-      "calculation_status": "not_checked",
-      "withdrawn": false,
+      "verification_status": "assessed",
+      "source_cross_checked": false,
+      "source_support": "not_applicable",
+      "calculation_status": "not_applicable",
+      "withdrawn": true,
       "verified": true,
-      "verification_note": "Estimated from published CANDU heavy water reactor data; exact figures vary by source"
+      "verification_note": "Withdrawn. A general description of CANDU by-products cannot support the draft estimate of 4 kg/year. The historical verified flag is retained."
     },
     {
       "id": "s04-014",
@@ -297,64 +292,64 @@
       "unit": "years",
       "date": null,
       "source": {
-        "name": "Nuclear Data Evaluation, NNDC",
-        "url": "https://www.nndc.bnl.gov/",
+        "name": "Canadian Nuclear Safety Commission, INFO-0766, section 1.1",
+        "url": "https://www.cnsc-ccsn.gc.ca/eng/nuclear-safety-security/science-research-health/health/tritium/standards-and-guidelines-for-tritium-in-drinking-water/",
         "doi": null,
-        "accessed": "2026-03-20"
+        "accessed": "2026-12-14"
       },
-      "context": "Radioactive decay: ³H → ³He + e⁻ + ν̄ₑ. Constrains tritium stockpiling for DT fusion.",
+      "context": "Physical decay half-life of tritium.",
       "confidence": "high",
       "verification_status": "verified",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
+      "source_support": "supported",
       "calculation_status": "not_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Standard nuclear data; precisely measured"
+      "verification_note": "The regulator gives 12.3 years and identifies CANDU as one source of tritium."
     },
     {
       "id": "s04-015",
-      "metric": "Quantum vacuum energy theoretical density",
-      "value": "~4.6e113",
-      "unit": "J/m³",
+      "metric": "Illustrative one-field zero-point term at the reduced Planck cutoff",
+      "value": 2e+71,
+      "unit": "GeV^4 (natural units)",
       "date": null,
       "source": {
-        "name": "QFT calculation (Planck-scale cutoff)",
+        "name": "S. Weinberg, The cosmological constant problem (1989), Section III, Eqs. (3.5)–(3.6) and following paragraph",
         "url": "https://doi.org/10.1103/RevModPhys.61.1",
         "doi": "10.1103/RevModPhys.61.1",
-        "accessed": "2026-03-20"
+        "accessed": "2026-12-14"
       },
-      "context": "Naive QFT calculation with a Planck-scale cutoff; roughly 1e123 times the observed dark-energy density (~6e-10 J/m³). The commonly quoted ~1e120 depends on the cutoff convention.",
+      "context": "Weinberg sets hbar = c = 1 and uses a wave number cutoff of order (8 pi G)^(-1/2).",
       "confidence": "low",
       "verification_status": "theoretical",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
+      "source_support": "supported",
       "calculation_status": "not_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "Theoretical calculation; the discrepancy with observation is itself well-verified"
+      "verification_note": "Eq. (3.6) specifies this model-dependent estimate. It does not measure usable power."
     },
     {
       "id": "s04-016",
-      "metric": "Cosmological constant discrepancy factor",
-      "value": "~1e120",
-      "unit": "dimensionless",
+      "metric": "Precision of cancellation required in the 1989 example",
+      "value": ">118",
+      "unit": "decimal places",
       "date": null,
       "source": {
-        "name": "Weinberg (1989) Reviews of Modern Physics",
+        "name": "S. Weinberg, The cosmological constant problem (1989), Section III, Eqs. (3.5)–(3.6) and following paragraph",
         "url": "https://doi.org/10.1103/RevModPhys.61.1",
         "doi": "10.1103/RevModPhys.61.1",
-        "accessed": "2026-03-20"
+        "accessed": "2026-12-14"
       },
-      "context": "One of the deepest unsolved problems in physics. Ratio of theoretical vacuum energy to observed dark energy. The commonly quoted ~1e120 depends on the cutoff convention; a Planck-scale cutoff (~4.6e113 J/m³, s04-015) compared with the observed dark-energy density (~6e-10 J/m³) gives roughly 1e123.",
+      "context": "Compare the contribution in s04-015 with the then upper bound of about 1e-47 GeV^4 on the absolute total.",
       "confidence": "moderate",
       "verification_status": "theoretical",
       "source_cross_checked": true,
-      "source_support": "not_assessed",
+      "source_support": "supported",
       "calculation_status": "not_checked",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "This conventional order of magnitude depends on the assumed ultraviolet cutoff. It is distinct from the ratio obtained using the specific cutoff in s04-015."
+      "verification_note": "The paragraph following Eq. (3.6) describes the required cancellation. It uses the historical bound, not a modern measurement of dark energy."
     }
   ]
 }

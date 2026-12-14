@@ -5,6 +5,7 @@ identifies the relevant observable even if a translation changed independently.
 """
 from __future__ import annotations
 
+import csv
 import json
 import re
 from collections import Counter
@@ -33,7 +34,25 @@ def normalized(text: str) -> str:
     return text.replace("J/m^{3}", "J/m³").replace("**", "")
 
 
+def energy_rows(raw):
+    """Read the last two columns of §4.1 in Markdown or LaTeX."""
+    powers = "⁰¹²³⁴⁵⁶⁷⁸⁹"
+    table = str.maketrans(powers, "0123456789")
+    text = re.sub(r"×\s*10([" + powers + r"]+)", lambda m: "e" + m[1].translate(table), raw)
+    text = re.sub(r"\\times10\^\{(\d+)\}", r"e\1", text)
+    text = text.replace(r"{\sim}", "").replace(r"\times", "×").replace("$", "")
+    return [(float(v + exp), float(r.replace(" ", ""))) for v, exp, r in re.findall(
+        r"[|&]\s*~?(\d+(?:\.\d+)?)\s*(e\d+)\s*[|&]\s*~?(\d+(?:\.\d+)?(?:\s*e\d+)?)×\s*(?:\||\\\\)",
+        text)]
+
+
 def check_edition(name, raw, expected, peak, errors):
+    if energy_rows(raw) != model.energy_comparison():
+        errors.append(f"{name} §4.1 specific energies or chemical ratios disagree")
+    cutoff = next((p for p in raw.split("\n\n") if "10.1103/RevModPhys.61.1" in p), "")
+    for value in (r"\Lambda^4/(16\pi^2)", r"2\times10^{71}", r"10^{-47}", "118"):
+        if value not in cutoff:
+            errors.append(f"{name} missing §4.6 cutoff example {value}")
     text = normalized(raw)
     table = TABLE.findall(text)
     rows = [(t, f"{a:,}") for t, a in expected.items()]
@@ -104,7 +123,9 @@ def check_records(root, expected, errors):
         "s03-002": (round(model.casimir(), 8), "J/m^3"),
         "s03-003": (-6.2e62, "kg mass-equivalent per unit v_b (v_b in units of c)"),
         "s03-004": ("not defined", "model-dependent"),
-        "s04-003": (float(f"{model.dt_specific_energy():.3g}"), "J/kg"),
+        **model.auxiliary_values(),
+        "s04-015": (2e71, "GeV^4 (natural units)"),
+        "s04-016": (">118", "decimal places"),
         "s04-007": (17.6, "MeV"),
         "s04-008": (model.target_gains()[0], "dimensionless (target gain)"),
         "s04-009": (model.target_gains()[-1], "dimensionless (target gain)"),
@@ -117,10 +138,11 @@ def check_records(root, expected, errors):
     mass = stats.get("s03-003", {}).get("value")
     if isinstance(mass, (int, float)) and f"{abs(mass) * model.C**2:.1e}" != "5.6e+79":
         errors.append("§7.2 incorrect conversion of mass equivalent to joules")
-    if not stats.get("s03-004", {}).get("withdrawn"):
-        errors.append("s03-004 must stay withdrawn")
+    for sid in ("s02-004", "s02-008", "s02-012", "s03-004", "s04-013"):
+        if not stats.get(sid, {}).get("withdrawn"):
+            errors.append(f"{sid} must stay withdrawn")
     recomputed = {s for s, row in stats.items() if row.get("calculation_status") == "recomputed"}
-    if recomputed != {"s02-013", "s03-002", "s04-003", "s04-008", "s04-009"}:
+    if recomputed != {"s02-013", "s03-002", "s04-008", "s04-009", *model.auxiliary_values()}:
         errors.append("Update the implemented recalculations and their status together")
 
 
@@ -168,6 +190,14 @@ def validate_science(root: Path) -> list[str]:
     expected = {str(t): round(model.leg_g(t)) for t in model.TIMES}
     peak = round(model.mode_g(), -1)
     check_records(root, expected, errors)
+    with (root / "data/comparisons/energy-density-comparison.csv").open(newline="") as f:
+        try:
+            energy_csv = [(float(r["specific_energy_j_per_kg"]), float(r["ratio_to_chemical"]))
+                          for r in csv.DictReader(f)]
+        except (KeyError, ValueError, TypeError):
+            energy_csv = []
+    if energy_csv != model.energy_comparison():
+        errors.append("energy-density-comparison.csv disagrees with §4.1 calculations")
     texts = {rel: (root / rel).read_text() for rel in EDITIONS}
     for name, raw in texts.items():
         check_edition(name, raw, expected, int(peak), errors)
