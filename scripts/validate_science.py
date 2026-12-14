@@ -6,6 +6,7 @@ identifies the relevant observable even if a translation changed independently.
 from __future__ import annotations
 
 import csv
+import datetime
 import json
 import re
 from collections import Counter
@@ -20,6 +21,8 @@ else:
     import validate_section9
 
 EDITIONS = ("docs/en/full-text.md", "docs/zh-TW/full-text.md", "latex/main.tex")
+ARCHIVED_DOIS = ("10.5281/zenodo.19138271", "10.5281/zenodo.19139870")  # v1.1.0, v1.1.1
+DRAFT_MARKER = re.compile(r"working revision|unreleased revision|尚未發行|工作稿修訂", re.I)
 TABLE = re.compile(
     r"^\s*\|?\s*(\d+\.\d+)\s*(?:s|秒)\s*[(（][^|&\n]*[|&]\s*"
     r"(?:\\sim)?\s*([\d,]+)\s*g\s*(?:\||\\\\)\s*$", re.MULTILINE
@@ -197,7 +200,51 @@ def check_metadata(root, texts, errors):
             errors.append(f"README.md {label}: expected {row}")
 
 
-def validate_science(root: Path) -> list[str]:
+def check_release(root, texts, tag, errors):
+    """Release-only checks. A draft has no version, date or version DOI and skips them."""
+    cff = yaml.safe_load((root / "CITATION.cff").read_text())
+    zen = json.loads((root / ".zenodo.json").read_text())
+    version = tag[1:]
+    if (not re.fullmatch(r"v\d+\.\d+\.\d+", tag)
+            or cff.get("version") != version or zen.get("version") != version):
+        errors.append(f"Release version must be {version} in CFF and Zenodo")
+    date = str(cff.get("date-released") or "")
+    try:
+        datetime.date.fromisoformat(date)
+    except ValueError:
+        errors.append("Release date missing or malformed in CFF")
+    if zen.get("publication_date") != date:
+        errors.append("Release date differs in CFF and Zenodo")
+    cite = cff.get("preferred-citation") or {}
+    doi = str(cite.get("doi") or "")
+    listed = [item.get("value") for item in cff.get("identifiers", [])]
+    if (not re.fullmatch(r"10\.5281/zenodo\.\d+", doi) or doi == cff["doi"]
+            or doi in ARCHIVED_DOIS or doi not in listed):
+        errors.append("Version DOI missing, reused from the series or an archived version, "
+                      "or absent from CFF identifiers")
+    people = [a["given-names"] + " " + a["family-names"] for a in cff["authors"]]
+    cited = [a.get("given-names", "") + " " + a.get("family-names", "")
+             for a in cite.get("authors", [])]
+    if (cited != people or cite.get("title") != cff["title"] or cite.get("version") != version
+            or str(cite.get("date-released") or "") != date):
+        errors.append("preferred-citation authors, title, version or date differ from CFF")
+    # LICENSE names the copyright holders independently of the citation metadata.
+    holders = re.search(r"Copyright \(c\) \d{4} (.+)", (root / "LICENSE").read_text())
+    if not holders or holders.group(1) != " and ".join(people):
+        errors.append("LICENSE copyright holders differ from CFF authors")
+    if f"## [{version}] — {date}" not in (root / "CHANGELOG.md").read_text():
+        errors.append(f"CHANGELOG.md has no [{version}] entry dated {date}")
+    if "unreleased" in str(cff.get("message", "")).lower():
+        errors.append("CFF message still describes an unreleased manuscript")
+    for name, raw in texts.items():
+        for value in filter(None, (tag, date, doi)):
+            if value not in raw:
+                errors.append(f"{name} missing release detail: {value}")
+        if DRAFT_MARKER.search(raw):
+            errors.append(f"{name} still carries a draft marker")
+
+
+def validate_science(root: Path, release: str | None = None) -> list[str]:
     errors = []
     expected = {str(t): round(model.leg_g(t)) for t in model.TIMES}
     peak = round(model.mode_g(), -1)
@@ -228,4 +275,6 @@ def validate_science(root: Path) -> list[str]:
             errors.append(f"Missing LaTeX citation {key}")
     texts["README.md"] = (root / "README.md").read_text()
     check_metadata(root, texts, errors)
+    if release:
+        check_release(root, texts, release, errors)
     return errors

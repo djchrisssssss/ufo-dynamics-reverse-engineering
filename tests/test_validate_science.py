@@ -5,7 +5,8 @@ import unittest
 from pathlib import Path
 
 from scripts import science as model
-from scripts.validate_science import EDITIONS, check_edition, check_metadata, check_records
+from scripts.validate_science import (EDITIONS, check_edition, check_metadata, check_records,
+                                      check_release)
 
 ROOT = Path(__file__).resolve().parents[1]
 ROWS = {"0.78": 5719, "1.0": 3479, "1.5": 1546, "2.0": 870}
@@ -95,6 +96,78 @@ class ManuscriptTests(unittest.TestCase):
         errors = []
         check_metadata(ROOT, texts, errors)
         self.assertTrue(any("latex/main.tex missing author detail" in e for e in errors), errors)
+
+
+SERIES, VERSION_DOI = "10.5281/zenodo.19138270", "10.5281/zenodo.99999999"
+RELEASE = {
+    "CITATION.cff": f"""title: "Paper"
+message: "Cite the version DOI."
+authors:
+  - {{family-names: "Lai", given-names: "Kris"}}
+  - {{family-names: "Tihoc", given-names: "Andrei"}}
+version: "9.9.9"
+date-released: "2031-01-02"
+doi: "{SERIES}"
+identifiers:
+  - {{type: doi, value: "{SERIES}"}}
+  - {{type: doi, value: "{VERSION_DOI}"}}
+preferred-citation:
+  type: generic
+  title: "Paper"
+  authors:
+    - {{family-names: "Lai", given-names: "Kris"}}
+    - {{family-names: "Tihoc", given-names: "Andrei"}}
+  version: "9.9.9"
+  date-released: "2031-01-02"
+  doi: "{VERSION_DOI}"
+""",
+    ".zenodo.json": '{"version": "9.9.9", "publication_date": "2031-01-02"}',
+    "LICENSE": "Copyright (c) 2031 Kris Lai and Andrei Tihoc\n",
+    "CHANGELOG.md": "## [9.9.9] — 2031-01-02\n",
+    "paper.md": f"Version v9.9.9, released 2031-01-02. Version DOI {VERSION_DOI}.\n",
+}
+TIHOC = '  - {family-names: "Tihoc", given-names: "Andrei"}\n'
+
+
+class ReleaseTests(unittest.TestCase):
+    def errors(self, name=None, old="", new="", tag="v9.9.9"):
+        files = dict(RELEASE)
+        if name:
+            self.assertIn(old, files[name])
+            files[name] = files[name].replace(old, new)
+        with tempfile.TemporaryDirectory() as tmp:
+            for rel, raw in files.items():
+                (Path(tmp) / rel).write_text(raw)
+            errors = []
+            check_release(Path(tmp), {"paper.md": files["paper.md"]}, tag, errors)
+        return errors
+
+    def test_complete_release_passes(self):
+        self.assertEqual(self.errors(), [])
+
+    def test_tag_must_match_the_declared_version(self):
+        self.assertTrue(any("Release version" in e for e in self.errors(tag="v9.9.8")))
+
+    def test_incomplete_or_inconsistent_release_is_rejected(self):
+        cases = [
+            ("CITATION.cff", '\nversion: "9.9.9"', "", "Release version"),
+            (".zenodo.json", '"version": "9.9.9", ', "", "Release version"),
+            ("CITATION.cff", '\ndate-released: "2031-01-02"', "", "Release date missing"),
+            (".zenodo.json", ', "publication_date": "2031-01-02"', "", "Release date differs"),
+            ("CITATION.cff", f'  doi: "{VERSION_DOI}"', f'  doi: "{SERIES}"', "Version DOI"),
+            ("CITATION.cff", VERSION_DOI, "10.5281/zenodo.19139870", "Version DOI"),
+            ("CITATION.cff", f'  - {{type: doi, value: "{VERSION_DOI}"}}\n', "", "Version DOI"),
+            ("CITATION.cff", "  " + TIHOC, "", "preferred-citation authors"),
+            ("CITATION.cff", TIHOC.strip(), "", "LICENSE copyright holders"),
+            ("CHANGELOG.md", "[9.9.9]", "[Unreleased]", "CHANGELOG.md has no"),
+            ("CITATION.cff", "Cite the version DOI.", "Unreleased manuscript.", "CFF message"),
+            ("paper.md", VERSION_DOI, SERIES, "missing release detail"),
+            ("paper.md", "Version v9.9.9", "Working revision", "draft marker"),
+        ]
+        for name, old, new, expected in cases:
+            with self.subTest(file=name, old=old):
+                errors = self.errors(name, old, new)
+                self.assertTrue(any(expected in error for error in errors), errors)
 
 
 if __name__ == "__main__":
