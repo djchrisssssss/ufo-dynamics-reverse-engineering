@@ -25,6 +25,10 @@
 - Email: a@aomilabs.com
 - Affiliation: [Aomi Labs](https://aomilabs.com/)
 
+## Contributors / 貢獻者
+
+- **Andrei Tihoc** — andrewt@scallop.io
+
 ---
 
 ## Reading guide / 閱讀指引
