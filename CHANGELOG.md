@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.1.0] — 2026-12-22
+
+### Release
+
+- Version DOI 10.5281/zenodo.25515218. The series DOI 10.5281/zenodo.19138270 covers all versions.
+- The minor version marks the new shape comparison and the wider Section 9.8 model. The principal finding is unchanged.
+- The manuscript remains a preprint and has not been peer reviewed.
+
 ### Citation corrections and shape comparison — 2026-12-22
 
 - Correct `transcription.md` and its mirror. The earlier text was labelled as excerpts from *Imminent* with added notes, but much of it does not appear in the photographed Chapter 16 pages. It described shape as a function of output strength. The book relates shape to the number of bubbles. Replace it with a short summary.
