@@ -896,7 +896,7 @@ LaTeX `AAROGoFast2025` × 2
 
 **Supported** · Original passages · [Source](https://arxiv.org/pdf/2602.16495v1) · arXiv v1, Errors 13 and 18, Appendix B, PDF pp. 21–22, 27, 30
 
-This preprint challenges the physical meaning assigned to the shift and to observer motion in the Fuchs construction. It supports reporting a dispute. The particular receiver-clock comparison in the manuscript is the authors’ suggested test. The preprint does not settle the issue. Error 18 and Appendix B add that the initial constant-density shell does not solve Einstein’s equations and would need negative pressure at its inner edge. The preprint adds that this violates the strong energy condition. With the Fuchs radius and mass, our calculation from Eq. (B.6) gives P ≈ −0.18ρ and ρ + 3P > 0 there, so we do not repeat that remark.
+This preprint challenges the physical meaning assigned to the shift and to observer motion in the Fuchs construction. It supports reporting a dispute. The particular receiver-clock comparison in the manuscript is the authors’ suggested test. The preprint does not settle the issue. Error 18 and Appendix B add that the initial constant-density shell does not solve Einstein’s equations and would need negative pressure at its inner edge. The preprint adds that this violates the strong energy condition. With the Fuchs radius and mass, our calculation from Eq. (B.6) gives a pressure of about −0.18 times the energy density there. The density plus three times the pressure stays positive, so we do not repeat that remark.
 
 Draft ref-055b
 
