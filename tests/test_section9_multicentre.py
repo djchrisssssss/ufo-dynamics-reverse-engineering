@@ -10,6 +10,9 @@ from scripts.section9_tensor import Shell, adm
 THREE = triangle(1.5)
 FIVE = chevron(5, 0.9, 100)
 BENT = chevron(3, 1.5, 100)
+TWO = ((-0.75, 0), (0.75, 0))
+FOUR = triangle(2.2) + ((0, 0),)
+SEVEN = chevron(7, 0.9, 100)
 
 
 class MulticentreTests(unittest.TestCase):
@@ -33,7 +36,7 @@ class MulticentreTests(unittest.TestCase):
 
     def test_every_centre_is_a_scaled_single_bubble(self):
         # f = 1, ∇f = 0 and Hess f = -2 C P_a I. This carries the DEC argument over.
-        for centres in (THREE, FIVE, BENT):
+        for centres in (TWO, THREE, FOUR, FIVE, SEVEN, BENT):
             for a in centres:
                 p_a = math.prod(1-field((*a, 0), (b,), 6)[0] for b in centres if b != a)
                 self.assertGreater(p_a, 0)
@@ -52,7 +55,9 @@ class MulticentreTests(unittest.TestCase):
         towards, away = outline_half_widths(THREE, 6)
         self.assertAlmostEqual(towards, 1.866, places=3)
         self.assertAlmostEqual(away, 1.201, places=3)
-        for centres in (THREE, FIVE, BENT):        # one connected region joins the centres
+        for a in FOUR[:3]:                         # the fourth centre joins the other three
+            self.assertGreater(min(field((a[0]*k/20, a[1]*k/20, 0), FOUR, 6)[0] for k in range(21)), 0.5)
+        for centres in (TWO, THREE, FIVE, SEVEN, BENT):    # one connected region joins the centres
             for a, b in zip(centres, centres[1:]):
                 self.assertGreater(field(((a[0]+b[0])/2, (a[1]+b[1])/2, 0), centres, 6)[0], 0.5)
         x, y = THREE[0]
@@ -85,6 +90,12 @@ class MulticentreTests(unittest.TestCase):
                 self.assertAlmostEqual(edges[1], away, places=2)
         fine = disc_image_edge(-1, 0.95, THREE, 6, 1.5, 0, steps=200)
         self.assertAlmostEqual(fine, disc_image_edge(-1, 0.95, THREE, 6, 1.5, 0, steps=100), delta=1e-6)
+
+    def test_one_bubble_disc_images(self):
+        for lapse, radius in ((0.5, 1.00), (1.5, 0.45)):
+            edges = [disc_image_edge(s, 0.7, ((0, 0),), 6, lapse, 0, steps=100) for s in (1, -1)]
+            self.assertAlmostEqual(edges[0], radius, places=2)
+            self.assertAlmostEqual(edges[0], edges[1], delta=1e-9)
 
     def test_chevron_rejects_even_counts(self):
         for count in (1, 4):

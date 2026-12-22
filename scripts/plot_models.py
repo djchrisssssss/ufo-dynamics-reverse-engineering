@@ -1,4 +1,5 @@
 """Generate the shared, language-neutral illustrations from the model scripts."""
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
@@ -98,37 +99,63 @@ def vee(count, spacing, opening, width):
     return np.array([a+left, b+up, c+right, c-right, b-up, a-left])
 
 
-def multicentre():
-    """Static §9.8 examples: true and traced craft outlines, then G_nn in the plane of the centres."""
-    sigma, grid = 6, np.linspace(-2.6, 2.6, 241)
-    x, y = np.meshgrid(grid, grid)
+def capsule(half_length, width):
+    """Cigar-shaped craft along x with rounded ends."""
+    turn = np.linspace(-np.pi/2, np.pi/2, 46)
+    end = width*np.c_[np.cos(turn), np.sin(turn)] + [half_length, 0]
+    return np.vstack([end, -end])
+
+
+def disc(radius):
     turn = np.linspace(0, 2*np.pi, 181)[:-1]
-    three, five, bent = triangle(1.5), chevron(5, 0.9, 100), chevron(3, 1.5, 100)
-    disc = 0.95*np.c_[np.cos(turn), np.sin(turn)]
-    images = {}
-    fig, axes = plt.subplots(2, 3, figsize=(7.25, 5.0), layout="constrained")
-    for tag, ax in zip("ABCDEF", axes.flat):
+    return radius*np.c_[np.cos(turn), np.sin(turn)]
+
+
+# (centres, assumed craft outline) in units of r: one to seven bubbles, then two contrasts with three.
+SHAPES = [
+    (((0, 0),), disc(0.7)),
+    (((-0.75, 0), (0.75, 0)), capsule(0.9, 0.4)),
+    (triangle(1.5), triangle(2.2)),
+    (triangle(2.2) + ((0, 0),), triangle(2.8)),
+    (chevron(5, 0.9, 100), vee(5, 0.9, 100, 0.35)),
+    (chevron(7, 0.9, 100), vee(7, 0.9, 100, 0.35)),
+    (triangle(1.5), disc(0.95)),
+    (chevron(3, 1.5, 100), vee(3, 1.5, 100, 0.35)),
+]
+GRID = np.linspace(-3.3, 3.3, 265)
+
+
+def traced(job):
+    x, y = np.meshgrid(GRID, GRID)
+    return trace(x, y, job[0], 6, job[1], 0, steps=150, m=np)
+
+
+def multicentre():
+    """Static §9.8 examples: assumed and traced craft outlines for one to seven bubbles, then G_nn."""
+    x, y = np.meshgrid(GRID, GRID)
+    extent = (GRID[0], GRID[-1])*2
+    jobs = list(dict.fromkeys((centres, lapse) for centres, _ in SHAPES for lapse in (0.5, 1.5)))
+    with ProcessPoolExecutor(7) as pool:
+        images = dict(zip(jobs, pool.map(traced, jobs)))
+    fig, axes = plt.subplots(3, 3, figsize=(7.25, 7.3), layout="constrained")
+    for tag, ax in zip("ABCDEFGHI", axes.flat):
         ax.set_title(tag, loc="left", weight="bold")
-        ax.set(aspect="equal", xticks=[-2, 0, 2], yticks=[-2, 0, 2], xlabel=r"$x/r$")
+        ax.set(aspect="equal", xticks=[-2, 0, 2], yticks=[-2, 0, 2])
+    for ax in axes[-1]:
+        ax.set_xlabel(r"$x/r$")
     for ax in axes[:, 0]:
         ax.set_ylabel(r"$y/r$")
-    for ax, centres, craft in [
-        (axes[0, 0], three, triangle(2.2)), (axes[0, 1], three, disc),
-        (axes[0, 2], five, vee(5, 0.9, 100, 0.35)), (axes[1, 0], bent, vee(3, 1.5, 100, 0.35)),
-    ]:
-        f = field((x, y, 0*x), centres, sigma, np)[0]
-        ax.imshow(f, extent=(-2.6, 2.6, -2.6, 2.6), origin="lower", cmap="Blues", vmax=2.2)
+    for ax, (centres, craft) in zip(axes.flat, SHAPES):
+        f = field((x, y, 0*x), centres, 6, np)[0]
+        ax.imshow(f, extent=extent, origin="lower", cmap="Blues", vmax=2.2)
         ax.contour(x, y, f, levels=[0.5], colors=INK, linewidths=0.9)
         ax.plot(*np.vstack([craft, craft[:1]]).T, "--", color=INK, lw=1)
         for lapse, color in ((0.5, BLUE), (1.5, ORANGE)):
-            if (centres, lapse) not in images:
-                images[centres, lapse] = trace(x, y, centres, sigma, lapse, 0, steps=150, m=np)
             ax.contour(x, y, polygon_distance(*images[centres, lapse], craft), levels=[0],
                        colors=color, linewidths=1.5)
-    for ax, centres in ((axes[1, 1], three), (axes[1, 2], five)):
-        density = normal_curvature((x, y, 0*x), centres, sigma, 0.1, np)
-        im = ax.imshow(density, extent=(-2.6, 2.6, -2.6, 2.6), origin="lower", cmap="RdBu_r", vmin=-7, vmax=7)
-    fig.colorbar(im, ax=axes[1, 1:], shrink=0.8, ticks=[-6, -3, 0, 3, 6], label=r"$r^2 G_{nn}$")
+    density = normal_curvature((x, y, 0*x), triangle(1.5), 6, 0.1, np)
+    im = axes[2, 2].imshow(density, extent=extent, origin="lower", cmap="RdBu_r", vmin=-6, vmax=6)
+    fig.colorbar(im, ax=axes[2, 2], shrink=0.8, ticks=[-6, -3, 0, 3, 6], label=r"$r^2 G_{nn}$")
     save(fig, "multicentre")
 
 
