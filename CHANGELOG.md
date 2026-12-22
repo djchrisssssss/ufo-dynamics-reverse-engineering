@@ -6,6 +6,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.2.0] — 2026-12-22
+
+- Version DOI 10.5281/zenodo.25522403. The series DOI 10.5281/zenodo.19138270 covers all versions. The manuscript remains a preprint and has not been peer reviewed.
 - Report the other accelerations that Knuth et al. (2019) give for the Nimitz event, their lower-bound reasoning and the origin of the time uncertainty. Call the Nimitz descent operator-reported.
 - State that the Gimbal flight path depends on an assumed range. Add the limits of single-camera video and an estimate of the signals expected from known matter in air.
 - State that Barzegar et al. (2026, preprint) also dispute the first step of the Fuchs shell construction.
