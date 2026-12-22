@@ -1221,8 +1221,8 @@
       "verdict": "supports",
       "url": "https://arxiv.org/pdf/2312.00558v4",
       "locator": "arXiv v4, abstract and Sec. 7",
-      "en": "The authors describe a week of observations in July 2021, label the results null so far, keep one ambiguity open and suggest 3–5σ rules. A short campaign cannot show that anomalies are absent.",
-      "zh": "作者描述 2021 年 7 月為期一週的觀測，自述目前結果為 null，保留一項未解疑點，並提議 3–5σ 準則。短期觀測無法證明異常不存在。"
+      "en": "The authors describe a week of observations in July 2021, label the results null so far, keep one ambiguity open and suggest rules at three to five standard deviations. A short campaign cannot show that anomalies are absent.",
+      "zh": "作者描述 2021 年 7 月為期一週的觀測，自述目前結果為 null，保留一項未解疑點，並提議以三至五個標準差為準則。短期觀測無法證明異常不存在。"
     }
   ]
 }

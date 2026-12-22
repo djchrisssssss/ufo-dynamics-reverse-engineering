@@ -992,7 +992,7 @@ LaTeX `Watters2023` × 1
 
 **Supported** · Original passages · [Source](https://arxiv.org/pdf/2312.00558v4) · arXiv v4, abstract and Sec. 7
 
-The authors describe a week of observations in July 2021, label the results null so far, keep one ambiguity open and suggest 3–5σ rules. A short campaign cannot show that anomalies are absent.
+The authors describe a week of observations in July 2021, label the results null so far, keep one ambiguity open and suggest rules at three to five standard deviations. A short campaign cannot show that anomalies are absent.
 
 Draft —
 
