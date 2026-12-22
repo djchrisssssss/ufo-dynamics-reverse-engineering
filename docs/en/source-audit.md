@@ -8,11 +8,11 @@ Original passages include author manuscripts, preprints and document scans. We c
 
 ## Support in the reviewed draft
 
-21 Supported · 46 Partial · 1 Unsupported use · 6 Background · 2 Unresolved
+26 Supported · 47 Partial · 1 Unsupported use · 6 Background · 2 Unresolved
 
 ## Material inspected
 
-67 Original passages · 4 Excerpt or supplement · 2 Abstract only · 3 Catalogue or contents
+73 Original passages · 4 Excerpt or supplement · 2 Abstract only · 3 Catalogue or contents
 
 Use the note IDs to search the manuscript. LaTeX counts refer to explicit citations in the revised main file, excluding this appendix and bibliography-only entries. A citation count measures use, not agreement.
 
@@ -24,21 +24,21 @@ Eulerian expansion, a timelike central geodesic and a nonpositive energy density
 
 Draft ref-030, ref-031, ref-044, ref-045, ref-045d, ref-048, ref-056, ref-057, ref-060, ref-089, ref-093, ref-118, ref-123, ref-124, ref-127, KJ-2, KJ-9
 
-Revised ref-030, ref-031, ref-044, ref-045, ref-045d, ref-047, ref-048, ref-056, ref-057, ref-057c, ref-060, ref-089, ref-123, ref-124, ref-127, KJ-2, KJ-9
+Revised ref-030, ref-031, ref-044, ref-045, ref-045d, ref-047, ref-048, ref-056, ref-057, ref-057c, ref-060, ref-089, ref-123, ref-124, ref-127, KJ-2, KJ-4, KJ-9
 
-LaTeX `Alcubierre1994` × 20
+LaTeX `Alcubierre1994` × 21
 
 ### src-002 · The unphysical nature of warp drive
 
-**Partial** · Original passages · [Source](https://arxiv.org/pdf/gr-qc/9702026v3) · Eqs. (3)–(5), (13)–(23), (25)–(31), PDF pp. 3–4, 8–10
+**Partial** · Original passages · [Source](https://arxiv.org/pdf/gr-qc/9702026v3) · Eqs. (3)–(5), (13)–(23), (25)–(31), PDF pp. 3–4, 8–10; geodesics, PDF pp. 4–6
 
-The authors introduce a tanh wall but use a piecewise linear approximation. With sampling fraction 0.1 they quote an upper bound near 100 Planck lengths at light speed. At radius 100 m their Eq. (29) gives a negative mass-equivalent bound of −6.2 × 10⁶⁵ g per unit dimensionless speed. Its magnitude is a lower bound. It is an integral, not a density.
+The authors introduce a tanh wall but use a piecewise linear approximation. With sampling fraction 0.1 they quote an upper bound near 100 Planck lengths at light speed. At radius 100 m their Eq. (29) gives a negative mass-equivalent bound of −6.2 × 10⁶⁵ g per unit dimensionless speed. Its magnitude is a lower bound. It is an integral, not a density. Its geodesic section follows an outside observer through the wall and notes internal stresses on a finite ship.
 
 Draft ref-049, ref-060, ref-063, ref-119, ref-120a, ref-120c, ref-124, ref-127, KJ-10a
 
-Revised ref-049, ref-057c, ref-060, ref-063, ref-119, ref-120a, ref-120c, ref-124, ref-127, KJ-10a
+Revised ref-030, ref-044, ref-049, ref-057c, ref-060, ref-063, ref-119, ref-120a, ref-120c, ref-124, ref-127, KJ-4, KJ-10a
 
-LaTeX `PfenningFord1997` × 11
+LaTeX `PfenningFord1997` × 14
 
 ### src-003 · A warp drive with more reasonable total energy requirements
 
@@ -218,7 +218,7 @@ Draft ref-121
 
 Revised ref-057c, ref-088, ref-089, ref-102, ref-121, KJ-6
 
-LaTeX `Lahteenmaki2013` × 6
+LaTeX `Lahteenmaki2013` × 7
 
 ### src-018 · Black hole explosions?
 
@@ -432,7 +432,7 @@ The likelihood bands match. The directive separates likelihood from confidence, 
 
 Draft —
 
-Revised —
+Revised ref-009
 
 LaTeX `ICD203` × 3
 
@@ -582,9 +582,9 @@ LaTeX `DIRD_Aneutronic30` × 7
 
 ### src-048 · Gravitation
 
-**Partial** · Excerpt or supplement · [Source](https://physicsgg.me/wp-content/uploads/2023/05/misner_thorne_wheeler_gravitation_freema.pdf#page=61) · Ch. 1, §1.6, Eq. (1.8) and geometric construction, scan pp. 61–62
+**Partial** · Excerpt or supplement · [Source](https://press.princeton.edu/books/hardcover/9780691177793/gravitation) · Ch. 1, §1.6, Eq. (1.8) and geometric construction, printed pp. 34–35
 
-Neighboring freely falling trajectories can have relative acceleration. The excerpt supports that distinction, not the numerical ISS example, a specific shell or its habitability. We removed the ISS figures and use Wald for light bending.
+Neighboring freely falling trajectories can have relative acceleration. The excerpt supports that distinction, not the numerical ISS example, a specific shell or its habitability. We removed the ISS figures and use Wald for light bending. The link goes to the publisher. We read the passage in a copy that we do not link.
 
 Draft ref-023, ref-024, ref-025, ref-026, ref-035, ref-036, ref-039, ref-046, ref-047, ref-056, ref-122, ref-123, ref-127, ref-130, ref-133, ref-134, KJ-1, KJ-10b
 
@@ -594,9 +594,9 @@ LaTeX `MTW1973` × 17
 
 ### src-049 · General Relativity
 
-**Partial** · Original passages · [Source](https://www.icourse.club/uploads/files/b10bbb171326589762e3f2784ba527888988f8f5.pdf) · §§3.3, 4.3, 6.3, Eqs. (3.3.18), (4.3.21), Schwarzschild light bending
+**Partial** · Original passages · [Source](https://press.uchicago.edu/ucp/books/book/chicago/G/bo5952261.html) · §§3.3, 4.3, 6.3, Eqs. (3.3.18), (4.3.21), printed pp. 47, 72–74, and Schwarzschild light bending
 
-The deviation and Einstein equations and leading weak-field deflection are appropriate. Our one-arcsecond estimates, model parameters and interpretation of reports are separate deductions. No visibility or whole-cabin bound follows from free fall alone.
+The deviation and Einstein equations and leading weak-field deflection are appropriate. Our one-arcsecond estimates, model parameters and interpretation of reports are separate deductions. No visibility or whole-cabin bound follows from free fall alone. The link goes to the publisher. We read the passages in a copy that we do not link.
 
 Draft ref-023, ref-024, ref-025, ref-026, ref-036, ref-046, ref-047, ref-056, ref-122, ref-123, ref-127, ref-130, ref-133, ref-134, KJ-1, KJ-10b
 
@@ -660,25 +660,25 @@ The preview confirms a participant narrative. The Chapter 16 spreads support our
 
 Draft ref-017
 
-Revised ref-017, ref-057a
+Revised ref-009a, ref-017, ref-057a
 
 LaTeX `Elizondo2024` × 3
 
 ### src-055 · Estimating Flight Characteristics of Anomalous Unidentified Aerial Vehicles
 
-**Partial** · Original passages · [Source](https://www.mdpi.com/1099-4300/21/10/939) · §2.4.1, Eq. (3), Fig. 3A–B and sampling paragraph
+**Partial** · Original passages · [Source](https://www.mdpi.com/1099-4300/21/10/939) · §2.4.1, Eq. (3), Fig. 3A–B and sampling paragraph; Fig. 4D; Table 2, PDF pp. 7–10, 12–15
 
-The 5,370 g mode is the sampling result in panel B, distinct from 5,600 g in panel A and the sample mean of 5,950 g. The quoted uncertainties describe the assumed inputs and model result. The time sweep, quadrature and Unruh illustration are our calculations, without a recovered radar track.
+The 5,370 g mode is the sampling result in panel B, distinct from 5,600 g in panel A and the sample mean of 5,950 g. The quoted uncertainties describe the assumed inputs and model result. The time sweep, quadrature and Unruh illustration are our calculations, without a recovered radar track. Table 2 also lists 150 (+140/−80) g and 75.9 ± 0.2 g for the same event and labels all values minimum accelerations. The authors assigned the time uncertainty as 10%.
 
 Draft ref-018, ref-018a, ref-018b, ref-026
 
-Revised ref-018, ref-018a, ref-018b, ref-026, ref-091
+Revised ref-018, ref-018a, ref-018b, ref-018c, ref-026, ref-045f, ref-091
 
-LaTeX `Knuth2019` × 6
+LaTeX `Knuth2019` × 8
 
 ### src-056 · NASA Unidentified Anomalous Phenomena Independent Study Team Report
 
-**Partial** · Original passages · [Source](https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf) · pp. 15, 30–31, calibration, GoFast analysis and data limitations
+**Partial** · Original passages · [Source](https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf) · PDF pp. 15, 30–31, calibration, GoFast analysis and data limitations
 
 The team estimates 13,000 ft and about 40 mph without aircraft wind corrections. It highlights missing metadata. It supplies no shell shape, physiological interface, induction model or decomposition of a time gap. Those attributions were removed.
 
@@ -894,15 +894,15 @@ LaTeX `AAROGoFast2025` × 2
 
 ### src-074 · General formalism, classification, and demystification of the current warp-drive spacetimes
 
-**Supported** · Original passages · [Source](https://arxiv.org/pdf/2602.16495v1) · arXiv v1, pp. 21, 27, especially Error 13
+**Supported** · Original passages · [Source](https://arxiv.org/pdf/2602.16495v1) · arXiv v1, Errors 13 and 18, Appendix B, PDF pp. 21–22, 27, 30
 
-This preprint challenges the physical meaning assigned to the shift and to observer motion in the Fuchs construction. It supports reporting a dispute. The particular receiver-clock comparison in the manuscript is the authors’ suggested test. The preprint does not settle the issue.
+This preprint challenges the physical meaning assigned to the shift and to observer motion in the Fuchs construction. It supports reporting a dispute. The particular receiver-clock comparison in the manuscript is the authors’ suggested test. The preprint does not settle the issue. Error 18 and Appendix B add that the initial constant-density shell does not solve Einstein’s equations and would need negative pressure at its inner edge. The preprint adds that this violates the strong energy condition. With the Fuchs radius and mass, our calculation from Eq. (B.6) gives a pressure of about −0.18 times the energy density there. The density plus three times the pressure stays positive, so we do not repeat that remark.
 
 Draft ref-055b
 
 Revised ref-055b, ref-057c
 
-LaTeX `Barzegar2026` × 5
+LaTeX `Barzegar2026` × 6
 
 ### src-075 · Equality in the Spacetime Positive Mass Theorem
 
@@ -927,3 +927,75 @@ Draft ref-057b
 Revised ref-057b
 
 LaTeX `Powell2023` × 1
+
+### src-077 · Physical Constraints on Unidentified Aerial Phenomena
+
+**Supported** · Original passages · [Source](https://lweb.cfa.harvard.edu/~loeb/LK1.pdf) · Draft dated 7 March 2023, Sec. 4, Eqs. (1)–(2), PDF p. 4
+
+The draft gives 1.5 TW of mechanical power and about 150 GW of optical light for 10 m², 0.3 kg/m³ and 10 km/s, and the fifth-power scaling with inferred distance. The tenfold ratio comes from meteor data. We found no journal version. It treats known matter only and names no case.
+
+Draft —
+
+Revised ref-028a, ref-045f, KJ-1
+
+LaTeX `LoebKirkpatrick2023` × 3
+
+### src-078 · Limits on Kinematic Inference from Redacted Military Airborne Sensor Videos
+
+**Supported** · Original passages · [Source](https://arxiv.org/pdf/2608.12445v3) · arXiv v3, Secs. II–III and VII, PDF pp. 2, 4, 8
+
+The conclusion lists the four quantities and states that none of 112 videos supplies all four. The manuscript says it is accepted by the Journal of Aerospace Information Systems. We read the accepted manuscript, not the published version. It analyzes none of our three cases.
+
+Draft —
+
+Revised ref-018e, ref-045f, KJ-1
+
+LaTeX `HaqqMisraKopparapu2026` × 3
+
+### src-079 · Reconstruction of potential flight paths for the January 2015 “Gimbal” UAP
+
+**Supported** · Original passages · [Source](https://arxiv.org/pdf/2306.08773v2) · arXiv v2, abstract, Sec. IV.A and conclusion, PDF pp. 1, 9, 20
+
+The paper finds a stop and reversal for ranges within 10 nautical miles, says the range was not available to the authors and discusses the 30 nautical mile glare hypothesis. This is a conference paper, listed here with preprints because conference review is not journal review. We did not compare the AIAA version.
+
+Draft —
+
+Revised ref-018d, ref-045f
+
+LaTeX `Peings2023` × 3
+
+### src-080 · The new science of Unidentified Aerospace-Undersea Phenomena (UAP)
+
+**Partial** · Original passages · [Source](https://arxiv.org/pdf/2502.06794) · arXiv version, definition of UAP, PDF p. 12
+
+The passage states the speed and acceleration ranges, cites the 2019 Entropy paper among six sources and calls for more data to exclude observational error. We read the relevant passages, not the full review, and did not evaluate the other five sources. We cite it to record a disagreement.
+
+Draft —
+
+Revised ref-018f, ref-045f
+
+LaTeX `KnuthReview2025` × 2
+
+### src-081 · The Scientific Investigation of Unidentified Aerial Phenomena (UAP) Using Multimodal Ground-Based Observatories
+
+**Supported** · Original passages · [Source](https://arxiv.org/abs/2305.18566) · Abstract and Sec. 5, journal pp. 2, 13–16
+
+The paper sets measurement requirements and a science traceability matrix for multispectral, multi-instrument stations. It is a design study and reports no detection.
+
+Draft —
+
+Revised ref-117a
+
+LaTeX `Watters2023` × 1
+
+### src-082 · Initial results from the first field expedition of UAPx to study unidentified anomalous phenomena
+
+**Supported** · Original passages · [Source](https://arxiv.org/pdf/2312.00558v4) · arXiv v4, abstract and Sec. 7
+
+The authors describe a week of observations in July 2021, label the results null so far, keep one ambiguity open and suggest rules at three to five standard deviations. A short campaign cannot show that anomalies are absent.
+
+Draft —
+
+Revised ref-117a
+
+LaTeX `Szydagis2025` × 1

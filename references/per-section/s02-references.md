@@ -6,16 +6,14 @@
    - DOI: https://doi.org/10.1103/PhysRevLett.129.121102
 2. [src-010] Dyson, F.W., Eddington, A.S. & Davidson, C. "A determination of the deflection of light by the Sun's gravitational field." *Phil. Trans. Roy. Soc. A* 220, 291–333 (1920).
    - DOI: https://doi.org/10.1098/rsta.1920.0009
-3. [src-025] Pendry, J.B. "Negative refraction makes a perfect lens." *PRL* 85, 3966 (2000).
-   - DOI: https://doi.org/10.1103/PhysRevLett.85.3966
-4. [src-026] Pendry, J.B., Schurig, D. & Smith, D.R. "Controlling electromagnetic fields." *Science* 312, 1780 (2006).
+3. [src-026] Pendry, J.B., Schurig, D. & Smith, D.R. "Controlling electromagnetic fields." *Science* 312, 1780 (2006).
    - [src-069] Schurig et al. (2006), Fig. 4. [Two-dimensional microwave demonstration](https://doi.org/10.1126/science.1133628).
-5. [src-040] Green, K. "Anomalous Acute and Subacute Field Effects on Human Biological Tissues." DIRD #26.
-6. NASA [OCHMO-TB-024, Acceleration](https://www.nasa.gov/wp-content/uploads/2023/07/acceleration-technical-brief-ochmo.pdf#page=11), Rev B, pp. 10–12.
-7. [src-001] Alcubierre, M. "The warp drive: hyper-fast travel within general relativity." *CQG* 11, L73 (1994).
-8. [src-048] Misner, C.W., Thorne, K.S. & Wheeler, J.A. *Gravitation.* W.H. Freeman (1973).
-9. [src-049] Wald, R.M. *General Relativity.* University of Chicago Press (1984).
-10. [src-050] Birrell, N.D. & Davies, P.C.W. *Quantum Fields in Curved Space.* Cambridge University Press (1982).
+4. [src-040] Green, K. "Anomalous Acute and Subacute Field Effects on Human Biological Tissues." DIRD #26.
+5. NASA [OCHMO-TB-024, Acceleration](https://www.nasa.gov/wp-content/uploads/2023/07/acceleration-technical-brief-ochmo.pdf#page=11), Rev B, pp. 10–12.
+6. [src-001] Alcubierre, M. "The warp drive: hyper-fast travel within general relativity." *CQG* 11, L73 (1994).
+7. [src-048] Misner, C.W., Thorne, K.S. & Wheeler, J.A. *Gravitation.* W.H. Freeman (1973).
+8. [src-049] Wald, R.M. *General Relativity.* University of Chicago Press (1984).
+9. [src-050] Birrell, N.D. & Davies, P.C.W. *Quantum Fields in Curved Space.* Cambridge University Press (1982).
 
 ## Data Points Referenced
 
@@ -37,17 +35,19 @@
 
 ## Additional Sources (v1.2.1)
 
-11. [src-055] Knuth, K.H., Powell, R.M. & Reali, P.A. "Estimating Flight Characteristics of Anomalous Unidentified Aerial Vehicles." *Entropy* 21(10), 939 (2019).
+10. [src-055] Knuth, K.H., Powell, R.M. & Reali, P.A. "Estimating Flight Characteristics of Anomalous Unidentified Aerial Vehicles." *Entropy* 21(10), 939 (2019).
    - DOI: https://doi.org/10.3390/e21100939
-12. [src-056] NASA UAP Independent Study Team. "NASA Unidentified Anomalous Phenomena Independent Study Team Report." NASA, September 2023.
+11. [src-056] NASA UAP Independent Study Team. "NASA Unidentified Anomalous Phenomena Independent Study Team Report." NASA, September 2023.
    - URL: https://science.nasa.gov/uap/
-13. [src-057] UK Ministry of Defence. "Unidentified Aerial Phenomena in the UK Air Defence Region (Project Condign)." 2000 (released with redactions in 2006).
+12. [src-057] UK Ministry of Defence. "Unidentified Aerial Phenomena in the UK Air Defence Region (Project Condign)." 2000 (released with redactions in 2006).
    - URL: https://webarchive.nationalarchives.gov.uk/ukgwa/20121110115327/http://www.mod.uk/DefenceInternet/FreedomOfInformation/PublicationScheme/SearchPublicationScheme/UnidentifiedAerialPhenomenauapInTheUkAirDefenceRegion.htm (National Archives web archive; may refuse automated requests)
-14. [src-058] All-domain Anomaly Resolution Office. "Effect of Forced Perspective and Parallax View on UAP Observations." AARO Information Paper, May 2024.
+13. [src-058] All-domain Anomaly Resolution Office. "Effect of Forced Perspective and Parallax View on UAP Observations." AARO Information Paper, May 2024.
    - URL: https://www.aaro.mil/Portals/136/PDFs/Information%20Papers/AARO_Effect_of_Forced_Perspective_and_Parallax_View_on_UAP_Observations_2024.pdf
 
-15. [src-072] Deguchi, S. et al. "Microbial growth at hyperaccelerations up to 403,627 × g." *PNAS* 108, 7997–8002 (2011). https://doi.org/10.1073/pnas.1018027108
-16. [src-073] All-domain Anomaly Resolution Office. [Go Fast](https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf). Case Resolution, February 6, 2025, p. 1.
+14. [src-072] Deguchi, S. et al. "Microbial growth at hyperaccelerations up to 403,627 × g." *PNAS* 108, 7997–8002 (2011). https://doi.org/10.1073/pnas.1018027108
+15. [src-073] All-domain Anomaly Resolution Office. [Go Fast](https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf). Case Resolution, February 6, 2025, p. 1.
+
+Also cited in this section: [src-002] Pfenning 1997, [src-054] Elizondo 2024, [src-077] Loeb 2023, [src-078] Haqq-Misra 2026, [src-079] Peings 2023, [src-080] Knuth 2025. Full entries are in the master bibliography.
 
 ## Notes
 

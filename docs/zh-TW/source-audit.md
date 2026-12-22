@@ -8,11 +8,11 @@
 
 ## 受審稿的引用判讀
 
-支持 21 筆 · 部分支持 46 筆 · 引用不支持 1 筆 · 背景資料 6 筆 · 未能確認 2 筆
+支持 26 筆 · 部分支持 47 筆 · 引用不支持 1 筆 · 背景資料 6 筆 · 未能確認 2 筆
 
 ## 可核對的資料
 
-原文段落 67 筆 · 節選或補充資料 4 筆 · 僅摘要 2 筆 · 僅書目或目錄 3 筆
+原文段落 73 筆 · 節選或補充資料 4 筆 · 僅摘要 2 筆 · 僅書目或目錄 3 筆
 
 可在正文搜尋註記 ID。LaTeX 次數只統計修訂後主檔的明示引用，排除本附錄和僅列書目者。引用次數無法衡量證據強度。
 
@@ -24,21 +24,21 @@
 
 受審稿 ref-030, ref-031, ref-044, ref-045, ref-045d, ref-048, ref-056, ref-057, ref-060, ref-089, ref-093, ref-118, ref-123, ref-124, ref-127, KJ-2, KJ-9
 
-修訂稿 ref-030, ref-031, ref-044, ref-045, ref-045d, ref-047, ref-048, ref-056, ref-057, ref-057c, ref-060, ref-089, ref-123, ref-124, ref-127, KJ-2, KJ-9
+修訂稿 ref-030, ref-031, ref-044, ref-045, ref-045d, ref-047, ref-048, ref-056, ref-057, ref-057c, ref-060, ref-089, ref-123, ref-124, ref-127, KJ-2, KJ-4, KJ-9
 
-LaTeX `Alcubierre1994` × 20
+LaTeX `Alcubierre1994` × 21
 
 ### src-002 · The unphysical nature of warp drive
 
-**部分支持** · 原文段落 · [原文定位](https://arxiv.org/pdf/gr-qc/9702026v3) · Eqs. (3)–(5), (13)–(23), (25)–(31), PDF pp. 3–4, 8–10
+**部分支持** · 原文段落 · [原文定位](https://arxiv.org/pdf/gr-qc/9702026v3) · Eqs. (3)–(5), (13)–(23), (25)–(31), PDF pp. 3–4, 8–10; geodesics, PDF pp. 4–6
 
-原文先以雙曲正切函數描述泡壁，再採分段線性近似。取樣比 0.1、速度近光速時，厚度上限約為 100 個普朗克長度。半徑 100 m 時，式（29）給出每單位無因次速度 −6.2 × 10⁶⁵ g 的負質量當量界限。其絕對值是下限，該量是空間積分，不能當作密度。
+原文先以雙曲正切函數描述泡壁，再採分段線性近似。取樣比 0.1、速度近光速時，厚度上限約為 100 個普朗克長度。半徑 100 m 時，式（29）給出每單位無因次速度 −6.2 × 10⁶⁵ g 的負質量當量界限。其絕對值是下限，該量是空間積分，不能當作密度。測地線一節追蹤泡外觀測者穿過泡壁的過程，並指出有限尺寸的飛船會承受內應力。
 
 受審稿 ref-049, ref-060, ref-063, ref-119, ref-120a, ref-120c, ref-124, ref-127, KJ-10a
 
-修訂稿 ref-049, ref-057c, ref-060, ref-063, ref-119, ref-120a, ref-120c, ref-124, ref-127, KJ-10a
+修訂稿 ref-030, ref-044, ref-049, ref-057c, ref-060, ref-063, ref-119, ref-120a, ref-120c, ref-124, ref-127, KJ-4, KJ-10a
 
-LaTeX `PfenningFord1997` × 11
+LaTeX `PfenningFord1997` × 14
 
 ### src-003 · A warp drive with more reasonable total energy requirements
 
@@ -218,7 +218,7 @@ LaTeX `Wilson2011` × 10
 
 修訂稿 ref-057c, ref-088, ref-089, ref-102, ref-121, KJ-6
 
-LaTeX `Lahteenmaki2013` × 6
+LaTeX `Lahteenmaki2013` × 7
 
 ### src-018 · Black hole explosions?
 
@@ -432,7 +432,7 @@ LaTeX `AARO_ORNL2024` × 2
 
 受審稿 —
 
-修訂稿 —
+修訂稿 ref-009
 
 LaTeX `ICD203` × 3
 
@@ -582,9 +582,9 @@ LaTeX `DIRD_Aneutronic30` × 7
 
 ### src-048 · Gravitation
 
-**部分支持** · 節選或補充資料 · [原文定位](https://physicsgg.me/wp-content/uploads/2023/05/misner_thorne_wheeler_gravitation_freema.pdf#page=61) · Ch. 1, §1.6, Eq. (1.8) and geometric construction, scan pp. 61–62
+**部分支持** · 節選或補充資料 · [原文定位](https://press.princeton.edu/books/hardcover/9780691177793/gravitation) · Ch. 1, §1.6, Eq. (1.8) and geometric construction, printed pp. 34–35
 
-相鄰自由落體軌跡可有相對加速度。節選支持這項區分，但無法證成太空站數字、特定殼層或乘員安全。已刪太空站數字，光偏折另據 Wald。
+相鄰自由落體軌跡可有相對加速度。節選支持這項區分，但無法證成太空站數字、特定殼層或乘員安全。已刪太空站數字，光偏折另據 Wald。連結指向出版社頁面，核對所用的副本不另附連結。
 
 受審稿 ref-023, ref-024, ref-025, ref-026, ref-035, ref-036, ref-039, ref-046, ref-047, ref-056, ref-122, ref-123, ref-127, ref-130, ref-133, ref-134, KJ-1, KJ-10b
 
@@ -594,9 +594,9 @@ LaTeX `MTW1973` × 17
 
 ### src-049 · General Relativity
 
-**部分支持** · 原文段落 · [原文定位](https://www.icourse.club/uploads/files/b10bbb171326589762e3f2784ba527888988f8f5.pdf) · §§3.3, 4.3, 6.3, Eqs. (3.3.18), (4.3.21), Schwarzschild light bending
+**部分支持** · 原文段落 · [原文定位](https://press.uchicago.edu/ucp/books/book/chicago/G/bo5952261.html) · §§3.3, 4.3, 6.3, Eqs. (3.3.18), (4.3.21), printed pp. 47, 72–74, and Schwarzschild light bending
 
-測地偏差、愛因斯坦方程與弱場光偏折有原文依據。一角秒的估算、模型參數與通報判讀由本文另行推論。單憑自由落體無法推出可見度或全艙負荷。
+測地偏差、愛因斯坦方程與弱場光偏折有原文依據。一角秒的估算、模型參數與通報判讀由本文另行推論。單憑自由落體無法推出可見度或全艙負荷。連結指向出版社頁面，核對所用的副本不另附連結。
 
 受審稿 ref-023, ref-024, ref-025, ref-026, ref-036, ref-046, ref-047, ref-056, ref-122, ref-123, ref-127, ref-130, ref-133, ref-134, KJ-1, KJ-10b
 
@@ -660,25 +660,25 @@ LaTeX `Schutzhold2011` × 7
 
 受審稿 ref-017
 
-修訂稿 ref-017, ref-057a
+修訂稿 ref-009a, ref-017, ref-057a
 
 LaTeX `Elizondo2024` × 3
 
 ### src-055 · Estimating Flight Characteristics of Anomalous Unidentified Aerial Vehicles
 
-**部分支持** · 原文段落 · [原文定位](https://www.mdpi.com/1099-4300/21/10/939) · §2.4.1, Eq. (3), Fig. 3A–B and sampling paragraph
+**部分支持** · 原文段落 · [原文定位](https://www.mdpi.com/1099-4300/21/10/939) · §2.4.1, Eq. (3), Fig. 3A–B and sampling paragraph; Fig. 4D; Table 2, PDF pp. 7–10, 12–15
 
-5,370 g 是圖 3B 的抽樣眾數，與圖 3A 的 5,600 g 及樣本平均 5,950 g 不同。不確定度反映假設的輸入和模型結果。改變時間、數值積分與 Unruh 範例由本文計算，未取得原始雷達航跡。
+5,370 g 是圖 3B 的抽樣眾數，與圖 3A 的 5,600 g 及樣本平均 5,950 g 不同。不確定度反映假設的輸入和模型結果。改變時間、數值積分與 Unruh 範例由本文計算，未取得原始雷達航跡。表 2 另列同一事件的 150 (+140/−80) g 與 75.9 ± 0.2 g，並將各值標為最小加速度。時間不確定度由作者指定為 10%。
 
 受審稿 ref-018, ref-018a, ref-018b, ref-026
 
-修訂稿 ref-018, ref-018a, ref-018b, ref-026, ref-091
+修訂稿 ref-018, ref-018a, ref-018b, ref-018c, ref-026, ref-045f, ref-091
 
-LaTeX `Knuth2019` × 6
+LaTeX `Knuth2019` × 8
 
 ### src-056 · NASA Unidentified Anomalous Phenomena Independent Study Team Report
 
-**部分支持** · 原文段落 · [原文定位](https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf) · pp. 15, 30–31, calibration, GoFast analysis and data limitations
+**部分支持** · 原文段落 · [原文定位](https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf) · PDF pp. 15, 30–31, calibration, GoFast analysis and data limitations
 
 研究小組估計高度 13,000 呎、時速約 40 英里，未校正載機受風影響，且指出後設資料缺口。已移除 NASA 對殼體外形、生理介面、感應模型及時間差分解的錯誤歸因。
 
@@ -894,15 +894,15 @@ LaTeX `AAROGoFast2025` × 2
 
 ### src-074 · General formalism, classification, and demystification of the current warp-drive spacetimes
 
-**支持** · 原文段落 · [原文定位](https://arxiv.org/pdf/2602.16495v1) · arXiv v1, pp. 21, 27, especially Error 13
+**支持** · 原文段落 · [原文定位](https://arxiv.org/pdf/2602.16495v1) · arXiv v1, Errors 13 and 18, Appendix B, PDF pp. 21–22, 27, 30
 
-此預印本質疑 Fuchs 構造中對位移向量與觀測者運動賦予的物理意義，足以佐證爭議存在。本文的接收端時鐘比較是作者提出的檢驗，預印本未使爭議定案。
+此預印本質疑 Fuchs 構造中對位移向量與觀測者運動賦予的物理意義，足以佐證爭議存在。本文的接收端時鐘比較是作者提出的檢驗，預印本未使爭議定案。其錯誤 18 與附錄 B 另主張，初始的等密度殼層不滿足愛因斯坦方程，且內緣壓力須為負值。該文另稱此舉違反強能量條件。以 Fuchs 的半徑與質量代入式（B.6），本文算得內緣壓力約為能量密度的 −0.18 倍，密度加三倍壓力仍為正，因此正文未採用這項說法。
 
 受審稿 ref-055b
 
 修訂稿 ref-055b, ref-057c
 
-LaTeX `Barzegar2026` × 5
+LaTeX `Barzegar2026` × 6
 
 ### src-075 · Equality in the Spacetime Positive Mass Theorem
 
@@ -927,3 +927,75 @@ LaTeX `HuangLee2020` × 1
 修訂稿 ref-057b
 
 LaTeX `Powell2023` × 1
+
+### src-077 · Physical Constraints on Unidentified Aerial Phenomena
+
+**支持** · 原文段落 · [原文定位](https://lweb.cfa.harvard.edu/~loeb/LK1.pdf) · Draft dated 7 March 2023, Sec. 4, Eqs. (1)–(2), PDF p. 4
+
+草稿以 10 m²、0.3 kg/m³、10 km/s 算得機械功率 1.5 TW、可見光約 150 GW，並指出亮度隨推定距離的五次方變化。一成的比例取自流星資料。未查到期刊版本。草稿只處理已知物質，未提具名案例。
+
+受審稿 —
+
+修訂稿 ref-028a, ref-045f, KJ-1
+
+LaTeX `LoebKirkpatrick2023` × 3
+
+### src-078 · Limits on Kinematic Inference from Redacted Military Airborne Sensor Videos
+
+**支持** · 原文段落 · [原文定位](https://arxiv.org/pdf/2608.12445v3) · arXiv v3, Secs. II–III and VII, PDF pp. 2, 4, 8
+
+結論列出四個必要量，並說明 112 部影片無一齊備。稿件載明已獲 Journal of Aerospace Information Systems 接受。本文讀的是已接受稿，並非正式出版版本。文中未分析本文的三個案例。
+
+受審稿 —
+
+修訂稿 ref-018e, ref-045f, KJ-1
+
+LaTeX `HaqqMisraKopparapu2026` × 3
+
+### src-079 · Reconstruction of potential flight paths for the January 2015 “Gimbal” UAP
+
+**支持** · 原文段落 · [原文定位](https://arxiv.org/pdf/2306.08773v2) · arXiv v2, abstract, Sec. IV.A and conclusion, PDF pp. 1, 9, 20
+
+論文在 10 海里以內得到停頓與反向，說明作者未取得距離資料，並討論 30 海里的眩光假說。這是會議論文，會議審稿不等同期刊審查，因此列入預印本類。本文未與 AIAA 版本比對。
+
+受審稿 —
+
+修訂稿 ref-018d, ref-045f
+
+LaTeX `Peings2023` × 3
+
+### src-080 · The new science of Unidentified Aerospace-Undersea Phenomena (UAP)
+
+**部分支持** · 原文段落 · [原文定位](https://arxiv.org/pdf/2502.06794) · arXiv version, definition of UAP, PDF p. 12
+
+該段列出速度與加速度範圍，所引六筆來源包括 2019 年的 Entropy 論文，並呼籲以更多資料排除觀測誤差。本文只讀相關段落，未通讀全文，也未評估另外五筆來源。引用目的在於記錄雙方判斷不同。
+
+受審稿 —
+
+修訂稿 ref-018f, ref-045f
+
+LaTeX `KnuthReview2025` × 2
+
+### src-081 · The Scientific Investigation of Unidentified Aerial Phenomena (UAP) Using Multimodal Ground-Based Observatories
+
+**支持** · 原文段落 · [原文定位](https://arxiv.org/abs/2305.18566) · Abstract and Sec. 5, journal pp. 2, 13–16
+
+論文為多光譜、多儀器觀測站訂出量測需求與科學追溯矩陣。這是設計研究，沒有報告偵測結果。
+
+受審稿 —
+
+修訂稿 ref-117a
+
+LaTeX `Watters2023` × 1
+
+### src-082 · Initial results from the first field expedition of UAPx to study unidentified anomalous phenomena
+
+**支持** · 原文段落 · [原文定位](https://arxiv.org/pdf/2312.00558v4) · arXiv v4, abstract and Sec. 7
+
+作者描述 2021 年 7 月為期一週的觀測，自述目前結果為 null，保留一項未解疑點，並提議以三至五個標準差為準則。短期觀測無法證明異常不存在。
+
+受審稿 —
+
+修訂稿 ref-117a
+
+LaTeX `Szydagis2025` × 1

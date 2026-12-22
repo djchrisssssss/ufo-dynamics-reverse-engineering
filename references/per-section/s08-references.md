@@ -11,7 +11,10 @@
 7. [src-040] Green, K. "Anomalous Acute and Subacute Field Effects on Human Biological Tissues." DIRD #26.
 8. [src-007] Fell & Heisenberg 2021 / [src-062] Fuchs et al. 2024 — Local WEC violations and a proposed shell tested with finitely many observers
 
-9. [src-074] Barzegar, H., Buchert, T. & Vigneron, Q. "General formalism, classification, and demystification of the current warp-drive spacetimes." [arXiv:2602.16495v1](https://arxiv.org/abs/2602.16495v1) (2026), pp. 21, 27.
+9. [src-074] Barzegar, H., Buchert, T. & Vigneron, Q. "General formalism, classification, and demystification of the current warp-drive spacetimes." [arXiv:2602.16495v1](https://arxiv.org/abs/2602.16495v1) (2026), pp. 21, 22, 27, 30.
+
+10. [src-081] Watters et al. 2023 — Instrument requirements for a multi-sensor observatory
+11. [src-082] Szydagis et al. 2025 — One-week field campaign, results labelled null so far
 
 ## Laboratory analogues
 

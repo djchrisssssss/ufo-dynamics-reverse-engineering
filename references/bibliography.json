@@ -1,16 +1,16 @@
 {
   "metadata": {
-    "total_sources": 76,
+    "total_sources": 82,
     "last_updated": "2026-12-22",
     "categories": {
-      "peer_reviewed": 44,
+      "peer_reviewed": 48,
       "government": 10,
       "dird": 12,
       "book": 7,
-      "preprint": 3
+      "preprint": 5
     },
-    "further_reading": ["src-012", "src-035", "src-052"],
-    "further_reading_note": "Listed in the reference list as background but not mapped to any inline note: src-012 (LIGO) and src-052 (Kaku) are not discussed in the text; src-035 (ICD 203) is named in the estimative-language and verification-marker passages without an inline note."
+    "further_reading": ["src-012", "src-052"],
+    "further_reading_note": "Listed in the reference list as further reading and not mapped to any inline note: src-012 (LIGO) and src-052 (Kaku) are not discussed in the text."
   },
   "sources": [
     {
@@ -33,7 +33,7 @@
       "date": "1997",
       "url": "https://doi.org/10.1088/0264-9381/14/7/011",
       "doi": "10.1088/0264-9381/14/7/011",
-      "sections_cited": ["s03", "s07", "s08", "s09"],
+      "sections_cited": ["s02", "s03", "s07", "s08", "s09"],
       "verified": true,
       "last_checked": "2026-03-20"
     },
@@ -261,7 +261,7 @@
       "date": "2016",
       "url": "https://doi.org/10.1038/nphys3863",
       "doi": "10.1038/nphys3863",
-      "sections_cited": ["s05", "s08"],
+      "sections_cited": ["s08"],
       "verified": true,
       "last_checked": "2026-03-20"
     },
@@ -309,7 +309,7 @@
       "date": "2000",
       "url": "https://doi.org/10.1103/PhysRevLett.85.3966",
       "doi": "10.1103/PhysRevLett.85.3966",
-      "sections_cited": ["s02", "s06"],
+      "sections_cited": ["s06"],
       "verified": true,
       "last_checked": "2026-03-20"
     },
@@ -429,7 +429,7 @@
       "date": "2015",
       "url": "https://www.dni.gov/files/documents/ICD/ICD-203.pdf",
       "doi": null,
-      "sections_cited": [],
+      "sections_cited": ["s01"],
       "verified": true,
       "last_checked": "2026-03-21"
     },
@@ -467,7 +467,8 @@
       "doi": null,
       "sections_cited": ["s01", "s03"],
       "verified": true,
-      "last_checked": "2026-03-20"
+      "last_checked": "2026-03-20",
+      "document_number": "DIA-08-1004-004"
     },
     {
       "id": "src-039",
@@ -715,7 +716,7 @@
       "title": "Achieving Fusion Ignition",
       "authors": ["Lawrence Livermore National Laboratory"],
       "date": "2025",
-      "url": "https://lasers.llnl.gov/science/achieving-fusion-ignition",
+      "url": "https://lmf.llnl.gov/science/achieving-fusion-ignition",
       "doi": null,
       "sections_cited": ["s04"],
       "verified": true,
@@ -959,6 +960,78 @@
       "url": "https://doi.org/10.5281/zenodo.10287332",
       "doi": "10.5281/zenodo.10287332",
       "sections_cited": ["s03"],
+      "verified": true,
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "src-077",
+      "type": "preprint",
+      "title": "Physical Constraints on Unidentified Aerial Phenomena",
+      "authors": ["Abraham Loeb", "Sean M. Kirkpatrick"],
+      "date": "2023",
+      "url": "https://lweb.cfa.harvard.edu/~loeb/LK1.pdf",
+      "doi": null,
+      "sections_cited": ["s02"],
+      "verified": true,
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "src-078",
+      "type": "peer_reviewed",
+      "title": "Limits on Kinematic Inference from Redacted Military Airborne Sensor Videos",
+      "authors": ["Jacob Haqq-Misra", "Ravi Kopparapu"],
+      "date": "2026",
+      "url": "https://arxiv.org/abs/2608.12445",
+      "doi": "10.48550/arXiv.2608.12445",
+      "sections_cited": ["s02"],
+      "verified": true,
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "src-079",
+      "type": "preprint",
+      "title": "Reconstruction of potential flight paths for the January 2015 “Gimbal” UAP",
+      "authors": ["Yannick Peings", "Marik von Rennenkampff"],
+      "date": "2023",
+      "url": "https://doi.org/10.2514/6.2023-4101",
+      "doi": "10.2514/6.2023-4101",
+      "sections_cited": ["s02"],
+      "verified": true,
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "src-080",
+      "type": "peer_reviewed",
+      "title": "The new science of Unidentified Aerospace-Undersea Phenomena (UAP)",
+      "authors": ["Kevin H. Knuth", "et al."],
+      "date": "2025",
+      "url": "https://doi.org/10.1016/j.paerosci.2025.101097",
+      "doi": "10.1016/j.paerosci.2025.101097",
+      "sections_cited": ["s02"],
+      "verified": true,
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "src-081",
+      "type": "peer_reviewed",
+      "title": "The Scientific Investigation of Unidentified Aerial Phenomena (UAP) Using Multimodal Ground-Based Observatories",
+      "authors": ["Wesley A. Watters", "et al."],
+      "date": "2023",
+      "url": "https://doi.org/10.1142/S2251171723400068",
+      "doi": "10.1142/S2251171723400068",
+      "sections_cited": ["s08"],
+      "verified": true,
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "src-082",
+      "type": "peer_reviewed",
+      "title": "Initial results from the first field expedition of UAPx to study unidentified anomalous phenomena",
+      "authors": ["Matthew Szydagis", "Kevin H. Knuth", "Benjamin Kugielsky", "Cecilia Levy"],
+      "date": "2025",
+      "url": "https://doi.org/10.1016/j.paerosci.2025.101099",
+      "doi": "10.1016/j.paerosci.2025.101099",
+      "sections_cited": ["s08"],
       "verified": true,
       "last_checked": "2026-12-22"
     }

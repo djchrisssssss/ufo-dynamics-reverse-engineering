@@ -9,15 +9,16 @@
 4. [src-018] Hawking, S.W. "Black hole explosions?" *Nature* 248, 30 (1974).
 5. [src-019] Hawking, S.W. "Particle creation by black holes." *CMP* 43, 199 (1975).
    - DOI: https://doi.org/10.1007/BF02345020
-6. [src-021] Steinhauer, J. "Observation of quantum Hawking radiation and its entanglement in an analogue black hole." *Nature Phys.* 12, 959 (2016).
-7. [src-053] Schützhold, R. "Refractive index perturbations -- Unruh effect, Hawking radiation or dynamical Casimir effect?" arXiv: 1110.6064 (2011).
+6. [src-053] Schützhold, R. "Refractive index perturbations -- Unruh effect, Hawking radiation or dynamical Casimir effect?" arXiv: 1110.6064 (2011).
    - arXiv: https://arxiv.org/abs/1110.6064
-8. [src-040] Green, K. "Anomalous Acute and Subacute Field Effects on Human Biological Tissues." DIRD #26.
-9. [src-065] Finazzi, S., Liberati, S. & Barceló, C. "Semiclassical instability of dynamical warp drives." *PRD* 79, 124017 (2009).
+7. [src-040] Green, K. "Anomalous Acute and Subacute Field Effects on Human Biological Tissues." DIRD #26.
+8. [src-065] Finazzi, S., Liberati, S. & Barceló, C. "Semiclassical instability of dynamical warp drives." *PRD* 79, 124017 (2009).
    - DOI: https://doi.org/10.1103/PhysRevD.79.124017
    - arXiv: https://arxiv.org/abs/0904.0141
 
-10. [src-055] Knuth et al. (2019), Fig. 3B. The Unruh estimate uses the numerical acceleration as a hypothetical uniform proper acceleration. The paper does not establish the detector trajectory.
+9. [src-055] Knuth et al. (2019), Fig. 3B. The Unruh estimate uses the numerical acceleration as a hypothetical uniform proper acceleration. The paper does not establish the detector trajectory.
+
+Also cited in this section: [src-001] Alcubierre 1994, [src-031] ODNI 2021, [src-032] ODNI 2023. Full entries are in the master bibliography.
 
 ## Data Points Referenced
 
