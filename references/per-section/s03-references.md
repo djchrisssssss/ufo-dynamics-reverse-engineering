@@ -45,6 +45,11 @@
 
 23. [src-074] Barzegar, H., Buchert, T. & Vigneron, Q. "General formalism, classification, and demystification of the current warp-drive spacetimes." [arXiv:2602.16495v1](https://arxiv.org/abs/2602.16495v1) (2026), pp. 21, 27.
 
+24. [src-054] Elizondo, L. *Imminent: Inside the Pentagon's Hunt for UFOs.* William Morrow, 2024. Chapter 16, read in a Chinese edition. Participant account of bubble number and shape.
+25. [src-076] Powell, R. et al. "The Reported Shape, Size, Kinematics, Electromagnetic Effects, and Presence of Sound of Unidentified Aerial Phenomena from Select Reports, 1947-2016." Scientific Coalition for UAP Studies (2023). Not peer reviewed.
+   - DOI: https://doi.org/10.5281/zenodo.10287332
+26. [src-016] Wilson et al. (2011), [src-017] Lähteenmäki et al. (2013) and [src-053] Schützhold (2011). Checked for ref-057c only. Full entries appear in Section 5.
+
 ## Data Points Referenced
 
 | ID | Metric | Value | Source |

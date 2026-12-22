@@ -148,7 +148,7 @@
         "doi": null,
         "accessed": "2026-12-14"
       },
-      "context": "Teofilo Eq. 2.1 assigns approximately 3.5 MeV to the alpha particle and 14.1 MeV to the neutron (about 80%).",
+      "context": "DIRD #30 Eq. 2.1 assigns approximately 3.5 MeV to the alpha particle and 14.1 MeV to the neutron (about 80%).",
       "confidence": "high",
       "verification_status": "verified",
       "source_cross_checked": true,
@@ -156,7 +156,7 @@
       "calculation_status": "recomputed",
       "withdrawn": false,
       "verified": true,
-      "verification_note": "The neutral-atom mass difference (2.01410177812 + 3.0160492779 − 4.00260325413 − 1.00866491606) u times 931.49410372 MeV/u gives 17.5893 MeV, consistent with IAEA’s 17.589 MeV and rounded to 17.6 MeV. Electron rest masses cancel and binding corrections are negligible at this precision. The neutron share uses the separate split in Teofilo Eq. 2.1."
+      "verification_note": "The neutral-atom mass difference (2.01410177812 + 3.0160492779 − 4.00260325413 − 1.00866491606) u times 931.49410372 MeV/u gives 17.5893 MeV, consistent with IAEA’s 17.589 MeV and rounded to 17.6 MeV. Electron rest masses cancel and binding corrections are negligible at this precision. The neutron share uses the separate split in DIRD #30 Eq. 2.1."
     },
     {
       "id": "s04-008",

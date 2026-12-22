@@ -90,7 +90,7 @@ Claims such as instantaneous acceleration, transmedium travel, and absence of so
 | 6 | Advanced Materials | 先進材料 | Metamaterials; CNT; graphene; AARO/ORNL specimen; subatomic bonding claims |
 | 7 | Integrated Model | 整合模型 | Requirements map; constraint classification |
 | 8 | Intelligence Gaps | 情報缺口 | Research priorities; definitive evidence criteria |
-| 9 | Mathematical Foundations | 數學與相對論基礎 | Proper acceleration; oblate shell geometry; tidal and EM constraints |
+| 9 | Mathematical Foundations | 數學與相對論基礎 | Proper acceleration; spheroidal shell geometry; tidal and EM constraints |
 | A–F | Appendices | 附錄 | Glossary; equations; DIRD list; confidence definitions; falsification criteria; source audit |
 
 ---
@@ -103,7 +103,7 @@ Claims such as instantaneous acceleration, transmedium travel, and absence of so
 | `data/statistics/` | Per-section quantitative data (45 data points) | 各節定量資料 |
 | `data/timelines/` | UAP investigation history; DIRD catalog (CSV) | 調查歷程時間軸 |
 | `data/comparisons/` | Energy density; materials gap analysis (CSV) | 能量密度與材料差距比較 |
-| `references/bibliography.json` | Master bibliography (75 sources) | 主參考書目 |
+| `references/bibliography.json` | Master bibliography (76 sources) | 主參考書目 |
 | `references/source-registry.json` | URL verification registry (34 URLs) | URL 驗證登錄 |
 | `references/note-map.json` | Canonical note-to-source map (`ref-*` / `KJ-*` -> `src-*` + auxiliary IDs) | canonical 註記與來源對照表 |
 | `references/per-section/` | Per-section reference documentation | 各節參考文獻 |
@@ -168,11 +168,11 @@ Example:
 
 | Type / 類型 | Count | % |
 |-------------|-------|---|
-| Peer-reviewed / 同儕審查 | 44 | 58.7% |
-| Government / 政府文件 | 10 | 13.3% |
-| DIRD / 國防情報參考文件 | 12 | 16.0% |
-| Books / 學術專書 | 7 | 9.3% |
-| Preprints / 預印本 | 2 | 2.7% |
+| Peer-reviewed / 同儕審查 | 44 | 57.9% |
+| Government / 政府文件 | 10 | 13.2% |
+| DIRD / 國防情報參考文件 | 12 | 15.8% |
+| Books / 學術專書 | 7 | 9.2% |
+| Preprints / 預印本 | 3 | 3.9% |
 
 ### Key Government Sources / 主要政府來源
 
@@ -229,9 +229,9 @@ Run from the repository root with Python 3.11. CI runs unit tests, offline check
 | §§9.9–9.10 and Appendix E | Tides, induction, two-clock comparison and interval rejection / 潮汐、電磁感應、雙鐘比較與區間排除 |
 | Editions / 各版 | Selected values and equations across Markdown, JSON and LaTeX, plus citations and author metadata / 關鍵數值、公式、引文和作者資料 |
 
-**Section 9 result.** For the specific smooth global oblate profile, the dominant energy condition throughout a time interval leaves only flat geometry. This deduction uses [Huang and Lee’s rigidity result](https://arxiv.org/pdf/1706.03732v3#page=2) and a local curvature calculation. It does not decide the case of a different exterior. The two numerical examples illustrate how to test a metric and give no measurements of a UAP.
+**Section 9 result.** For the specific smooth global profiles with one or several centres, the dominant energy condition throughout a time interval leaves only flat geometry. This deduction uses [Huang and Lee’s rigidity result](https://arxiv.org/pdf/1706.03732v3#page=2) and a local curvature calculation. It does not decide the case of a different exterior. The numerical examples illustrate how to test a metric and give no measurements of a UAP.
 
-**第 9 節結論。** 若本文特定的平滑全域扁球剖面在一段時間內處處滿足主導能量條件，只剩平坦幾何。此推導採用 [Huang 與 Lee 的剛性結果](https://arxiv.org/pdf/1706.03732v3#page=2)及局部曲率計算，無法據此判定其他外部解。兩個數值算例僅供檢驗度規，未使用 UAP 量測資料。
+**第 9 節結論。** 若本文特定的單中心或多中心平滑全域剖面在一段時間內處處滿足主導能量條件，只剩平坦幾何。此推導採用 [Huang 與 Lee 的剛性結果](https://arxiv.org/pdf/1706.03732v3#page=2)及局部曲率計算，無法據此判定其他外部解。各數值算例僅供檢驗度規，未使用 UAP 量測資料。
 
 Both Markdown editions and LaTeX share the same figures. To regenerate them, install the optional plotting dependencies and run the commands below.
 
@@ -264,13 +264,13 @@ UFO-dynamics-reverse-engineering/
 │   ├── timelines/                   # Historical events (2 CSVs)
 │   └── comparisons/                 # Cross-domain analysis (2 CSVs)
 ├── references/
-│   ├── bibliography.json            # 75 sources
+│   ├── bibliography.json            # 76 sources
 │   ├── source-registry.json         # URL verification
 │   ├── note-map.json                # ref-*/KJ-* → src-* + auxiliary IDs
 │   └── per-section/                 # 9 reference files
 ├── latex/
 │   ├── main.tex                     # REVTeX 4-2 paper
-│   ├── references.bib               # 75 BibTeX entries
+│   ├── references.bib               # 76 BibTeX entries
 │   └── figures/
 ├── scripts/                          # Validation, calculations, figures
 ├── tests/                           # Repository and scientific regression tests
@@ -278,7 +278,7 @@ UFO-dynamics-reverse-engineering/
 ├── .github/workflows/               # validate.yml (required), url-audit.yml (weekly)
 ├── requirements.txt
 ├── requirements-figures.txt          # Optional dependencies for plotting
-├── transcription.md                 # Mirror of docs/zh-TW/transcription.md
+├── transcription.md                 # Notes on Imminent, Ch. 16. Mirror of docs/zh-TW/transcription.md
 ├── .zenodo.json
 ├── CLAUDE.md
 ├── CITATION.cff
@@ -297,7 +297,7 @@ This project was produced through a structured collaboration between the human a
 
 | Contribution / 貢獻 | Description / 說明 |
 |---------------------|--------------------|
-| Literature synthesis / 文獻綜整 | Cross-referencing 75 sources / 交叉比對 75 筆來源 |
+| Literature synthesis / 文獻綜整 | Cross-referencing 76 sources / 交叉比對 76 筆來源 |
 | Equation typesetting / 公式排版 | Markdown + LaTeX (REVTeX 4-2) formatting / 格式化 |
 | Structural organization / 結構組織 | 9-section architecture, bilingual parity / 九章節架構、雙語對照 |
 | Data infrastructure / 資料基礎設施 | JSON Schema, statistics, timelines, source registry / 驗證架構 |

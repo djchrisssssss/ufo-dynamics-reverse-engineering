@@ -27,9 +27,9 @@
 
 What can public records establish about the reported motion of unidentified aerial phenomena (UAP)? We examine the Nimitz, Gimbal and GoFast cases, separating sensor records from estimates that depend on timing, geometry or weather. The data do not identify a propulsion mechanism. We then ask whether Alcubierre warp metrics, nuclear fusion, the dynamical Casimir effect or metamaterials could account for the reported flight characteristics known as the "Five Observables".
 
-**Principal finding:** In our assessment, no reported UAP behavior examined here is directly excluded by a known conservation law or no-go theorem, and general relativity admits spacetime geometries with the unusual coordinate motion the reports describe. This is a statement of physical admissibility, not of occurrence or feasibility: public UAP data are generally too poorly calibrated to establish the extreme kinematics and absent signatures used as inputs, and no physically realizable, conserved, stable, and controllable source for the required stress-energy has been demonstrated. The remaining gap is of two kinds. Compact power, materials, and thermal management are engineering problems; realizing and controlling the source of a target metric is an open physics problem with no known route, not an engineering shortfall. GR already couples stress-energy to curvature, so the unresolved issue is source realization and control, not a separate energy-to-curvature conversion interaction. Claims of medium isolation, universal THz/DCE emission, or morphology–velocity sequences are not derived by the cited literature. A missing signal constrains a model only if its predicted strength and the calibrated detection limits make the signal observable (Appendix E).
+**Principal finding:** In our assessment, no reported UAP behavior examined here is directly excluded by a known conservation law or no-go theorem, and general relativity admits spacetime geometries with the unusual coordinate motion the reports describe. This is a statement of physical admissibility, not of occurrence or feasibility: public UAP data are generally too poorly calibrated to establish the extreme kinematics and absent signatures used as inputs, and no physically realizable, conserved, stable, and controllable source for the required stress-energy has been demonstrated. The remaining gap is of two kinds. Compact power, materials, and thermal management are engineering problems; realizing and controlling the source of a target metric is an open physics problem with no known route, not an engineering shortfall. GR already couples stress-energy to curvature, so the unresolved issue is source realization and control, not a separate energy-to-curvature conversion interaction. Claims of medium isolation, universal THz/DCE emission, or morphology–velocity sequences are not derived by the studies checked in Section 3.3. A missing signal constrains a model only if its predicted strength and the calibrated detection limits make the signal observable (Appendix E).
 
-Section 9.8 gives a narrower result. Within our smooth, asymptotically flat global family of oblate metrics, requiring the dominant energy condition everywhere leaves only flat geometry. This restriction on one construction does not determine what caused any report.
+Section 9.8 gives a narrower result. Within our smooth, asymptotically flat global families with one or several centres, requiring the dominant energy condition everywhere leaves only flat geometry. This restriction on one construction does not determine what caused any report.
 
 > This document is an independent scientific assessment. No classified information was used. Source access varies. [Appendix F](source-audit.md) covers the numbered bibliography. [Appendix G](auxiliary-audit.md) covers the auxiliary evidence. The authors’ unpublished notes could not be independently checked. They inform only the exploratory model in Sections 9.7–9.10.
 
@@ -109,7 +109,7 @@ Intelligence Community Directive (ICD) 203 §D.6.e(2) distinguishes confidence i
 
 # KEY JUDGMENTS
 
-**1.** We assess with **high confidence** that no reported UAP behavior examined here — extreme acceleration, hypersonic speed, transmedium travel, or the absence of expected signatures — is directly excluded by a known conservation law or no-go theorem, and that general relativity admits spacetime geometries with the unusual coordinate motion the reports describe. [KJ-1] We assess descriptions of apparent motion and nondetection before assigning them a cause. The cited studies do not prove a universal admissibility theorem. This judgment concerns physical admissibility, not occurrence or feasibility. The public UAP record is not sufficiently calibrated to establish that any object performed as reported; admissibility does not show that the required stress-energy is physically realizable (see Key Judgment 9); and no cited mechanism derives the absence of signatures. All mechanism comparisons in this assessment are therefore conditional and model-dependent.
+**1.** We assess with **high confidence** that no reported UAP behavior examined here — extreme acceleration, hypersonic speed, transmedium travel, or the absence of expected signatures — is directly excluded by a known conservation law or no-go theorem, and that general relativity admits spacetime geometries with the unusual coordinate motion the reports describe. [KJ-1] We assess descriptions of apparent motion and nondetection before assigning them a cause. The cited studies do not prove a universal admissibility theorem. This judgment concerns physical admissibility, not occurrence or feasibility. The public UAP record is not sufficiently calibrated to establish that any object performed as reported; admissibility does not show that the required stress-energy is physically realizable (see Key Judgment 9); and none of the studies checked in Section 3.3 derives the reported absence of sonic, thermal or electromagnetic signatures. [ref-057c] All mechanism comparisons in this assessment are therefore conditional and model-dependent.
 
 **2.** We assess with **high confidence** that the Alcubierre metric permits apparent superluminal motion while preserving local special relativity. [KJ-2] In standard GR, the nontrivial Natário-class configurations covered by the cited theorem violate the weak energy condition. Olum obtains this violation for superluminal travel as he defines it, assuming the generic condition. Some timelike observers then measure negative energy density. These conclusions depend on the respective hypotheses. [KJ-3]
 
@@ -117,7 +117,7 @@ Intelligence Community Directive (ICD) 203 §D.6.e(2) distinguishes confidence i
 
 **4.** We assess with **high confidence** that deuterium–tritium fusion releases approximately 3.37 × 10¹⁴ J/kg of combined reactants and that selected NIF shots achieved target gain above one. Neither result establishes a viable power source for metric engineering. [KJ-5] The studies reviewed here do not demonstrate a compact mobile power system.
 
-**5.** We assess with **high confidence** that the cited dynamical Casimir experiment demonstrates microwave photon production in a deliberately time-modulated superconducting boundary. We also assess with **high confidence** that this result does not, by itself, predict any electromagnetic spectrum for a hypothetical warp metric: no cited calculation establishes broadband, terahertz, or soft-X-ray emission from a subluminal warp configuration. [KJ-6]
+**5.** We assess with **high confidence** that the cited dynamical Casimir experiment demonstrates microwave photon production in a deliberately time-modulated superconducting boundary. We also assess with **high confidence** that this result does not, by itself, predict any electromagnetic spectrum for a hypothetical warp metric: none of the four quantum-field studies cited for this judgment establishes broadband, terahertz, or soft-X-ray emission from a subluminal warp configuration. [KJ-6]
 
 **6.** We have **high confidence** that sufficiently strong radiofrequency fields can heat tissue and that low-frequency fields can induce electrical stimulation of nerves. We have **low confidence** in attributing specific reports to these mechanisms. The cited accounts do not establish individual exposure, dose or causation. [KJ-7]
 
@@ -145,7 +145,7 @@ Intelligence Community Directive (ICD) 203 §D.6.e(2) distinguishes confidence i
 >
 > [KJ-5] The D–T value of ~3.37 × 10¹⁴ J/kg follows from the energy per reaction and combined reactant mass (§4). LLNL reports target gain 4.13 for April 7, 2025. This ratio excludes the electrical input to the laser system. [Derived specific energy, measured target gain]
 >
-> [KJ-6] Wilson et al. demonstrated microwave DCE radiation in a deliberately modulated superconducting circuit. The experiment did not test a warp metric or derive a UAP, THz, or X-ray signature. [VERIFIED experiment; unsupported extrapolation removed]
+> [KJ-6] Wilson et al. demonstrated microwave DCE radiation in a deliberately modulated superconducting circuit. The experiment did not test a warp metric or derive a UAP, THz, or X-ray signature. Lähteenmäki et al. study a Josephson metamaterial and Schützhold studies refractive-index perturbations. Finazzi et al. treat a warp drive that becomes superluminal and state that no Hawking radiation forms if the bubble stays subluminal. None gives a spectrum for a subluminal warp metric. [VERIFIED experiment; unsupported extrapolation removed]
 >
 > [KJ-7] Biological effects of sufficiently intense EM exposure are established, but DIRD #26 does not establish exposure or causation in individual UAP reports. ODNI's 2022 Annual Report on UAP reported no encounter confirmed to contribute directly to adverse health-related effects. [VERIFIED general effects; case attribution unverified]
 >
@@ -358,7 +358,7 @@ The five reported traits define a list of questions. A common mechanism becomes 
 
 **1. Atmospheric plasma.** The UK Ministry of Defence's Project Condign study proposed buoyant charged plasmas for some events. Its executive summary (para. 12) acknowledges uncertainty about their formation and persistence. A test for a particular event needs predictions of brightness, duration and apparent motion under the recorded atmospheric conditions. [ref-045a]
 
-**2. Sensor effects and interpretation.** Parallax can make a slowly moving object appear fast against a distant background. [ref-045b] For GoFast, NASA's 2023 study team estimated an altitude near 13,000 ft and a speed near 40 mph, neglecting wind effects on the aircraft. [ref-045c] AARO's 2025 case analysis estimated 5–92 mph after accounting for the wind's contribution to the object's motion. [ref-045e] These estimates use different wind assumptions. AARO found no anomalous speed and left the object's identity open. A similar test of the reported Nimitz descent would require independent, synchronized observations of that interval. The later video cannot supply them.
+**2. Sensor effects and interpretation.** Parallax can make a slowly moving object appear fast against a distant background. [ref-045b] For GoFast, NASA's 2023 study team estimated an altitude near 13,000 ft and a speed near 40 mph, neglecting wind effects on the aircraft. [ref-045c] AARO's 2025 case analysis estimated 72–161 mph relative to the ground, depending on the assumed heading, and 5–92 mph after removing the wind's contribution. [ref-045e] The NASA value and the two AARO ranges are different quantities and should not be compared directly. AARO found no anomalous speed and left the object's identity open. A similar test of the reported Nimitz descent would require independent, synchronized observations of that interval. The later video cannot supply them.
 
 **3. Human technology.** A human-built aircraft remains a candidate when its predicted motion and appearance fit the observations within their uncertainties. Establishing its origin would require additional evidence independent of flight performance.
 
@@ -378,7 +378,7 @@ $$G_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4} T_{\mu\nu}$$
 
 where $G_{\mu\nu}$ is the Einstein tensor (encoding spacetime curvature), $\Lambda$ is the cosmological constant, $g_{\mu\nu}$ is the metric tensor, $G$ is Newton's gravitational constant, $c$ is the speed of light, and $T_{\mu\nu}$ is the stress-energy tensor (encoding matter and energy distribution).
 
-A key feature of GR is that it can be solved "in reverse": one can specify a desired spacetime geometry and then determine what matter-energy distribution would be required to produce it. This approach — sometimes called "metric engineering" or "spacetime engineering" — is the foundation of warp drive research. [ref-047]
+A key feature of GR is that it can be solved "in reverse": one can specify a desired spacetime geometry and then determine what matter-energy distribution would be required to produce it. This approach — sometimes called "metric engineering" or "spacetime engineering" — underlies Alcubierre's 1994 construction and Puthoff's DIRD #15. Calculating the required tensor does not show that any matter can supply it. [ref-047]
 
 ### 3.2 The Alcubierre Warp Drive
 
@@ -419,10 +419,12 @@ The warp-bubble label does not by itself provide a model of UAP observables. A t
 | Transmedium travel | Not predicted; a metric is not an impermeable interface |
 | Low observability | Requires observer-specific null-geodesic ray tracing |
 | Gravitational lensing | Curvature affects null geodesics, but magnitude and image require a specified metric |
-| EM emissions | No generic DCE, THz, or X-ray spectrum has been derived |
+| EM emissions | No generic DCE, THz, or X-ray spectrum is derived in the studies checked |
 | Biological effects | Requires measured exposure and dose; no UAP attribution is established |
 
-The table lists tests a candidate mechanism would have to pass. The same uncalibrated reports motivated the hypothesis and the suggested signatures, so using their agreement as confirmation would be circular. Puthoff (DIRD #15, Table 1) discusses frequency shifts for selected metric coefficients. Neither that analysis nor the Alcubierre metric predicts all Five Observables. [ref-057]
+The table lists tests a candidate mechanism would have to pass. The same uncalibrated reports motivated the hypothesis and the suggested signatures, so using their agreement as confirmation would be circular. Puthoff (DIRD #15) relates assumed metric changes to frequency shifts, abrupt motion seen from outside, loss of outside sounds, high-speed water impact, changes in apparent size or shape, and sudden disappearance. Its Table 1 gives scaling relations, but the effects on a craft are described qualitatively and assume that the metric can be controlled. The report gives no source for an engineered craft metric and no matter coupling or image calculation. Neither that analysis nor the Alcubierre metric quantitatively derives all Five Observables. [ref-057]
+
+Our negative statements about warp signatures cover the warp-metric, ray-tracing, dynamical Casimir and semiclassical studies listed in this note. None calculates an atmospheric interaction, a terahertz or X-ray spectrum for a subluminal warp metric, or the outline of a craft seen from outside. Other literature may do so. [ref-057c]
 
 #### 3.3.1 Apparent Morphology Requires Ray Tracing
 
@@ -430,7 +432,23 @@ Apparent shape cannot be inferred from bubble speed or a scalar “intensity” 
 
 A Lorentz-factor-style morphology factor such as $\gamma_\mathrm{eff}=(1-v_s^2f^2/c^2)^{-1/2}$ is not an image-formation solution, and applying the point-mass lens equation to an anisotropic warp stress tensor is not justified. In general relativity, light that couples only to the metric follows null geodesics that are achromatic in the geometric-optics limit. This holds inside the bubble wall's stress-energy as well as in vacuum. Wavelength-dependent fringing would instead indicate a dispersive medium such as plasma, a material optical element, or wave-optics effects.
 
-**Assessment:** No morphology–velocity matrix or chromatic signature is established. A defensible prediction requires numerical ray tracing from an explicit metric and uncertainty-aware comparison with calibrated, multi-angle imagery. Until such a calculation exists, reported shape diversity neither supports nor falsifies a warp hypothesis. [ref-056] [ref-057]
+**Assessment:** No morphology–velocity matrix or chromatic signature is established. A defensible prediction requires numerical ray tracing from an explicit metric and uncertainty-aware comparison with calibrated, multi-angle imagery. Section 9.8 traces rays through several static examples, none calibrated to any report. Reported shape diversity neither supports nor falsifies a warp hypothesis. [ref-056] [ref-057]
+
+#### 3.3.2 Reported Shapes and What the Models Can Represent
+
+Chapter 16 of Elizondo's memoir proposes that the number of spacetime bubbles sets the shape of a craft. This is a participant's account, not a measurement or a calculated solution. [ref-057a] The models in Section 9.8 take the axis ratio $\varepsilon=R_z/R_\perp$ or the positions of several centres as free inputs. They can represent similar outlines but predict none of them.
+
+| Shape | Account in the book | Models in Section 9.8 |
+|---|---|---|
+| Sphere | Starting point, the only shape protected evenly in every direction | Representable, $\varepsilon=1$ |
+| Disc | One bubble around a flattened sphere | Representable, $0<\varepsilon<1$ |
+| Cigar | Two bubbles, one at each end | Representable as one elongated profile, $\varepsilon>1$, or as a two-lobed region with two centres |
+| Triangle | Three merged bubbles. Four for a large triangle in the table, raised as a question in the text | Representable as a three-lobed region with three centres |
+| Boomerang | Five bubbles in the table, a row of them in the text | Representable with five centres, and also with three |
+
+**Limits of the model.** All five outlines share one restriction. If the dominant energy condition holds everywhere in these smooth global families, only flat geometry remains. This constrains the models and does not support any shape. The number of centres does not fix the outline. Three centres give a three-lobed region or a boomerang, depending on their arrangement. In one static example with a strong lapse change, $N_0=1.5$, a round craft inside three bubbles looks like a rounded triangle to a distant observer. That example violates the dominant energy condition. Within these models, outline alone therefore identifies neither the craft nor the number of bubbles.
+
+**Limits of the reports.** Powell et al. (2023, self-published) filtered more than 100,000 reports down to 301. Discs made up 36.5%, triangles 11.0%, spheres 6.0% and cigars 3.3%. [ref-057b] These shares describe selected witness reports. They are not measured shapes or a representative sample. Viewing angle can make a disc look round, oval or elongated, and separate lights can be read as one triangular craft. The book draws on reported shapes when it assigns bubble numbers, so agreement with similar reports would not be an independent test.
 
 ### 3.4 Negative Energy and the Quantum Vacuum
 
@@ -484,7 +502,7 @@ Using the [IAEA reaction energy](https://nds.iaea.org/records/a8fmf-nx198/files/
 
 ### 4.2 Deuterium-Tritium Fusion
 
-Teofilo (DIRD #30, Eq. 2.1) gives the deuterium–tritium (D–T) reaction and energy split. [ref-070]
+DIRD #30 (Eq. 2.1) gives the deuterium–tritium (D–T) reaction and energy split. [ref-070]
 
 $${}^2_1\text{D} + {}^3_1\text{T} \rightarrow {}^4_2\text{He} \,(3.5 \text{ MeV}) + n \,(14.1 \text{ MeV})$$
 
@@ -523,7 +541,7 @@ In Winterberg’s particular ignition model (DIRD #11), the D–D temperature es
 
 $$p + {}^{11}_5\text{B} \rightarrow 3 \, {}^4_2\text{He} + 8.7 \text{ MeV}$$
 
-Teofilo’s illustrative comparison uses ion energies of 300 keV for p-¹¹B and 50 keV for D–T. The ratio depends on the model. The primary reaction alone does not determine neutron production from secondary reactions or the efficiency of direct energy conversion.
+The illustrative comparison in DIRD #30 uses ion energies of 300 keV for p-¹¹B and 50 keV for D–T. The ratio depends on the model. The primary reaction alone does not determine neutron production from secondary reactions or the efficiency of direct energy conversion.
 
 ### 4.4 Heavy Water (D₂O) as Fuel Reservoir
 
@@ -537,7 +555,7 @@ The [US Department of Energy](https://www.energy.gov/sites/prod/files/2014/03/f8
 
 ### 4.5 Compact Fusion Reactor Concepts
 
-Miley (DIRD #9, §1) describes inertial electrostatic confinement (IEC), in which electrostatic fields accelerate ions toward a central region. Teofilo (DIRD #30) discusses candidate fusion fuels for propulsion. [ref-082]
+Miley (DIRD #9, §1) describes inertial electrostatic confinement (IEC), in which electrostatic fields accelerate ions toward a central region. DIRD #30 discusses candidate fusion fuels for propulsion. [ref-082]
 
 These studies do not establish net electric power in a mobile reactor. A propulsion assessment would need the full power balance, including recirculating loads, conversion losses, shielding and heat rejection. Target gain alone cannot resolve this question. [ref-083]
 
@@ -656,9 +674,9 @@ Could interactions below the atomic scale enhance bulk tensile strength? Testing
 
 **Quark matter.** At zero chemical potential, [Aoki et al. (2006)](https://arxiv.org/pdf/hep-lat/0611014v1) found lattice evidence for a smooth crossover. [Bazavov et al. (2019)](https://arxiv.org/pdf/1812.08235v2#page=7) put the chiral crossover temperature at 156.5 ± 1.5 MeV. [Brookhaven](https://www.bnl.gov/newsroom/news.php?a=110303&lang=en) reports liquid-like behaviour in RHIC heavy-ion collisions. [CERN](https://home.cern/atlas-observes-top-quarks-lead-lead-collisions/) describes a characteristic quark–gluon plasma lifetime of order 10⁻²³ s in heavy-ion collisions. Researchers infer plasma properties from collision products. [ref-115]
 
-**Hypotheses about dense matter.** Bodmer (1971) considered compact nuclei of lower energy than ordinary nuclei. Witten (1984) examined a cosmological scenario in which dense quark nuggets could survive if their energy per baryon were below 938 MeV. [ref-116] Neither hypothesis establishes that such matter exists or can serve as a structural material.
+**Hypotheses about dense matter.** Bodmer (1971) considered compact nuclei of lower energy than ordinary nuclei. Witten (1984) examined a cosmological scenario in which dense quark nuggets could survive only if their energy per baryon were below 938 MeV. [ref-116] Neither hypothesis establishes that such matter exists or can serve as a structural material.
 
-**Relevance to materials.** A coupling constant alone cannot predict a material’s tensile strength. In particular, dividing a QCD coupling by the [electromagnetic fine-structure constant](https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=45) (about 7.3 × 10⁻³ at low energy) gives no basis for a hundredfold increase in strength. The cited QCD studies do not specify how the proposed material would carry a tensile load. [ref-117]
+**Relevance to materials.** A coupling constant alone cannot predict a material’s tensile strength. In particular, dividing a QCD coupling by the [electromagnetic fine-structure constant](https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=45) (about 7.3 × 10⁻³ at low energy) gives no basis for a hundredfold increase in strength. For Bodmer and Witten we read only the abstracts. Neither abstract says how such matter would carry a tensile load in a bulk material. [ref-117]
 
 **Assessment:** While the strong force is **verified** physics, the concept of macroscopic materials bonded by subatomic forces is **speculative** with no known physical mechanism for realization.
 
@@ -736,7 +754,7 @@ The principal constraints are more accurately characterized as follows:
 | Energy requirements | Depend strongly on metric and desired effect | Cannot be reduced to compact-fusion sizing | **Model-dependent** |
 | Structural integrity | CNT/graphene strengths measured | Relevant inertial, pressure and tidal loads not measured | **Undetermined** |
 | Metamaterial cloaking | Limited-frequency demonstrations exist | Optical bandwidth and loss remain | **Engineering research, not UAP evidence** |
-| EM signatures | Require explicit quantum-field calculation | No universal DCE/THz prediction | **Undetermined** |
+| EM signatures | Require explicit quantum-field calculation | No universal DCE/THz prediction in the studies checked [ref-057c] | **Undetermined** |
 | Biological effects | General exposure mechanisms known | Exposure and UAP causation unestablished | **Underdetermined** |
 
 **Bottom line:** The present literature supports conditional calculations, not a coherent UAP propulsion architecture. General relativity needs no separate energy-to-curvature interaction, but no physically realizable and controlled source for the required metric has been demonstrated. Claimed acceleration, medium isolation, morphology, EM spectrum, and biological effects remain source-dependent or model-dependent rather than mutually confirming evidence.
@@ -964,13 +982,13 @@ The contracted Bianchi identity $\nabla_\mu G^{\mu\nu}=0$ conserves the required
 
 Silence might suggest testing acoustic transmission and a sensation of suspension might suggest free fall. The unpublished notes cannot be independently checked. We infer no frequency, measured parameter or common cause from these analogies. [ref-131]
 
-### 9.8 A Trial Geometry for an Oblate Shell
+### 9.8 A Trial Geometry for a Spheroidal Shell
 
-**Geometry and domain.** We choose the aspect ratio as a free input. [ref-132] An apparent outline also depends on the observer and light propagation (Section 3.3.1). Use fixed positive semiaxes and define
+**Geometry and domain.** We choose the aspect ratio as a free input. [ref-132] An apparent outline also depends on the observer and light propagation (Section 3.3.1). The shape is oblate for $\varepsilon<1$, spherical for $\varepsilon=1$ and prolate for $\varepsilon>1$. Use fixed positive semiaxes and define
 
 $$
 \begin{aligned}
-\chi^2 &=\sum_i d_i(q^i)^2,\qquad 0<\varepsilon=R_z/R_\perp<1,\\
+\chi^2 &=\sum_i d_i(q^i)^2,\qquad \varepsilon=R_z/R_\perp>0,\\
 d_x&=d_y=R_\perp^{-2},\qquad d_z=R_z^{-2}.
 \end{aligned}
 $$
@@ -1050,7 +1068,7 @@ $$
 
 Indeed $K_{ij}=(B_i f_{,j}+B_j f_{,i})/(2N)$. At nonzero $B$ any nonparallel gradient gives negative density. The unit-lapse case also falls under the restrictions in [ref-125].
 
-**A global obstruction.** Extend these data smoothly over each complete, boundaryless $\mathbb R^3$ slice. At fixed time $\chi\ge |q|/R_\perp$. The profile and its derivatives decay exponentially with $r=|x|$, as do $\gamma-\delta$ and $K_{ij}$, including the term from translation. In the asymptotic chart the ADM integrals in SI units are [ref-133a]
+**A global obstruction.** Extend these data smoothly over each complete, boundaryless $\mathbb R^3$ slice. At fixed time $\chi\ge |q|/\max(R_\perp,R_z)$. The profile and its derivatives decay exponentially with $r=|x|$, as do $\gamma-\delta$ and $K_{ij}$, including the term from translation. In the asymptotic chart the ADM integrals in SI units are [ref-133a]
 
 $$
 \begin{aligned}
@@ -1080,6 +1098,16 @@ This deduction uses a specific smooth global profile and the DEC. It leaves open
 ![Oblate profile and a separate spherical energy-density section with a zero on the axis](../../latex/figures/shell.png)
 
 Two distinct examples at $\Sigma=6$ in the $y=0$ plane with the centre at the origin. (A) Oblate profile with $\varepsilon=0.55$. The contour marks $\chi=1$. (B) Normalized Eulerian energy density of the spherical Alcubierre example in Section 9.3 for nonzero speed. It vanishes on the dashed axis. Panel B gives no source for panel A.
+
+**Several centres.** Let $f_a$ be the profile above about a centre $q_a$ with the same semiaxes and sharpness, and set $f=1-\prod_a(1-f_a)$ for any finite set of distinct centres that share the displacement $X(t)$. We insert this one function in the full ansatz and recompute the curvature. We do not add metrics. Since $0<f\le1$ and $f$ decays exponentially, the signature argument holds and both ADM integrals vanish. At each centre $f=1$ and $\nabla f=0$, and the Hessian of $f$ is that of a single bubble multiplied by $P_a=\prod_{b\ne a}[1-f_b(q_a)]>0$. Replacing $\mathcal C$ by $\mathcal C P_a$ repeats the central argument for $h$ and the lapse. The shift must vanish because $f$ decays in every direction and its gradient cannot be parallel to one fixed vector everywhere. Only flat geometry therefore satisfies the DEC everywhere, for any finite number and arrangement of centres.
+
+**Traced outlines.** Take $B=U=0$, $\Sigma=6$, $h_{ij}=h_*\delta_{ij}$ and spherical bubbles of radius $r$. Put $A=1+4h_*f(1-f)$. Light then follows the optical index $n=\sqrt{A}/N$. We integrate null rays from a distant observer on the $z$ axis to their first crossing of the plane of the centres, where we place a thin craft. The outlines are therefore primary images. For $N_0=0.5$ some rays turn back and reach the rear face, which adds outer images that we do not draw. Three centres $1.5r$ apart make a three-lobed region (panels A and B), and five centres on two arms make a boomerang (panel C). Three centres on two arms also make a boomerang (panel D). A triangular or V-shaped craft keeps its general form but changes in apparent size. For a disc of radius $0.95r$ inside three bubbles with $h_*=0$ and $N_0=1.5$, the image edge lies $0.92r$ from the middle towards a centre and $0.77r$ away from it, a rounded triangle. With $N_0=0.5$ these distances are $1.03r$ and $1.19r$, which reverses the triangle. With $N_0=0.9$ and $h_*=0.1$ they are $0.96r$ and $1.01r$, close to the true disc.
+
+**What the examples cost.** For $K_{ij}=0$ and $\psi^4=A$, $G_{nn}=-4\psi^{-5}\nabla^2\psi$ and the integral of $\psi^5G_{nn}$ over coordinate space is zero. In these static examples any nonzero $h_*$ therefore gives negative energy density somewhere (panels E and F). For three bubbles with $h_*=0.1$ the minimum is $G_{nn}\approx-2.93/r^2$, or about $-1.4\times10^{41}$ $\mathrm{J/m^3}$ at $r=10$ m. The cases with $h_*=0$ have zero normal density but violate the DEC through their stresses. Light emitted at rest in a core reaches a distant static observer with its frequency multiplied by nearly $N_0$, so the strong image changes imply shifts by factors near $1.5$ or $0.5$ for emitted light. Reflected light from distant static sources would show no net shift. A calibrated spectrum of emitted light could test such a case. These parameters are chosen for illustration. We include no motion, atmosphere or matter source, and no report is fitted.
+
+![Outlines of craft inside several bubbles, traced images and normal curvature](../../latex/figures/multicentre.png)
+
+Static examples at $\Sigma=6$. Shading and the thin solid contour show $f$ and $f=1/2$. Dashed lines are the assumed craft outlines. Blue and orange lines are the primary traced images for $N_0=0.5$ and $N_0=1.5$ with $h_*=0$. (A) Triangular craft of side $2.2r$, three centres. (B) Round craft of radius $0.95r$, the same three centres. (C) V-shaped craft of half-width $0.35r$, five centres spaced $0.9r$ along arms that open at $100^\circ$. (D) The same half-width and angle, three centres spaced $1.5r$. (E, F) $r^2G_{nn}$ in the plane of the centres for the arrangements in A and C with $h_*=0.1$. In E and F, blue marks negative energy density.
 
 ### 9.9 Tidal and Electromagnetic Constraints
 
@@ -1286,15 +1314,17 @@ Entries 01–37 use the [release archive’s file order](https://documents2.theb
 | 27 | Laser Lightcraft Nanosatellites | E. Davis |
 | 28 | Cockpits in the Era of Breakthrough Flight | — |
 | 29 | Negative Mass Propulsion | F. Winterberg |
-| 30 | Aneutronic Fusion Propulsion | V. Teofilo |
+| 30 | Aneutronic Fusion Propulsion | Redacted (see note) |
 | 31 | Detection and High Resolution Tracking of Vehicles at Hypersonic Velocities | W. Culbreth |
 | 32 | Ultracapacitors as Energy and Power Storage Devices | J. Golightly |
 | 33 | MHD Air Breathing Propulsion and Power for Aerospace Applications | S. Macheret |
 | 34 | Cognitive Limits on Simultaneous Control of Multiple Unmanned Spacecraft | — |
 | 35 | Quantum Computing and Utilizing Organic Molecules in Automation Technology | R. Genik |
 | 36 | Quantum Tomography of Negative Energy States in the Vacuum | E. Davis |
-| 37 | Aneutronic Fusion Propulsion II | W. Culbreth |
+| 37 | Aneutronic Fusion Propulsion | Redacted (see note) |
 | 38 | State of the Art and Evolution of High-Energy Laser Weapons (SECRET/NOFORN version, absent from this release) | J. Albertine |
+
+*The title pages of #30 and #37 carry the same title and redact the authors. The archive labels file #37 "II". The DIA list names V. Teofilo for "Aneutronic Fusion Propulsion" and W. Culbreth for "Aneutronic Fusion Propulsion II" without archive numbers. We have not confirmed which file is which.*
 
 *DIA’s [FOIA-00159-2018 response](https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/FOIA%2000159-2018.pdf) records 37 partially disclosed documents totaling 1,473 pages. Entry 38 was outside this release.*
 
@@ -1355,7 +1385,7 @@ For Section 9.10 take hypothetical bounds of $1$ microsecond each. A controlled 
 
 **5. Source consistency.** Failure of a required field equation, matching condition, conservation law or energy condition already rules out the proposed metric and source together. State applicable quantum bounds, causal assumptions, formation history and stability requirements separately.
 
-**6. Event attribution.** A conventional explanation can remove the motivation for a given case. It leaves the mathematical geometry open to separate analysis. No morphology–velocity relation follows from this trial profile.
+**6. Event attribution.** A conventional explanation can remove the motivation for a given case. It leaves the mathematical geometry open to separate analysis. No morphology–velocity relation follows from these trial profiles.
 
 ---
 
@@ -1435,7 +1465,7 @@ Numbers in this list correspond to the source IDs in [the bibliography](../../re
 44. [DIRD] Davis, E. "Antigravity for Aerospace Applications." [2010](https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_19-DIRD_Antigravity_for_Aerospace_Applications.pdf)
 45. [DIRD] Davis, E. "Concepts for Extracting Energy from the Quantum Vacuum." [2010](https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_24-DIRD_Concepts_for_Extracting_Energy_from_the_Quantum_Vacuum.pdf)
 46. [DIRD] Davis, E. "Quantum Tomography of Negative Energy States in the Vacuum." [2011](https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_36-DIRD_Quantum_Tomography_of_Negative_Energy_States_in_the_Vacuum.pdf)
-47. [DIRD] Teofilo, V. "Aneutronic Fusion Propulsion." [2010](https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_30-DIRD_Aneutronic_Fusion_Propulsion.pdf)
+47. [DIRD] Author redacted. "Aneutronic Fusion Propulsion." [2010](https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_30-DIRD_Aneutronic_Fusion_Propulsion.pdf)
 
 ## Books and Monographs [BOOK]
 
@@ -1451,7 +1481,7 @@ Numbers in this list correspond to the source IDs in [the bibliography](../../re
 
 ## Additional Sources [ADD]
 
-54. [BOOK] Elizondo, L. *Imminent: Inside the Pentagon’s Hunt for UFOs.* William Morrow, 2024. Participant memoir.
+54. [BOOK] Elizondo, L. *Imminent: Inside the Pentagon’s Hunt for UFOs.* William Morrow, 2024. Participant memoir. Chapter 16 read in a Chinese edition.
 55. [PR] Knuth, K.H., Powell, R.M. & Reali, P.A. "Estimating Flight Characteristics of Anomalous Unidentified Aerial Vehicles." *Entropy* 21, 939 (2019). DOI: 10.3390/e21100939
 56. [GOV] NASA UAP Independent Study Team. "NASA Unidentified Anomalous Phenomena Independent Study Team Report." 2023.
 57. [GOV] UK Ministry of Defence. "Unidentified Aerial Phenomena in the UK Air Defence Region (Project Condign)." 2000. National Archives web archive edition.
@@ -1473,6 +1503,7 @@ Numbers in this list correspond to the source IDs in [the bibliography](../../re
 73. [GOV] All-domain Anomaly Resolution Office. [Go Fast](https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf). Case Resolution, February 6, 2025, p. 1.
 74. [PRE] Barzegar, H., Buchert, T. & Vigneron, Q. "General formalism, classification, and demystification of the current warp-drive spacetimes." [arXiv:2602.16495v1](https://arxiv.org/abs/2602.16495v1) (2026), pp. 21, 27.
 75. [PR] Huang, L.-H. & Lee, D.A. "Equality in the Spacetime Positive Mass Theorem." *Communications in Mathematical Physics* 376, 2379–2407 (2020). [DOI](https://doi.org/10.1007/s00220-019-03619-w) · [Definition 2.8](https://arxiv.org/pdf/1706.03732#page=5)
+76. [PRE] Powell, R. et al. "The Reported Shape, Size, Kinematics, Electromagnetic Effects, and Presence of Sound of Unidentified Aerial Phenomena from Select Reports, 1947-2016." Scientific Coalition for UAP Studies (2023). [DOI](https://doi.org/10.5281/zenodo.10287332)
 
 ---
 
@@ -1480,7 +1511,7 @@ Numbers in this list correspond to the source IDs in [the bibliography](../../re
 
 This document was produced through a structured collaboration between the human authors and multiple AI systems: GPT (GPT-5, GPT-6.3 Astra) and Claude (Opus, Fable) models, through Codex, Claude Code and OpenClaw. They supported literature synthesis, structure, translation, repository optimization, validation, metadata consistency checks, and disclosure/reporting refinements. The AI contribution included:
 
-- **Literature synthesis**: Organizing and cross-referencing 75 bibliography sources across peer-reviewed articles, government documents, DIRDs, and books.
+- **Literature synthesis**: Organizing and cross-referencing 76 bibliography sources across peer-reviewed articles, government documents, DIRDs, and books.
 - **Equation typesetting**: Formatting mathematical expressions in both Markdown (GitHub-compatible) and LaTeX (REVTeX 4-2).
 - **Structural organization**: Establishing the nine-section architecture, bilingual parity (EN ↔ ZH-TW), and appendix structure.
 - **Data infrastructure**: Generating JSON Schema validation, per-section statistics files, timeline CSVs, and the source registry.
@@ -1493,7 +1524,7 @@ The authors retain responsibility for scientific judgments and conclusions. AI a
 
 The 40 active records include two entries for the same Nimitz scenario. Five withdrawn records retain their IDs and reasons for withdrawal. The historical 42/45 flag counted source checks. Source support, evidence type and calculation status now have separate fields. None of these counts measures the fraction of UAP reports confirmed. See the [verification report](verification-report.md) for the following checks.
 
-- Source provenance and reliability tier for all 75 bibliography entries
+- Source provenance and reliability tier for all 76 bibliography entries
 - Cross-referencing of numerical values against peer-reviewed publications
 - URL verification status for all 34 tracked web sources
 - The authors’ verification markers and the distinction between confidence and likelihood in ICD 203

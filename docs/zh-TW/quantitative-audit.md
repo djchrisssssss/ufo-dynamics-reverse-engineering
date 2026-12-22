@@ -181,14 +181,14 @@ NASA 提供 q = ρv²/2。本文分別假設兩種均勻流的流速為 100 m/s�
 
 **17.6 MeV** · 已重算 · 支持
 
-以中性原子與中子質量差 (2.01410177812 + 3.0160492779 − 4.00260325413 − 1.00866491606) u 乘上 931.49410372 MeV/u，得 17.5893 MeV，與 IAEA 的 17.589 MeV 一致，取概數為 17.6 MeV。電子靜質量相消，此精度可忽略電子束縛能修正。中子占比另據 Teofilo 式 2.1 的能量分配。
+以中性原子與中子質量差 (2.01410177812 + 3.0160492779 − 4.00260325413 − 1.00866491606) u 乘上 931.49410372 MeV/u，得 17.5893 MeV，與 IAEA 的 17.589 MeV 一致，取概數為 17.6 MeV。電子靜質量相消，此精度可忽略電子束縛能修正。中子占比另據 DIRD #30 式 2.1 的能量分配。
 
 - [IAEA Technical Reports Series 357, Table 5.4, D–T channel, p. 49 (PDF p. 59)](https://nds.iaea.org/records/a8fmf-nx198/files/technical-reports-series-357.pdf?download=1#page=59)
 - [NIST, Atomic Weights and Isotopic Compositions for Hydrogen, D and T rows](https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=1)
 - [NIST, Atomic Weights and Isotopic Compositions for Helium, helium-4 row](https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=2)
 - [CODATA 2022, neutron mass in u, PDF p. 47](https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=47)
 - [CODATA 2022, atomic mass constant and energy equivalent, PDF p. 49](https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=49)
-- [Teofilo, DIRD 30, Eq. (2.1), reaction energy split](https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_30-DIRD_Aneutronic_Fusion_Propulsion.pdf)
+- [DIRD 30, Eq. (2.1), reaction energy split](https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_30-DIRD_Aneutronic_Fusion_Propulsion.pdf)
 
 ### s04-008 · 2022 年 12 月 NIF 標靶增益
 

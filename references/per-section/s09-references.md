@@ -54,7 +54,7 @@ These links supply mathematical conventions and measurement methods. They do not
 | ref-130 | Shell motivation and ADM background only. The source decomposition is a proposal. | src-006, src-048, src-049, src-062 |
 | ref-131 | Authors’ analogies drawn from the unpublished compilation | abduction-schema-corpus-2026 |
 | ref-132 | Authors’ trial geometry | abduction-schema-corpus-2026 |
-| ref-133 | Background for shell and metric notation. The oblate ansatz is a proposal. | src-006, src-048, src-049 |
+| ref-133 | Background for shell and metric notation. The spheroidal ansatz is a proposal. | src-006, src-048, src-049 |
 | ref-133a | ADM charges and rigidity theorem used in the conditional global exclusion | src-075 |
 | ref-055b | Coordinate shift and physical transport, a preprint critique | src-074 |
 | ref-134 | Geodesic deviation and tidal-habitability bound | src-048, src-049 |

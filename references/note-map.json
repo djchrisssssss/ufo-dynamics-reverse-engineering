@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-14",
+    "last_updated": "2026-12-22",
     "description": "Maps current note IDs to bibliography and auxiliary records. Retired auxiliary IDs remain for the draft comparison in Appendix G.",
-    "total_notes": 138,
+    "total_notes": 141,
     "total_key_judgments": 12,
     "total_auxiliary_sources": 49
   },
@@ -638,9 +638,8 @@
     "ref-047": {
       "section": "s03",
       "src_ids": [
-        "src-037",
-        "src-048",
-        "src-049"
+        "src-001",
+        "src-037"
       ],
       "auxiliary_ids": []
     },
@@ -750,6 +749,42 @@
       "src_ids": [
         "src-001",
         "src-037"
+      ],
+      "auxiliary_ids": []
+    },
+    "ref-057a": {
+      "section": "s03",
+      "src_ids": [
+        "src-054"
+      ],
+      "auxiliary_ids": []
+    },
+    "ref-057b": {
+      "section": "s03",
+      "src_ids": [
+        "src-076"
+      ],
+      "auxiliary_ids": []
+    },
+    "ref-057c": {
+      "section": "s03",
+      "src_ids": [
+        "src-001",
+        "src-002",
+        "src-003",
+        "src-004",
+        "src-005",
+        "src-006",
+        "src-007",
+        "src-016",
+        "src-017",
+        "src-037",
+        "src-053",
+        "src-062",
+        "src-065",
+        "src-066",
+        "src-067",
+        "src-074"
       ],
       "auxiliary_ids": []
     },
@@ -1457,7 +1492,10 @@
     },
     "KJ-6": {
       "src_ids": [
-        "src-016"
+        "src-016",
+        "src-017",
+        "src-053",
+        "src-065"
       ],
       "auxiliary_ids": []
     },

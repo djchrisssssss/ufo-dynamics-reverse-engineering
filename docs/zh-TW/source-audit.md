@@ -8,11 +8,11 @@
 
 ## 受審稿的引用判讀
 
-支持 20 筆 · 部分支持 46 筆 · 引用不支持 1 筆 · 背景資料 6 筆 · 未能確認 2 筆
+支持 21 筆 · 部分支持 46 筆 · 引用不支持 1 筆 · 背景資料 6 筆 · 未能確認 2 筆
 
 ## 可核對的資料
 
-原文段落 66 筆 · 節選或補充資料 4 筆 · 僅摘要 2 筆 · 僅書目或目錄 3 筆
+原文段落 67 筆 · 節選或補充資料 4 筆 · 僅摘要 2 筆 · 僅書目或目錄 3 筆
 
 可在正文搜尋註記 ID。LaTeX 次數只統計修訂後主檔的明示引用，排除本附錄和僅列書目者。引用次數無法衡量證據強度。
 
@@ -24,9 +24,9 @@
 
 受審稿 ref-030, ref-031, ref-044, ref-045, ref-045d, ref-048, ref-056, ref-057, ref-060, ref-089, ref-093, ref-118, ref-123, ref-124, ref-127, KJ-2, KJ-9
 
-修訂稿 ref-030, ref-031, ref-044, ref-045, ref-045d, ref-048, ref-056, ref-057, ref-060, ref-089, ref-123, ref-124, ref-127, KJ-2, KJ-9
+修訂稿 ref-030, ref-031, ref-044, ref-045, ref-045d, ref-047, ref-048, ref-056, ref-057, ref-057c, ref-060, ref-089, ref-123, ref-124, ref-127, KJ-2, KJ-9
 
-LaTeX `Alcubierre1994` × 17
+LaTeX `Alcubierre1994` × 20
 
 ### src-002 · The unphysical nature of warp drive
 
@@ -36,9 +36,9 @@ LaTeX `Alcubierre1994` × 17
 
 受審稿 ref-049, ref-060, ref-063, ref-119, ref-120a, ref-120c, ref-124, ref-127, KJ-10a
 
-修訂稿 ref-049, ref-060, ref-063, ref-119, ref-120a, ref-120c, ref-124, ref-127, KJ-10a
+修訂稿 ref-049, ref-057c, ref-060, ref-063, ref-119, ref-120a, ref-120c, ref-124, ref-127, KJ-10a
 
-LaTeX `PfenningFord1997` × 9
+LaTeX `PfenningFord1997` × 11
 
 ### src-003 · A warp drive with more reasonable total energy requirements
 
@@ -48,9 +48,9 @@ LaTeX `PfenningFord1997` × 9
 
 受審稿 ref-050
 
-修訂稿 ref-050
+修訂稿 ref-050, ref-057c
 
-LaTeX `VanDenBroeck1999` × 1
+LaTeX `VanDenBroeck1999` × 3
 
 ### src-004 · Breaking the warp barrier: hyper-fast solitons in Einstein-Maxwell-plasma theory
 
@@ -60,9 +60,9 @@ Lentz 提出超光速孤立子，計算歐拉投影、動量限制，以及電�
 
 受審稿 ref-051, ref-055, KJ-9
 
-修訂稿 ref-051, ref-055, KJ-9
+修訂稿 ref-051, ref-055, ref-057c, KJ-9
 
-LaTeX `Lentz2021` × 3
+LaTeX `Lentz2021` × 5
 
 ### src-005 · Generic warp drives violate the null energy condition
 
@@ -72,21 +72,21 @@ LaTeX `Lentz2021` × 3
 
 受審稿 ref-052, ref-055, ref-120a, ref-125, ref-127, KJ-3, KJ-9
 
-修訂稿 ref-052, ref-055, ref-120a, ref-125, ref-127, KJ-3, KJ-9, KJ-10a
+修訂稿 ref-052, ref-055, ref-057c, ref-120a, ref-125, ref-127, KJ-3, KJ-9, KJ-10a
 
-LaTeX `SantiagoVisser2022` × 11
+LaTeX `SantiagoVisser2022` × 13
 
 ### src-006 · Introducing physical warp drives
 
 **部分支持** · 原文段落 · [原文定位](https://arxiv.org/pdf/2102.06824v2) · Abstract, PDF pp. 5, 8–10, 17, 19
 
-Bobrick 與 Martire 提出作慣性運動的殼層，另討論加速，並以地球質量、半徑 10 m 的例子示範時鐘變慢。原文未證明殼層可實現、存在普遍質量下限或本文的扁球剖面。守恆論證受 src-005 質疑。
+Bobrick 與 Martire 提出作慣性運動的殼層，另討論加速，並以地球質量、半徑 10 m 的例子示範時鐘變慢。原文未證明殼層可實現、存在普遍質量下限或本文的旋轉橢球剖面。守恆論證受 src-005 質疑。
 
 受審稿 ref-053, ref-055, ref-118, ref-126, ref-127, ref-130, ref-133, KJ-9
 
-修訂稿 ref-053, ref-055, ref-118, ref-126, ref-127, ref-130, ref-133, KJ-9
+修訂稿 ref-053, ref-055, ref-057c, ref-118, ref-126, ref-127, ref-130, ref-133, KJ-9
 
-LaTeX `BobrickMartire2021` × 8
+LaTeX `BobrickMartire2021` × 10
 
 ### src-007 · Positive energy warp drive from hidden geometric structures
 
@@ -96,9 +96,9 @@ LaTeX `BobrickMartire2021` × 8
 
 受審稿 ref-054, ref-055, ref-126, KJ-9
 
-修訂稿 ref-054, ref-055, ref-126, KJ-9
+修訂稿 ref-054, ref-055, ref-057c, ref-126, KJ-9
 
-LaTeX `FellHeisenberg2021` × 4
+LaTeX `FellHeisenberg2021` × 6
 
 ### src-008 · Wormholes in spacetime and their use for interstellar travel: A tool for teaching general relativity
 
@@ -204,9 +204,9 @@ LaTeX `Lamoreaux1997` × 5
 
 受審稿 ref-087, ref-088, ref-089, ref-094, ref-096, ref-102, ref-121, KJ-6
 
-修訂稿 ref-087, ref-088, ref-089, ref-094, ref-096, ref-102, ref-121, KJ-6
+修訂稿 ref-057c, ref-087, ref-088, ref-089, ref-094, ref-096, ref-102, ref-121, KJ-6
 
-LaTeX `Wilson2011` × 8
+LaTeX `Wilson2011` × 10
 
 ### src-017 · Dynamical Casimir effect in a Josephson metamaterial
 
@@ -216,9 +216,9 @@ LaTeX `Wilson2011` × 8
 
 受審稿 ref-121
 
-修訂稿 ref-088, ref-089, ref-102, ref-121
+修訂稿 ref-057c, ref-088, ref-089, ref-102, ref-121, KJ-6
 
-LaTeX `Lahteenmaki2013` × 3
+LaTeX `Lahteenmaki2013` × 6
 
 ### src-018 · Black hole explosions?
 
@@ -450,15 +450,15 @@ LaTeX `DIRD_ObousyDavis` × 1
 
 ### src-037 · DIRD #15: Advanced Space Propulsion Based on Vacuum (Spacetime Metric) Engineering
 
-**部分支持** · 原文段落 · [原文定位](https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_15-DIRD_Advanced_Space_Propulsion_Based_on_Vacuum_Spacetime_Metric_Engineer.pdf) · 29 March 2010, PDF pp. 5–7, 9–13, §§I–II and Table 1
+**部分支持** · 原文段落 · [原文定位](https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_15-DIRD_Advanced_Space_Propulsion_Based_on_Vacuum_Spacetime_Metric_Engineer.pdf) · 29 March 2010, PDF pp. 5–7, 9–13, §§I–III and Table 1
 
-度規工程討論涵蓋指定係數下的頻移。它未建立形狀、顏色與速度之間的校準關係，也未預測全部五項通報特徵。觀測檢驗條件由本文提出。
+該報告把假設的度規係數對應到頻移、突兀運動、外界聲音消失、入水、外觀大小或形狀改變及突然消失。表 1 列有比例關係，但對飛行器的影響屬定性描述。該報告沒有給出飛行器工程度規的來源，也沒有物質耦合或影像計算，並未推導全部五項通報特徵。觀測檢驗條件由本文提出。
 
 受審稿 ref-015, ref-047, ref-057
 
-修訂稿 ref-015, ref-047, ref-057
+修訂稿 ref-015, ref-047, ref-057, ref-057c
 
-LaTeX `DIRD_Puthoff` × 4
+LaTeX `DIRD_Puthoff` × 6
 
 ### src-038 · DIRD #18: Traversable Wormholes, Stargates, and Negative Energy
 
@@ -476,7 +476,7 @@ LaTeX `DIRD_Davis_Wormholes` × 1
 
 **部分支持** · 原文段落 · [原文定位](https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_11-DIRD_Advanced_Nuclear_Propulsion_for_Manned_Deep_Space_Missions.pdf) · 11 March 2010, PDF pp. 6–7, 15–16
 
-Winterberg 比較特定模型的點火條件，溫度相差約十倍不能外推至所有電漿。燃料表為綜合整理。D–T 放能分配可更直接追溯至 Teofilo 式 2.1。
+Winterberg 比較特定模型的點火條件，溫度相差約十倍不能外推至所有電漿。燃料表為綜合整理。D–T 放能分配可更直接追溯至 DIRD #30 式 2.1。
 
 受審稿 ref-015, ref-068, ref-069, ref-070, ref-076
 
@@ -572,13 +572,13 @@ LaTeX `DIRD_Davis_Tomography` × 4
 
 **部分支持** · 原文段落 · [原文定位](https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_30-DIRD_Aneutronic_Fusion_Propulsion.pdf) · 1 November 2010, PDF pp. 21, 26–27, Eq. 2.1, Figs. 9–10
 
-Teofilo 列出 D–T 放能 17.6 MeV，分為 14.1 與 3.5 MeV，並列出質子與硼-11 產生三個 α 粒子。文中比較採 300 與 50 keV，無法支持普遍的十倍關係或 2026 年商業發展評估。
+DIRD #30 列出 D–T 放能 17.6 MeV，分為 14.1 與 3.5 MeV，並列出質子與硼-11 產生三個 α 粒子。文中比較採 300 與 50 keV，無法支持普遍的十倍關係或 2026 年商業發展評估。封面遮蔽作者，DIA 清單也未將兩筆同名研究對應到檔案。
 
 受審稿 ref-068, ref-077, ref-082, ref-083, ref-086
 
 修訂稿 ref-068, ref-069, ref-070, ref-077, ref-082, ref-083, ref-086
 
-LaTeX `DIRD_Teofilo` × 7
+LaTeX `DIRD_Aneutronic30` × 7
 
 ### src-048 · Gravitation
 
@@ -588,9 +588,9 @@ LaTeX `DIRD_Teofilo` × 7
 
 受審稿 ref-023, ref-024, ref-025, ref-026, ref-035, ref-036, ref-039, ref-046, ref-047, ref-056, ref-122, ref-123, ref-127, ref-130, ref-133, ref-134, KJ-1, KJ-10b
 
-修訂稿 ref-023, ref-024, ref-025, ref-026, ref-036, ref-046, ref-047, ref-056, ref-122, ref-123, ref-127, ref-130, ref-133, ref-134, KJ-1, KJ-4, KJ-10b
+修訂稿 ref-023, ref-024, ref-025, ref-026, ref-036, ref-046, ref-056, ref-122, ref-123, ref-127, ref-130, ref-133, ref-134, KJ-1, KJ-4, KJ-10b
 
-LaTeX `MTW1973` × 18
+LaTeX `MTW1973` × 17
 
 ### src-049 · General Relativity
 
@@ -600,9 +600,9 @@ LaTeX `MTW1973` × 18
 
 受審稿 ref-023, ref-024, ref-025, ref-026, ref-036, ref-046, ref-047, ref-056, ref-122, ref-123, ref-127, ref-130, ref-133, ref-134, KJ-1, KJ-10b
 
-修訂稿 ref-023, ref-024, ref-025, ref-026, ref-035, ref-036, ref-039, ref-046, ref-047, ref-056, ref-122, ref-123, ref-127, ref-130, ref-133, ref-134, KJ-1, KJ-4, KJ-10b
+修訂稿 ref-023, ref-024, ref-025, ref-026, ref-035, ref-036, ref-039, ref-046, ref-056, ref-122, ref-123, ref-127, ref-130, ref-133, ref-134, KJ-1, KJ-4, KJ-10b
 
-LaTeX `Wald1984` × 20
+LaTeX `Wald1984` × 19
 
 ### src-050 · Quantum Fields in Curved Space
 
@@ -648,21 +648,21 @@ Schützhold 分析介電質內雷射引起的折射率擾動如何隨運動方�
 
 受審稿 ref-088, ref-089, ref-093, ref-094, ref-096, ref-102
 
-修訂稿 ref-089, ref-094, ref-096, ref-102
+修訂稿 ref-057c, ref-089, ref-094, ref-096, ref-102, KJ-6
 
-LaTeX `Schutzhold2011` × 4
+LaTeX `Schutzhold2011` × 7
 
 ### src-054 · Imminent: Inside the Pentagon's Hunt for UFOs
 
-**部分支持** · 節選或補充資料 · [原文定位](https://www.everand.com/book/760692620/Imminent-Inside-the-Pentagon-s-Hunt-for-UFOs) · Publisher preview, first-person account of meetings with Jim Lacatski. See also the HISTORY presentation, June 2019
+**部分支持** · 節選或補充資料 · [原文定位](https://www.everand.com/book/760692620/Imminent-Inside-the-Pentagon-s-Hunt-for-UFOs) · Publisher preview, and photographs of eight spreads of Chapter 16 in a Chinese edition (repository commit 5f54821). Imprint and page numbers not recorded. See also the HISTORY presentation, June 2019
 
-試閱可確認作者以參與者身分敘述經歷，未能核到五類特徵的確切書頁。分類另據較早的公開節目，此處刪去有爭議的職稱，不推論官方採用。
+試閱可確認作者以參與者身分敘述經歷。第 16 章書頁支持本文對「時空泡數量與形狀」說法的摘要。書頁陳述作者見解，沒有量測。五類特徵另據較早的公開節目，不推論官方採用。
 
 受審稿 ref-017
 
-修訂稿 ref-017
+修訂稿 ref-017, ref-057a
 
-LaTeX `Elizondo2024` × 2
+LaTeX `Elizondo2024` × 3
 
 ### src-055 · Estimating Flight Characteristics of Anomalous Unidentified Aerial Vehicles
 
@@ -756,9 +756,9 @@ LaTeX `Cheyne1999` × 1
 
 受審稿 ref-055, ref-055a, ref-126, ref-130, ref-133a, ref-136
 
-修訂稿 ref-055, ref-055a, ref-126, ref-130
+修訂稿 ref-055, ref-055a, ref-057c, ref-126, ref-130
 
-LaTeX `Fuchs2024` × 6
+LaTeX `Fuchs2024` × 8
 
 ### src-063 · Superluminal subway: The Krasnikov tube
 
@@ -792,9 +792,9 @@ LaTeX `Hiscock1997` × 1
 
 受審稿 ref-048a, ref-093
 
-修訂稿 ref-048a, ref-093
+修訂稿 ref-048a, ref-057c, ref-093, KJ-6
 
-LaTeX `Finazzi2009` × 2
+LaTeX `Finazzi2009` × 5
 
 ### src-066 · Null geodesics in the Alcubierre warp-drive spacetime: the view from the bridge
 
@@ -804,9 +804,9 @@ LaTeX `Finazzi2009` × 2
 
 受審稿 ref-048a, ref-056a
 
-修訂稿 ref-048a, ref-056a
+修訂稿 ref-048a, ref-056a, ref-057c
 
-LaTeX `ClarkHiscockLarson1999` × 2
+LaTeX `ClarkHiscockLarson1999` × 4
 
 ### src-067 · Detailed study of null and timelike geodesics in the Alcubierre warp spacetime
 
@@ -816,9 +816,9 @@ LaTeX `ClarkHiscockLarson1999` × 2
 
 受審稿 ref-056a
 
-修訂稿 ref-056a
+修訂稿 ref-056a, ref-057c
 
-LaTeX `MullerWeiskopf2012` × 1
+LaTeX `MullerWeiskopf2012` × 3
 
 ### src-068 · Superluminal travel requires negative energies
 
@@ -884,7 +884,7 @@ LaTeX `Deguchi2011` × 1
 
 **支持** · 原文段落 · [原文定位](https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf?ver=qXvjrruO_0MgtnTsfYnCEQ%3D%3D) · Case resolution card, 6 Feb 2025, p. 1 and methodology, wind inputs and Fig. 1
 
-AARO 扣除風的貢獻後，估計物體在約 13,000 呎高度的時速為 5–92 英里。分析未發現異常高速，物體身分仍未定。其風場處理與 NASA 範例不同。
+AARO 估計物體在約 13,000 呎高度，相對地面時速依航向為 72–161 英里，扣除風的貢獻後為 5–92 英里。分析未發現異常高速，物體身分仍未定。NASA 的 40 英里範例是不同的量。
 
 受審稿 ref-045e
 
@@ -900,9 +900,9 @@ LaTeX `AAROGoFast2025` × 2
 
 受審稿 ref-055b
 
-修訂稿 ref-055b
+修訂稿 ref-055b, ref-057c
 
-LaTeX `Barzegar2026` × 3
+LaTeX `Barzegar2026` × 5
 
 ### src-075 · Equality in the Spacetime Positive Mass Theorem
 
@@ -915,3 +915,15 @@ ADM 能量定義為漸近平坦初始資料之空間度規一階導數的表面�
 修訂稿 ref-133a
 
 LaTeX `HuangLee2020` × 1
+
+### src-076 · The Reported Shape, Size, Kinematics, Electromagnetic Effects, and Presence of Sound of Unidentified Aerial Phenomena from Select Reports, 1947-2016
+
+**支持** · 原文段落 · [原文定位](https://zenodo.org/records/10287332) · SCU version, 7 December 2023, shape and size summary table, n = 301
+
+該表列出 301 筆篩選報告中，碟形 110、三角形 33、球形 18、雪茄形 10。研究由作者自行發布，未見獨立同儕審查的證據。本文未將其與付費的 AIAA 2024-3735 版本比對。資料並非實際外形的量測。
+
+受審稿 ref-057b
+
+修訂稿 ref-057b
+
+LaTeX `Powell2023` × 1

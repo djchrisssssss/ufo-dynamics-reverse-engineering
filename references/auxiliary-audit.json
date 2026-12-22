@@ -786,8 +786,8 @@
       "basis": "original",
       "url": "https://nds.iaea.org/records/a8fmf-nx198/files/technical-reports-series-357.pdf?download=1#page=59",
       "locator": "IAEA Technical Reports Series 357, Table 5.4, printed p. 49",
-      "en": "The neutron and helium-4 channel gives 17.589 MeV. This rounds to 17.6 MeV. Dividing by the combined mass is our calculation. The product energy split comes from Teofilo.",
-      "zh": "中子與氦-4 分支給出 17.589 MeV，取概數為 17.6 MeV。除以總質量是本文的計算，產物能量分配另據 Teofilo。",
+      "en": "The neutron and helium-4 channel gives 17.589 MeV. This rounds to 17.6 MeV. Dividing by the combined mass is our calculation. The product energy split comes from DIRD #30.",
+      "zh": "中子與氦-4 分支給出 17.589 MeV，取概數為 17.6 MeV。除以總質量是本文的計算，產物能量分配另據 DIRD #30。",
       "topic_en": "D–T reaction energy",
       "topic_zh": "氘氚反應能量"
     },

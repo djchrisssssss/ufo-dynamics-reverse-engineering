@@ -46,7 +46,7 @@ ANCHORS = {
     "core": (r"x^i-X^i(t)", r"U^i=\dot X^i/c"),
     "effective-source": (r"\sum_a Q_a^\nu", r"\frac{c^4}{8\pi G}"),
     "lapse": (r"c^2 D_i\ln N",),
-    "oblate": (r"0<\varepsilon=R_z/R_\perp<1", r"d_z=R_z^{-2}"),
+    "oblate": (r"\varepsilon=R_z/R_\perp>0", r"d_z=R_z^{-2}"),
     "oblate-profile": (r"\frac{1+\cosh(2\Sigma)}{\cosh(2\Sigma\chi)+\cosh(2\Sigma)}",),
     "oblate-ansatz": (r"1+(N_0-1)f", r"\delta_{ij}+4h_{ij}f(1-f)"),
     "centre-lock": (r"-c(B^i f+U^i)",),

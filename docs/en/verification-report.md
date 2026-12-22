@@ -9,7 +9,7 @@
 
 ## 1. Overview
 
-[Appendix F](source-audit.md) reviews 75 numbered sources against draft 9ba7c35. [Appendix G](auxiliary-audit.md) reviews 49 auxiliary IDs against draft 7ad8f1c. [Appendix H](quantitative-audit.md) checks the quantitative records from draft bf93f40. The following counts refer to 45 statistical records after revision. One record can rely on several sources.
+[Appendix F](source-audit.md) reviews 76 numbered sources against draft 9ba7c35, including one added on 2026-12-22. [Appendix G](auxiliary-audit.md) reviews 49 auxiliary IDs against draft 7ad8f1c. [Appendix H](quantitative-audit.md) checks the quantitative records from draft bf93f40. The following counts refer to 45 statistical records after revision. One record can rely on several sources.
 
 This report documents data provenance, source quality, reproducibility checks, and known limitations for quantitative claims in the UAP Physics Assessment. A source being located does not by itself validate the physical claim made from it.
 
@@ -17,7 +17,7 @@ This report documents data provenance, source quality, reproducibility checks, a
 
 | Metric | Value |
 |--------|-------|
-| Total bibliography sources | 75 |
+| Total bibliography sources | 76 |
 | Statistical records | 45 |
 | Active / withdrawn | 40 / 5 |
 | Active records with a source check on file | 40/40 |
@@ -34,11 +34,11 @@ This report documents data provenance, source quality, reproducibility checks, a
 
 | Source Type | Count | Percentage | Appropriate Evidentiary Use |
 |-------------|-------|-----------|-----------------------------|
-| Peer-reviewed articles | 44 | 58.7% | Strongest category for claims within the paper's tested scope |
-| Government documents | 10 | 13.3% | Primary for institutional facts and official findings; not automatic validation of physics claims |
-| Defense Intelligence Reference Documents | 12 | 16.0% | Commissioned technical analyses; not treated as peer review |
-| Books / Monographs | 7 | 9.3% | Secondary or academic synthesis, assessed title by title |
-| Preprints | 2 | 2.7% | Not peer-reviewed; used only with an explicit caveat |
+| Peer-reviewed articles | 44 | 57.9% | Strongest category for claims within the paper's tested scope |
+| Government documents | 10 | 13.2% | Primary for institutional facts and official findings; not automatic validation of physics claims |
+| Defense Intelligence Reference Documents | 12 | 15.8% | Commissioned technical analyses; not treated as peer review |
+| Books / Monographs | 7 | 9.2% | Secondary or academic synthesis, assessed title by title |
+| Preprints | 3 | 3.9% | Not peer-reviewed; used only with an explicit caveat |
 
 ---
 
@@ -108,7 +108,7 @@ The confidence table includes historical records. For a withdrawn entry, confide
 
 The baseline was [draft 4ff3217](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/tree/4ff3217). The revised [manuscript](full-text.md) contains 38 displayed equations in Section 9 and a decision rule in Appendix E. Numbers below refer to the revised PDF. The entries distinguish definitions, conditional derivations and open requirements. Sections 9.4 and 9.6 have no display equations. Their transport test fixes the emitter, receiver and comparison path before using a single receiver clock. A coordinate shift by itself supplies no arrival advantage.
 
-**Scope of the exclusion.** For the global profile of Section 9.8, the DEC would imply a Minkowski embedding of the initial data by [Huang and Lee, Corollary 4](https://arxiv.org/pdf/1706.03732v3#page=2). This external theorem and the [Gauss relation](https://arxiv.org/pdf/gr-qc/0703035#page=35) restrict the spatial metric at the centre. The subsequent flat-slice and pure-lapse tests leave only flat spacetime. This inference requires the full spacetime DEC throughout a time interval. It gives no exclusion of all matched exteriors or of unrelated UAP explanations.
+**Scope of the exclusion.** For the global profile of Section 9.8, the DEC would imply a Minkowski embedding of the initial data by [Huang and Lee, Corollary 4](https://arxiv.org/pdf/1706.03732v3#page=2). This external theorem and the [Gauss relation](https://arxiv.org/pdf/gr-qc/0703035#page=35) restrict the spatial metric at the centre. The subsequent flat-slice and pure-lapse tests leave only flat spacetime. The same steps apply at each centre of the product profile with several centres. This inference requires the full spacetime DEC throughout a time interval. It gives no exclusion of all matched exteriors or of unrelated UAP explanations.
 
 | Section | PDF equation | Derivation, check or limitation |
 |---|---|---|
@@ -128,7 +128,7 @@ The baseline was [draft 4ff3217](https://github.com/djchrisssssss/ufo-dynamics-r
 | 9.7 | 28 | The core conditions are targets. Bound each deviation using the profile at the core edge. |
 | 9.7 | 29 | Projection of the lapse gradient gives normal proper acceleration. A fixed coordinate observer may differ. |
 | 9.7 | 30 | Conservation of the required tensor follows from Bianchi. The five sectors lack a closed matter model. |
-| 9.8 | 31 | The shape uses displacements in the exterior chart. Require positive axes and an oblate ratio. |
+| 9.8 | 31 | The shape uses displacements in the exterior chart. Require positive axes. Any positive axis ratio is allowed. |
 | 9.8 | 32 | Reduce the even taper to a quotient of hyperbolic cosines. This removes the old central cusp. |
 | 9.8 | 33 | The lapse stays positive. Spatial eigenvalues interpolate between one and the eigenvalues of the identity plus h. |
 | 9.8 | 34 | Transform the shift to the moving chart. The normal stays at the centre only with the cancelling velocity. |
@@ -155,6 +155,8 @@ The baseline was [draft 4ff3217](https://github.com/djchrisssssss/ufo-dynamics-r
 [Foundations](../../scripts/section9_foundations.py), [shell identities](../../scripts/section9_shell.py) and [observables](../../scripts/section9_probes.py) run with the symbolic suite. The [tensor check](../../scripts/section9_tensor.py) compares second-order differences of the four-metric at 50-digit precision with analytic spatial derivatives in the moving frame. The [tests](../../tests/test_section9_tensor.py) include step halving, zero curvature and off-axis projections. The [edition check](../../scripts/validate_section9.py) compares displayed math in order, inline expressions within each subsection and derived benchmarks. CI does not prove the external rigidity theorem, solve a matter evolution problem or establish that any event occurred.
 
 The two synthetic examples have different parameters. For the translating shell in Section 9.8, the central null contraction is negative while the sampled wall density is positive. For the static model in Section 9.10, a finite clock offset implies a polar relative-acceleration gradient. Neither example contributes an empirical record to Appendix H.
+
+The [several-centre check](../../scripts/section9_multicentre.py) compares its static curvature with the single-bubble tensor code, checks the profile and its derivatives at each centre, and tests the traced disc image under step refinement. The DEC statement for several centres reuses the external rigidity theorem. The images are static and uncalibrated.
 
 ---
 

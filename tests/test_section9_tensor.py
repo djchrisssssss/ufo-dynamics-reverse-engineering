@@ -30,6 +30,20 @@ class ShellTensorTests(unittest.TestCase):
                 for field, curvature in zip(fields.tide, (xx, 0, 0, 0, xx, 0, 0, 0, zz)):
                     self.assertAlmostEqual(field, (s.lapse-1)*curvature/s.lapse, delta=1e-13)
 
+    def test_sphere_and_prolate_centre_and_falloff_bound(self):
+        # §9.8 allows every ε > 0. The centre formula has no ε < 1 assumption.
+        for equatorial, polar, energy in ((2, 1, -0.339124), (2, 2, -0.169562), (1, 2, -0.508686)):
+            with self.subTest(equatorial=equatorial, polar=polar):
+                s = Shell(equatorial=equatorial, polar=polar)
+                fields = self.compare(CENTRE, s)
+                scale = s.sigma**2 / math.cosh(s.sigma)**2
+                self.assertAlmostEqual(fields.energy, -8*scale*s.h*(2/equatorial**2 + 1/polar**2), delta=1e-13)
+                self.assertAlmostEqual(fields.energy, energy, places=6)
+                self.compare((0.53, 0.61, 0.29), s)
+                for q in ((3, 0, 0), (0, 0, 3), (1, -2, 0.5)):
+                    chi = math.sqrt((q[0]**2 + q[1]**2)/equatorial**2 + q[2]**2/polar**2)
+                    self.assertGreaterEqual(chi + 1e-12, math.hypot(*q)/max(equatorial, polar))
+
     def test_centre_null_energy_witness(self):
         shell = Shell()
         fields = spacetime(CENTRE, shell)
@@ -75,7 +89,7 @@ class ShellTensorTests(unittest.TestCase):
         self.assertAlmostEqual(self.compare((1, 0, 0), shell).energy, 0, delta=1e-13)
 
     def test_degenerate_parameters(self):
-        for params in (dict(sigma=0), dict(lapse=0), dict(h=-1), dict(polar=0), dict(polar=3),
+        for params in (dict(sigma=0), dict(lapse=0), dict(h=-1), dict(polar=0), dict(equatorial=0),
                        dict(speed=math.inf), dict(sigma=math.nan)):
             with self.subTest(params=params), self.assertRaises(ValueError):
                 Shell(**params)

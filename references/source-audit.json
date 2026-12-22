@@ -116,8 +116,8 @@
       "verdict": "partial",
       "url": "https://arxiv.org/pdf/2102.06824v2",
       "locator": "Abstract, PDF pp. 5, 8–10, 17, 19",
-      "en": "Bobrick and Martire propose inertially moving shells, explicitly discuss acceleration and use the Earth-mass, 10 m example to illustrate clock slowing. They do not prove the physical existence of the shell, a universal mass bound or the manuscript’s oblate profile. Their conservation argument is disputed in src-005.",
-      "zh": "Bobrick 與 Martire 提出作慣性運動的殼層，另討論加速，並以地球質量、半徑 10 m 的例子示範時鐘變慢。原文未證明殼層可實現、存在普遍質量下限或本文的扁球剖面。守恆論證受 src-005 質疑。"
+      "en": "Bobrick and Martire propose inertially moving shells, explicitly discuss acceleration and use the Earth-mass, 10 m example to illustrate clock slowing. They do not prove the physical existence of the shell, a universal mass bound or the manuscript’s spheroidal profile. Their conservation argument is disputed in src-005.",
+      "zh": "Bobrick 與 Martire 提出作慣性運動的殼層，另討論加速，並以地球質量、半徑 10 m 的例子示範時鐘變慢。原文未證明殼層可實現、存在普遍質量下限或本文的旋轉橢球剖面。守恆論證受 src-005 質疑。"
     },
     {
       "id": "src-007",
@@ -561,9 +561,9 @@
       "access": "text",
       "verdict": "partial",
       "url": "https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_15-DIRD_Advanced_Space_Propulsion_Based_on_Vacuum_Spacetime_Metric_Engineer.pdf",
-      "locator": "29 March 2010, PDF pp. 5–7, 9–13, §§I–II and Table 1",
-      "en": "The metric-engineering discussion includes frequency shifts for chosen metric coefficients. It does not establish a calibrated relation between shape, colour and speed or predict all five reported traits. The manuscript’s observational test is a proposed requirement.",
-      "zh": "度規工程討論涵蓋指定係數下的頻移。它未建立形狀、顏色與速度之間的校準關係，也未預測全部五項通報特徵。觀測檢驗條件由本文提出。"
+      "locator": "29 March 2010, PDF pp. 5–7, 9–13, §§I–III and Table 1",
+      "en": "The report relates assumed metric coefficients to frequency shifts, abrupt motion, loss of outside sounds, water impact, apparent size or shape changes and sudden disappearance. Table 1 gives scaling relations, but the craft effects are described qualitatively. It gives no source for an engineered craft metric and no matter coupling or image calculation. It does not derive all five reported traits. The manuscript’s observational test is a proposed requirement.",
+      "zh": "該報告把假設的度規係數對應到頻移、突兀運動、外界聲音消失、入水、外觀大小或形狀改變及突然消失。表 1 列有比例關係，但對飛行器的影響屬定性描述。該報告沒有給出飛行器工程度規的來源，也沒有物質耦合或影像計算，並未推導全部五項通報特徵。觀測檢驗條件由本文提出。"
     },
     {
       "id": "src-038",
@@ -592,8 +592,8 @@
       "verdict": "partial",
       "url": "https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_11-DIRD_Advanced_Nuclear_Propulsion_for_Manned_Deep_Space_Missions.pdf",
       "locator": "11 March 2010, PDF pp. 6–7, 15–16",
-      "en": "Winterberg compares ignition conditions within a particular model. The approximate tenfold temperature contrast cannot be generalized to all plasmas. The fuel table is a synthesis. Teofilo’s Eq. 2.1 is the more direct reference for the D–T energy split.",
-      "zh": "Winterberg 比較特定模型的點火條件，溫度相差約十倍不能外推至所有電漿。燃料表為綜合整理。D–T 放能分配可更直接追溯至 Teofilo 式 2.1。"
+      "en": "Winterberg compares ignition conditions within a particular model. The approximate tenfold temperature contrast cannot be generalized to all plasmas. The fuel table is a synthesis. DIRD #30’s Eq. 2.1 is the more direct reference for the D–T energy split.",
+      "zh": "Winterberg 比較特定模型的點火條件，溫度相差約十倍不能外推至所有電漿。燃料表為綜合整理。D–T 放能分配可更直接追溯至 DIRD #30 式 2.1。"
     },
     {
       "id": "src-040",
@@ -704,7 +704,7 @@
     },
     {
       "id": "src-047",
-      "bibkey": "DIRD_Teofilo",
+      "bibkey": "DIRD_Aneutronic30",
       "reviewed_notes": [
         "ref-068",
         "ref-077",
@@ -716,8 +716,8 @@
       "verdict": "partial",
       "url": "https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_30-DIRD_Aneutronic_Fusion_Propulsion.pdf",
       "locator": "1 November 2010, PDF pp. 21, 26–27, Eq. 2.1, Figs. 9–10",
-      "en": "Teofilo gives 17.6 MeV for D–T, split into 14.1 and 3.5 MeV, and three alpha particles for p–boron-11. His comparison uses 300 and 50 keV, so it cannot support a universal tenfold ratio or a 2026 commercial status assessment.",
-      "zh": "Teofilo 列出 D–T 放能 17.6 MeV，分為 14.1 與 3.5 MeV，並列出質子與硼-11 產生三個 α 粒子。文中比較採 300 與 50 keV，無法支持普遍的十倍關係或 2026 年商業發展評估。"
+      "en": "DIRD #30 gives 17.6 MeV for D–T, split into 14.1 and 3.5 MeV, and three alpha particles for p–boron-11. Its comparison uses 300 and 50 keV, so it cannot support a universal tenfold ratio or a 2026 commercial status assessment. The title page redacts the author, and the DIA list does not match its two entries of this title to archive files.",
+      "zh": "DIRD #30 列出 D–T 放能 17.6 MeV，分為 14.1 與 3.5 MeV，並列出質子與硼-11 產生三個 α 粒子。文中比較採 300 與 50 keV，無法支持普遍的十倍關係或 2026 年商業發展評估。封面遮蔽作者，DIA 清單也未將兩筆同名研究對應到檔案。"
     },
     {
       "id": "src-048",
@@ -842,9 +842,9 @@
       "access": "excerpt",
       "verdict": "partial",
       "url": "https://www.everand.com/book/760692620/Imminent-Inside-the-Pentagon-s-Hunt-for-UFOs",
-      "locator": "Publisher preview, first-person account of meetings with Jim Lacatski. See also the HISTORY presentation, June 2019",
-      "en": "The preview confirms a participant narrative. The exact five-category passage could not be checked there. We cite the earlier public presentation for the taxonomy, omit the disputed job description here and make no claim of official adoption.",
-      "zh": "試閱可確認作者以參與者身分敘述經歷，未能核到五類特徵的確切書頁。分類另據較早的公開節目，此處刪去有爭議的職稱，不推論官方採用。"
+      "locator": "Publisher preview, and photographs of eight spreads of Chapter 16 in a Chinese edition (repository commit 5f54821). Imprint and page numbers not recorded. See also the HISTORY presentation, June 2019",
+      "en": "The preview confirms a participant narrative. The Chapter 16 spreads support our summary of the bubble-number account of shapes. They report the author’s views and give no measurement. We cite the earlier public presentation for the five-part taxonomy and make no claim of official adoption.",
+      "zh": "試閱可確認作者以參與者身分敘述經歷。第 16 章書頁支持本文對「時空泡數量與形狀」說法的摘要。書頁陳述作者見解，沒有量測。五類特徵另據較早的公開節目，不推論官方採用。"
     },
     {
       "id": "src-055",
@@ -1116,8 +1116,8 @@
       "verdict": "supports",
       "url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf?ver=qXvjrruO_0MgtnTsfYnCEQ%3D%3D",
       "locator": "Case resolution card, 6 Feb 2025, p. 1 and methodology, wind inputs and Fig. 1",
-      "en": "AARO's wind-compensated estimate spans 5–92 mph at about 13,000 ft. The analysis found no anomalous speed and left identification open. Its wind treatment differs from NASA's example.",
-      "zh": "AARO 扣除風的貢獻後，估計物體在約 13,000 呎高度的時速為 5–92 英里。分析未發現異常高速，物體身分仍未定。其風場處理與 NASA 範例不同。"
+      "en": "AARO estimates 72–161 mph relative to the ground, depending on heading, and 5–92 mph after removing the wind, at about 13,000 ft. The analysis found no anomalous speed and left identification open. NASA's 40 mph example is a different quantity.",
+      "zh": "AARO 估計物體在約 13,000 呎高度，相對地面時速依航向為 72–161 英里，扣除風的貢獻後為 5–92 英里。分析未發現異常高速，物體身分仍未定。NASA 的 40 英里範例是不同的量。"
     },
     {
       "id": "src-074",
@@ -1144,6 +1144,19 @@
       "locator": "arXiv v3, p. 5, Definition 2.8",
       "en": "The ADM energy definition is a surface integral of first spatial derivatives of asymptotically flat initial data. The vanishing integral for a globally exponentially decaying perturbation is the manuscript’s deduction. The theorem is not a stability or energy-condition proof for this shell.",
       "zh": "ADM 能量定義為漸近平坦初始資料之空間度規一階導數的表面積分。全域指數衰減擾動使積分趨零，是本文的推導。該定理未替此殼層證明穩定性或能量條件。"
+    },
+    {
+      "id": "src-076",
+      "bibkey": "Powell2023",
+      "reviewed_notes": [
+        "ref-057b"
+      ],
+      "access": "text",
+      "verdict": "supports",
+      "url": "https://zenodo.org/records/10287332",
+      "locator": "SCU version, 7 December 2023, shape and size summary table, n = 301",
+      "en": "The table gives 110 discs, 33 triangles, 18 spheres and 10 cigars among 301 selected reports. The study is self-published, and we found no evidence of independent peer review. We did not compare it with the paywalled AIAA 2024-3735 version. It does not measure true shapes.",
+      "zh": "該表列出 301 筆篩選報告中，碟形 110、三角形 33、球形 18、雪茄形 10。研究由作者自行發布，未見獨立同儕審查的證據。本文未將其與付費的 AIAA 2024-3735 版本比對。資料並非實際外形的量測。"
     }
   ]
 }
