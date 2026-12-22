@@ -6,6 +6,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.1.1] — 2026-12-22
+
+- Version DOI 10.5281/zenodo.25517760. The series DOI 10.5281/zenodo.19138270 covers all versions. The manuscript remains a preprint and has not been peer reviewed.
 - Redraw the several-centre figure in Section 9.8 to run from one bubble to two, three, four, five and seven, followed by two contrasts with three bubbles and one curvature map. Add the one-bubble image radii to the text. The model and its conclusions are unchanged.
 
 ## [2.1.0] — 2026-12-22
