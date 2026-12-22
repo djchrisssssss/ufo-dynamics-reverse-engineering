@@ -8,11 +8,11 @@ Original passages include author manuscripts, preprints and document scans. We c
 
 ## Support in the reviewed draft
 
-20 Supported · 46 Partial · 1 Unsupported use · 6 Background · 2 Unresolved
+21 Supported · 46 Partial · 1 Unsupported use · 6 Background · 2 Unresolved
 
 ## Material inspected
 
-66 Original passages · 4 Excerpt or supplement · 2 Abstract only · 3 Catalogue or contents
+67 Original passages · 4 Excerpt or supplement · 2 Abstract only · 3 Catalogue or contents
 
 Use the note IDs to search the manuscript. LaTeX counts refer to explicit citations in the revised main file, excluding this appendix and bibliography-only entries. A citation count measures use, not agreement.
 
@@ -24,9 +24,9 @@ Eulerian expansion, a timelike central geodesic and a nonpositive energy density
 
 Draft ref-030, ref-031, ref-044, ref-045, ref-045d, ref-048, ref-056, ref-057, ref-060, ref-089, ref-093, ref-118, ref-123, ref-124, ref-127, KJ-2, KJ-9
 
-Revised ref-030, ref-031, ref-044, ref-045, ref-045d, ref-048, ref-056, ref-057, ref-060, ref-089, ref-123, ref-124, ref-127, KJ-2, KJ-9
+Revised ref-030, ref-031, ref-044, ref-045, ref-045d, ref-047, ref-048, ref-056, ref-057, ref-057c, ref-060, ref-089, ref-123, ref-124, ref-127, KJ-2, KJ-9
 
-LaTeX `Alcubierre1994` × 17
+LaTeX `Alcubierre1994` × 20
 
 ### src-002 · The unphysical nature of warp drive
 
@@ -36,9 +36,9 @@ The authors introduce a tanh wall but use a piecewise linear approximation. With
 
 Draft ref-049, ref-060, ref-063, ref-119, ref-120a, ref-120c, ref-124, ref-127, KJ-10a
 
-Revised ref-049, ref-060, ref-063, ref-119, ref-120a, ref-120c, ref-124, ref-127, KJ-10a
+Revised ref-049, ref-057c, ref-060, ref-063, ref-119, ref-120a, ref-120c, ref-124, ref-127, KJ-10a
 
-LaTeX `PfenningFord1997` × 9
+LaTeX `PfenningFord1997` × 11
 
 ### src-003 · A warp drive with more reasonable total energy requirements
 
@@ -48,9 +48,9 @@ The example combines a microscopic outer radius with a large proper interior. In
 
 Draft ref-050
 
-Revised ref-050
+Revised ref-050, ref-057c
 
-LaTeX `VanDenBroeck1999` × 1
+LaTeX `VanDenBroeck1999` × 3
 
 ### src-004 · Breaking the warp barrier: hyper-fast solitons in Einstein-Maxwell-plasma theory
 
@@ -60,9 +60,9 @@ Lentz proposes a superluminal soliton and evaluates an Eulerian projection, mome
 
 Draft ref-051, ref-055, KJ-9
 
-Revised ref-051, ref-055, KJ-9
+Revised ref-051, ref-055, ref-057c, KJ-9
 
-LaTeX `Lentz2021` × 3
+LaTeX `Lentz2021` × 5
 
 ### src-005 · Generic warp drives violate the null energy condition
 
@@ -72,21 +72,21 @@ The NEC result covers nontrivial Natário-class flows under the paper’s assump
 
 Draft ref-052, ref-055, ref-120a, ref-125, ref-127, KJ-3, KJ-9
 
-Revised ref-052, ref-055, ref-120a, ref-125, ref-127, KJ-3, KJ-9, KJ-10a
+Revised ref-052, ref-055, ref-057c, ref-120a, ref-125, ref-127, KJ-3, KJ-9, KJ-10a
 
-LaTeX `SantiagoVisser2022` × 11
+LaTeX `SantiagoVisser2022` × 13
 
 ### src-006 · Introducing physical warp drives
 
 **Partial** · Original passages · [Source](https://arxiv.org/pdf/2102.06824v2) · Abstract, PDF pp. 5, 8–10, 17, 19
 
-Bobrick and Martire propose inertially moving shells, explicitly discuss acceleration and use the Earth-mass, 10 m example to illustrate clock slowing. They do not prove the physical existence of the shell, a universal mass bound or the manuscript’s oblate profile. Their conservation argument is disputed in src-005.
+Bobrick and Martire propose inertially moving shells, explicitly discuss acceleration and use the Earth-mass, 10 m example to illustrate clock slowing. They do not prove the physical existence of the shell, a universal mass bound or the manuscript’s spheroidal profile. Their conservation argument is disputed in src-005.
 
 Draft ref-053, ref-055, ref-118, ref-126, ref-127, ref-130, ref-133, KJ-9
 
-Revised ref-053, ref-055, ref-118, ref-126, ref-127, ref-130, ref-133, KJ-9
+Revised ref-053, ref-055, ref-057c, ref-118, ref-126, ref-127, ref-130, ref-133, KJ-9
 
-LaTeX `BobrickMartire2021` × 8
+LaTeX `BobrickMartire2021` × 10
 
 ### src-007 · Positive energy warp drive from hidden geometric structures
 
@@ -96,9 +96,9 @@ The draft’s statement that only Eulerian observers were examined conflicts wit
 
 Draft ref-054, ref-055, ref-126, KJ-9
 
-Revised ref-054, ref-055, ref-126, KJ-9
+Revised ref-054, ref-055, ref-057c, ref-126, KJ-9
 
-LaTeX `FellHeisenberg2021` × 4
+LaTeX `FellHeisenberg2021` × 6
 
 ### src-008 · Wormholes in spacetime and their use for interstellar travel: A tool for teaching general relativity
 
@@ -204,9 +204,9 @@ The modulated SQUID termination produced microwave photons with two-mode squeezi
 
 Draft ref-087, ref-088, ref-089, ref-094, ref-096, ref-102, ref-121, KJ-6
 
-Revised ref-087, ref-088, ref-089, ref-094, ref-096, ref-102, ref-121, KJ-6
+Revised ref-057c, ref-087, ref-088, ref-089, ref-094, ref-096, ref-102, ref-121, KJ-6
 
-LaTeX `Wilson2011` × 8
+LaTeX `Wilson2011` × 10
 
 ### src-017 · Dynamical Casimir effect in a Josephson metamaterial
 
@@ -216,9 +216,9 @@ The authors modulate a Josephson array in a microwave cavity and report photon g
 
 Draft ref-121
 
-Revised ref-088, ref-089, ref-102, ref-121
+Revised ref-057c, ref-088, ref-089, ref-102, ref-121, KJ-6
 
-LaTeX `Lahteenmaki2013` × 3
+LaTeX `Lahteenmaki2013` × 6
 
 ### src-018 · Black hole explosions?
 
@@ -450,15 +450,15 @@ LaTeX `DIRD_ObousyDavis` × 1
 
 ### src-037 · DIRD #15: Advanced Space Propulsion Based on Vacuum (Spacetime Metric) Engineering
 
-**Partial** · Original passages · [Source](https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_15-DIRD_Advanced_Space_Propulsion_Based_on_Vacuum_Spacetime_Metric_Engineer.pdf) · 29 March 2010, PDF pp. 5–7, 9–13, §§I–II and Table 1
+**Partial** · Original passages · [Source](https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_15-DIRD_Advanced_Space_Propulsion_Based_on_Vacuum_Spacetime_Metric_Engineer.pdf) · 29 March 2010, PDF pp. 5–7, 9–13, §§I–III and Table 1
 
-The metric-engineering discussion includes frequency shifts for chosen metric coefficients. It does not establish a calibrated relation between shape, colour and speed or predict all five reported traits. The manuscript’s observational test is a proposed requirement.
+The report relates assumed metric coefficients to frequency shifts, abrupt motion, loss of outside sounds, water impact, apparent size or shape changes and sudden disappearance. Table 1 gives scaling relations, but the craft effects are described qualitatively. It gives no source for an engineered craft metric and no matter coupling or image calculation. It does not derive all five reported traits. The manuscript’s observational test is a proposed requirement.
 
 Draft ref-015, ref-047, ref-057
 
-Revised ref-015, ref-047, ref-057
+Revised ref-015, ref-047, ref-057, ref-057c
 
-LaTeX `DIRD_Puthoff` × 4
+LaTeX `DIRD_Puthoff` × 6
 
 ### src-038 · DIRD #18: Traversable Wormholes, Stargates, and Negative Energy
 
@@ -476,7 +476,7 @@ LaTeX `DIRD_Davis_Wormholes` × 1
 
 **Partial** · Original passages · [Source](https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_11-DIRD_Advanced_Nuclear_Propulsion_for_Manned_Deep_Space_Missions.pdf) · 11 March 2010, PDF pp. 6–7, 15–16
 
-Winterberg compares ignition conditions within a particular model. The approximate tenfold temperature contrast cannot be generalized to all plasmas. The fuel table is a synthesis. Teofilo’s Eq. 2.1 is the more direct reference for the D–T energy split.
+Winterberg compares ignition conditions within a particular model. The approximate tenfold temperature contrast cannot be generalized to all plasmas. The fuel table is a synthesis. DIRD #30’s Eq. 2.1 is the more direct reference for the D–T energy split.
 
 Draft ref-015, ref-068, ref-069, ref-070, ref-076
 
@@ -572,13 +572,13 @@ LaTeX `DIRD_Davis_Tomography` × 4
 
 **Partial** · Original passages · [Source](https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_30-DIRD_Aneutronic_Fusion_Propulsion.pdf) · 1 November 2010, PDF pp. 21, 26–27, Eq. 2.1, Figs. 9–10
 
-Teofilo gives 17.6 MeV for D–T, split into 14.1 and 3.5 MeV, and three alpha particles for p–boron-11. His comparison uses 300 and 50 keV, so it cannot support a universal tenfold ratio or a 2026 commercial status assessment.
+DIRD #30 gives 17.6 MeV for D–T, split into 14.1 and 3.5 MeV, and three alpha particles for p–boron-11. Its comparison uses 300 and 50 keV, so it cannot support a universal tenfold ratio or a 2026 commercial status assessment. The title page redacts the author, and the DIA list does not match its two entries of this title to archive files.
 
 Draft ref-068, ref-077, ref-082, ref-083, ref-086
 
 Revised ref-068, ref-069, ref-070, ref-077, ref-082, ref-083, ref-086
 
-LaTeX `DIRD_Teofilo` × 7
+LaTeX `DIRD_Aneutronic30` × 7
 
 ### src-048 · Gravitation
 
@@ -588,9 +588,9 @@ Neighboring freely falling trajectories can have relative acceleration. The exce
 
 Draft ref-023, ref-024, ref-025, ref-026, ref-035, ref-036, ref-039, ref-046, ref-047, ref-056, ref-122, ref-123, ref-127, ref-130, ref-133, ref-134, KJ-1, KJ-10b
 
-Revised ref-023, ref-024, ref-025, ref-026, ref-036, ref-046, ref-047, ref-056, ref-122, ref-123, ref-127, ref-130, ref-133, ref-134, KJ-1, KJ-4, KJ-10b
+Revised ref-023, ref-024, ref-025, ref-026, ref-036, ref-046, ref-056, ref-122, ref-123, ref-127, ref-130, ref-133, ref-134, KJ-1, KJ-4, KJ-10b
 
-LaTeX `MTW1973` × 18
+LaTeX `MTW1973` × 17
 
 ### src-049 · General Relativity
 
@@ -600,9 +600,9 @@ The deviation and Einstein equations and leading weak-field deflection are appro
 
 Draft ref-023, ref-024, ref-025, ref-026, ref-036, ref-046, ref-047, ref-056, ref-122, ref-123, ref-127, ref-130, ref-133, ref-134, KJ-1, KJ-10b
 
-Revised ref-023, ref-024, ref-025, ref-026, ref-035, ref-036, ref-039, ref-046, ref-047, ref-056, ref-122, ref-123, ref-127, ref-130, ref-133, ref-134, KJ-1, KJ-4, KJ-10b
+Revised ref-023, ref-024, ref-025, ref-026, ref-035, ref-036, ref-039, ref-046, ref-056, ref-122, ref-123, ref-127, ref-130, ref-133, ref-134, KJ-1, KJ-4, KJ-10b
 
-LaTeX `Wald1984` × 20
+LaTeX `Wald1984` × 19
 
 ### src-050 · Quantum Fields in Curved Space
 
@@ -648,21 +648,21 @@ Schützhold analyses how quantum emission depends on the motion of a laser-induc
 
 Draft ref-088, ref-089, ref-093, ref-094, ref-096, ref-102
 
-Revised ref-089, ref-094, ref-096, ref-102
+Revised ref-057c, ref-089, ref-094, ref-096, ref-102, KJ-6
 
-LaTeX `Schutzhold2011` × 4
+LaTeX `Schutzhold2011` × 7
 
 ### src-054 · Imminent: Inside the Pentagon's Hunt for UFOs
 
-**Partial** · Excerpt or supplement · [Source](https://www.everand.com/book/760692620/Imminent-Inside-the-Pentagon-s-Hunt-for-UFOs) · Publisher preview, first-person account of meetings with Jim Lacatski. See also the HISTORY presentation, June 2019
+**Partial** · Excerpt or supplement · [Source](https://www.everand.com/book/760692620/Imminent-Inside-the-Pentagon-s-Hunt-for-UFOs) · Publisher preview, and photographs of eight spreads of Chapter 16 in a Chinese edition (repository commit 5f54821). Imprint and page numbers not recorded. See also the HISTORY presentation, June 2019
 
-The preview confirms a participant narrative. The exact five-category passage could not be checked there. We cite the earlier public presentation for the taxonomy, omit the disputed job description here and make no claim of official adoption.
+The preview confirms a participant narrative. The Chapter 16 spreads support our summary of the bubble-number account of shapes. They report the author’s views and give no measurement. We cite the earlier public presentation for the five-part taxonomy and make no claim of official adoption.
 
 Draft ref-017
 
-Revised ref-017
+Revised ref-017, ref-057a
 
-LaTeX `Elizondo2024` × 2
+LaTeX `Elizondo2024` × 3
 
 ### src-055 · Estimating Flight Characteristics of Anomalous Unidentified Aerial Vehicles
 
@@ -756,9 +756,9 @@ The 10–20 m shell, 2.365 Jupiter-mass input, positive ADM mass, 0.02 shift and
 
 Draft ref-055, ref-055a, ref-126, ref-130, ref-133a, ref-136
 
-Revised ref-055, ref-055a, ref-126, ref-130
+Revised ref-055, ref-055a, ref-057c, ref-126, ref-130
 
-LaTeX `Fuchs2024` × 6
+LaTeX `Fuchs2024` × 8
 
 ### src-063 · Superluminal subway: The Krasnikov tube
 
@@ -792,9 +792,9 @@ For dynamical formation in 1+1 dimensions, the calculation predicts Hawking-like
 
 Draft ref-048a, ref-093
 
-Revised ref-048a, ref-093
+Revised ref-048a, ref-057c, ref-093, KJ-6
 
-LaTeX `Finazzi2009` × 2
+LaTeX `Finazzi2009` × 5
 
 ### src-066 · Null geodesics in the Alcubierre warp-drive spacetime: the view from the bridge
 
@@ -804,9 +804,9 @@ The four-dimensional null-ray calculation gives directional aberration, frequenc
 
 Draft ref-048a, ref-056a
 
-Revised ref-048a, ref-056a
+Revised ref-048a, ref-056a, ref-057c
 
-LaTeX `ClarkHiscockLarson1999` × 2
+LaTeX `ClarkHiscockLarson1999` × 4
 
 ### src-067 · Detailed study of null and timelike geodesics in the Alcubierre warp spacetime
 
@@ -816,9 +816,9 @@ Ray tracing for several observers shows direction-dependent frequency and image 
 
 Draft ref-056a
 
-Revised ref-056a
+Revised ref-056a, ref-057c
 
-LaTeX `MullerWeiskopf2012` × 1
+LaTeX `MullerWeiskopf2012` × 3
 
 ### src-068 · Superluminal travel requires negative energies
 
@@ -884,7 +884,7 @@ LaTeX `Deguchi2011` × 1
 
 **Supported** · Original passages · [Source](https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf?ver=qXvjrruO_0MgtnTsfYnCEQ%3D%3D) · Case resolution card, 6 Feb 2025, p. 1 and methodology, wind inputs and Fig. 1
 
-AARO's wind-compensated estimate spans 5–92 mph at about 13,000 ft. The analysis found no anomalous speed and left identification open. Its wind treatment differs from NASA's example.
+AARO estimates 72–161 mph relative to the ground, depending on heading, and 5–92 mph after removing the wind, at about 13,000 ft. The analysis found no anomalous speed and left identification open. NASA's 40 mph example is a different quantity.
 
 Draft ref-045e
 
@@ -900,9 +900,9 @@ This preprint challenges the physical meaning assigned to the shift and to obser
 
 Draft ref-055b
 
-Revised ref-055b
+Revised ref-055b, ref-057c
 
-LaTeX `Barzegar2026` × 3
+LaTeX `Barzegar2026` × 5
 
 ### src-075 · Equality in the Spacetime Positive Mass Theorem
 
@@ -915,3 +915,15 @@ Draft ref-133a
 Revised ref-133a
 
 LaTeX `HuangLee2020` × 1
+
+### src-076 · The Reported Shape, Size, Kinematics, Electromagnetic Effects, and Presence of Sound of Unidentified Aerial Phenomena from Select Reports, 1947-2016
+
+**Supported** · Original passages · [Source](https://zenodo.org/records/10287332) · SCU version, 7 December 2023, shape and size summary table, n = 301
+
+The table gives 110 discs, 33 triangles, 18 spheres and 10 cigars among 301 selected reports. The study is self-published, and we found no evidence of independent peer review. We did not compare it with the paywalled AIAA 2024-3735 version. It does not measure true shapes.
+
+Draft ref-057b
+
+Revised ref-057b
+
+LaTeX `Powell2023` × 1

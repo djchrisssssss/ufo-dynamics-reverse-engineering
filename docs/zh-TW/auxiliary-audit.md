@@ -581,7 +581,7 @@ NASA 分方向描述持續加速下的功能限制，包括在 x 軸正向 9 g �
 
 **支持** · 可辨識原來源 · 原文段落
 
-中子與氦-4 分支給出 17.589 MeV，取概數為 17.6 MeV。除以總質量是本文的計算，產物能量分配另據 Teofilo。
+中子與氦-4 分支給出 17.589 MeV，取概數為 17.6 MeV。除以總質量是本文的計算，產物能量分配另據 DIRD #30。
 
 - [查閱](https://nds.iaea.org/records/a8fmf-nx198/files/technical-reports-series-357.pdf?download=1#page=59) · IAEA Technical Reports Series 357, Table 5.4, printed p. 49
 

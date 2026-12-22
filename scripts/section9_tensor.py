@@ -27,9 +27,9 @@ class Shell:
         if not all(map(math.isfinite, (self.polar, self.equatorial, self.sigma, self.lapse,
                                        self.h, self.speed))):
             raise ValueError("Use finite shell parameters")
-        if not (0 < self.polar <= self.equatorial and self.sigma > 0
+        if not (self.polar > 0 and self.equatorial > 0 and self.sigma > 0
                 and self.lapse > 0 and self.h > -1):
-            raise ValueError("Require ordered positive semiaxes, Σ and N0 positive, h > −1")
+            raise ValueError("Require positive semiaxes, Σ and N0 positive, h > −1")
 
 
 CENTRE = (0, 0, 0)

@@ -581,7 +581,7 @@ Draft ref-016 → Revised ref-016
 
 **Supported** · Identified source · Original passages
 
-The neutron and helium-4 channel gives 17.589 MeV. This rounds to 17.6 MeV. Dividing by the combined mass is our calculation. The product energy split comes from Teofilo.
+The neutron and helium-4 channel gives 17.589 MeV. This rounds to 17.6 MeV. Dividing by the combined mass is our calculation. The product energy split comes from DIRD #30.
 
 - [Read](https://nds.iaea.org/records/a8fmf-nx198/files/technical-reports-series-357.pdf?download=1#page=59) · IAEA Technical Reports Series 357, Table 5.4, printed p. 49
 

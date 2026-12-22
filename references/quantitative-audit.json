@@ -292,7 +292,7 @@
       "prior_support": "supported",
       "url": "https://nds.iaea.org/records/a8fmf-nx198/files/technical-reports-series-357.pdf?download=1#page=59",
       "locator": "IAEA Technical Reports Series 357, Table 5.4, D–T channel, p. 49 (PDF p. 59)",
-      "zh": "以中性原子與中子質量差 (2.01410177812 + 3.0160492779 − 4.00260325413 − 1.00866491606) u 乘上 931.49410372 MeV/u，得 17.5893 MeV，與 IAEA 的 17.589 MeV 一致，取概數為 17.6 MeV。電子靜質量相消，此精度可忽略電子束縛能修正。中子占比另據 Teofilo 式 2.1 的能量分配。",
+      "zh": "以中性原子與中子質量差 (2.01410177812 + 3.0160492779 − 4.00260325413 − 1.00866491606) u 乘上 931.49410372 MeV/u，得 17.5893 MeV，與 IAEA 的 17.589 MeV 一致，取概數為 17.6 MeV。電子靜質量相消，此精度可忽略電子束縛能修正。中子占比另據 DIRD #30 式 2.1 的能量分配。",
       "additional": [
         {
           "url": "https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=1",
@@ -312,7 +312,7 @@
         },
         {
           "url": "https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_30-DIRD_Aneutronic_Fusion_Propulsion.pdf",
-          "locator": "Teofilo, DIRD 30, Eq. (2.1), reaction energy split"
+          "locator": "DIRD 30, Eq. (2.1), reaction energy split"
         }
       ]
     },

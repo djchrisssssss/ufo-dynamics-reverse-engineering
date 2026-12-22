@@ -14,7 +14,7 @@ UFO-dynamics-reverse-engineering/
 │   │   └── verification-report.md    # Data verification audit (EN)
 │   └── zh-TW/
 │       ├── full-text.md              # Complete Traditional Chinese assessment
-│       ├── transcription.md          # Source book transcription (ZH-TW)
+│       ├── transcription.md          # Notes on Imminent, Chapter 16 (ZH-TW)
 │       └── verification-report.md    # Data verification audit (ZH-TW)
 ├── data/
 │   ├── schemas/
@@ -33,7 +33,7 @@ UFO-dynamics-reverse-engineering/
 │       └── materials-gap-analysis.csv
 ├── references/
 │   ├── source-audit.json             # Evidence for each use in the reviewed draft
-│   ├── bibliography.json             # Master bibliography (75 sources)
+│   ├── bibliography.json             # Master bibliography (76 sources)
 │   ├── source-registry.json          # URL verification registry
 │   ├── note-map.json                 # ref-*/KJ-* note IDs → src-* + auxiliary IDs
 │   └── per-section/                  # Per-section reference lists
@@ -48,7 +48,7 @@ UFO-dynamics-reverse-engineering/
 │       └── s09-references.md
 ├── latex/
 │   ├── main.tex                      # REVTeX 4-2 formatted paper
-│   ├── references.bib                # BibTeX bibliography (75 entries)
+│   ├── references.bib                # BibTeX bibliography (76 entries)
 │   └── figures/                      # Shared quantitative figures
 ├── scripts/
 │   ├── science.py                    # Kinematics, Casimir and profile calculations

@@ -11,7 +11,7 @@
 4. [src-042] Miley, G. "Inertial Electrostatic Confinement Fusion." DIRD #9.
 5. [src-045] Davis, E. "Concepts for Extracting Energy from the Quantum Vacuum." DIRD #24.
 6. [src-046] Davis, E. "Quantum Tomography of Negative Energy States in the Vacuum." DIRD #36, January 11, 2011.
-7. [src-047] Teofilo, V. "Aneutronic Fusion Propulsion." DIRD #30.
+7. [src-047] Author redacted. "Aneutronic Fusion Propulsion." DIRD #30 (DIA-08-1011-003). The DIA list names V. Teofilo (I) and W. Culbreth (II). Their match to archive files #30 and #37 is unconfirmed.
 8. [src-039] Winterberg, F. "Advanced Nuclear Propulsion for Manned Deep Space Missions." DIRD #11.
 
 ## Data Points Referenced
@@ -24,7 +24,7 @@
 | s04-004 | DD fusion specific energy | ~8.7 × 10¹³ J/kg | EFDA, slide 7, equal primary weights |
 | s04-005 | p-B11 specific energy | ~7.0 × 10¹³ J/kg | Scientific Reports 6, 21202 |
 | s04-006 | Antimatter specific energy | ~9 × 10¹⁶ J/kg | E = mc² |
-| s04-007 | DT reaction energy | 17.6 MeV/event | IAEA TRS 357, Table 5.4, NIST mass difference (total) and Teofilo Eq. 2.1 (split) |
+| s04-007 | DT reaction energy | 17.6 MeV/event | IAEA TRS 357, Table 5.4, NIST mass difference (total) and DIRD #30 Eq. 2.1 (split) |
 | s04-008 | NIF Dec 2022 gain | 1.54 | nif-ignition |
 | s04-009 | NIF Apr 2025 gain | 4.13 | src-059 |
 | s04-010 | NIF energy delivered to flashlamps | ~330 MJ | nif-power |

@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "total_sources": 75,
-    "last_updated": "2026-12-14",
+    "total_sources": 76,
+    "last_updated": "2026-12-22",
     "categories": {
       "peer_reviewed": 44,
       "government": 10,
       "dird": 12,
       "book": 7,
-      "preprint": 2
+      "preprint": 3
     },
     "further_reading": ["src-012", "src-035", "src-052"],
     "further_reading_note": "Listed in the reference list as background but not mapped to any inline note: src-012 (LIGO) and src-052 (Kaku) are not discussed in the text; src-035 (ICD 203) is named in the estimative-language and verification-marker passages without an inline note."
@@ -201,7 +201,7 @@
       "date": "2011",
       "url": "https://doi.org/10.1038/nature10561",
       "doi": "10.1038/nature10561",
-      "sections_cited": ["s05", "s07", "s08"],
+      "sections_cited": ["s03", "s05", "s07", "s08"],
       "verified": true,
       "last_checked": "2026-03-20"
     },
@@ -213,7 +213,7 @@
       "date": "2013",
       "url": "https://doi.org/10.1073/pnas.1212705110",
       "doi": "10.1073/pnas.1212705110",
-      "sections_cited": ["s05", "s08"],
+      "sections_cited": ["s03", "s05", "s08"],
       "verified": true,
       "last_checked": "2026-03-20"
     },
@@ -569,7 +569,7 @@
       "id": "src-047",
       "type": "dird",
       "title": "DIRD #30: Aneutronic Fusion Propulsion",
-      "authors": ["V. Teofilo"],
+      "authors": ["Author redacted"],
       "date": "2010",
       "url": "https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_30-DIRD_Aneutronic_Fusion_Propulsion.pdf",
       "doi": null,
@@ -645,7 +645,7 @@
       "date": "2011",
       "url": "https://arxiv.org/abs/1110.6064",
       "doi": null,
-      "sections_cited": ["s05"],
+      "sections_cited": ["s03", "s05"],
       "verified": true,
       "last_checked": "2026-08-03"
     },
@@ -657,7 +657,7 @@
       "date": "2024",
       "url": "https://www.harpercollins.com/products/imminent-luis-elizondo",
       "doi": null,
-      "sections_cited": ["s01", "s02"],
+      "sections_cited": ["s01", "s02", "s03"],
       "verified": true,
       "last_checked": "2026-03-21"
     },
@@ -949,6 +949,18 @@
       ],
       "verified": true,
       "last_checked": "2026-12-14"
+    },
+    {
+      "id": "src-076",
+      "type": "preprint",
+      "title": "The Reported Shape, Size, Kinematics, Electromagnetic Effects, and Presence of Sound of Unidentified Aerial Phenomena from Select Reports, 1947-2016",
+      "authors": ["Robert Powell", "Sarah Little", "Larry Hancock", "Laiba Hasan", "Robinson Truong", "Tobi Kamoru"],
+      "date": "2023",
+      "url": "https://doi.org/10.5281/zenodo.10287332",
+      "doi": "10.5281/zenodo.10287332",
+      "sections_cited": ["s03"],
+      "verified": true,
+      "last_checked": "2026-12-22"
     }
   ]
 }

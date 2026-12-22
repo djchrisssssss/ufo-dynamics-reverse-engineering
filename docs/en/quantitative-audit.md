@@ -181,14 +181,14 @@ Assume complete conversion of the combined rest mass of equal amounts of matter 
 
 **17.6 MeV** · Recomputed · Supported
 
-The neutral-atom mass difference (2.01410177812 + 3.0160492779 − 4.00260325413 − 1.00866491606) u times 931.49410372 MeV/u gives 17.5893 MeV, consistent with IAEA’s 17.589 MeV and rounded to 17.6 MeV. Electron rest masses cancel and binding corrections are negligible at this precision. The neutron share uses the separate split in Teofilo Eq. 2.1.
+The neutral-atom mass difference (2.01410177812 + 3.0160492779 − 4.00260325413 − 1.00866491606) u times 931.49410372 MeV/u gives 17.5893 MeV, consistent with IAEA’s 17.589 MeV and rounded to 17.6 MeV. Electron rest masses cancel and binding corrections are negligible at this precision. The neutron share uses the separate split in DIRD #30 Eq. 2.1.
 
 - [IAEA Technical Reports Series 357, Table 5.4, D–T channel, p. 49 (PDF p. 59)](https://nds.iaea.org/records/a8fmf-nx198/files/technical-reports-series-357.pdf?download=1#page=59)
 - [NIST, Atomic Weights and Isotopic Compositions for Hydrogen, D and T rows](https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=1)
 - [NIST, Atomic Weights and Isotopic Compositions for Helium, helium-4 row](https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=2)
 - [CODATA 2022, neutron mass in u, PDF p. 47](https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=47)
 - [CODATA 2022, atomic mass constant and energy equivalent, PDF p. 49](https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=49)
-- [Teofilo, DIRD 30, Eq. (2.1), reaction energy split](https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_30-DIRD_Aneutronic_Fusion_Propulsion.pdf)
+- [DIRD 30, Eq. (2.1), reaction energy split](https://documents2.theblackvault.com/documents/dia/AAWSAP-DIRDs/DIRD_30-DIRD_Aneutronic_Fusion_Propulsion.pdf)
 
 ### s04-008 · NIF target gain, Dec 2022
 

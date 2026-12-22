@@ -4,6 +4,19 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Citation corrections and shape comparison — 2026-12-22
+
+- Correct `transcription.md` and its mirror. The earlier text was labelled as excerpts from *Imminent* with added notes, but much of it does not appear in the photographed Chapter 16 pages. It described shape as a function of output strength. The book relates shape to the number of bubbles. Replace it with a short summary.
+- Attribute metric engineering to Alcubierre and DIRD #15 instead of two textbooks that predate the warp drive paper (ref-047).
+- Withdraw the authors given for DIRD #30 and #37. Both title pages redact them, and the DIA list does not match names to files. The BibTeX key is now `DIRD_Aneutronic30`.
+- Describe the full qualitative scope of DIRD #15, separate the three GoFast speed estimates, and state Witten's energy criterion as a necessary condition.
+- Name the studies behind statements that a result is not derived (ref-057c, KJ-6). Limit the tensile-load statement to the two abstracts read.
+- Add Section 3.3.2 comparing reported shapes with the Section 9.8 family. Add src-076 (Powell et al., not peer reviewed). The bibliography now has 76 entries.
+- Extend Section 9.8 from oblate to all spheroidal axis ratios, with tests for spherical and prolate cases. The dominant energy condition result is unchanged.
+- Add profiles with several centres to Section 9.8, with a figure. Triangular and boomerang arrangements are representable, and the dominant energy condition result covers any finite arrangement. Static ray tracing shows that a round craft can look like a rounded triangle, so outline alone does not identify the craft or the number of bubbles.
+
 ## [2.0.0] — 2026-12-15
 
 ### Release
