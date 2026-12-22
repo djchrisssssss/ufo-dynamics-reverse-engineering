@@ -13,7 +13,7 @@ authors:
     email: "a@aomilabs.com"
     affiliation: "Aomi Labs"
 license: CC-BY-4.0
-version: "2.1.1"
+version: "2.2.0"
 date-released: "2026-12-22"
 doi: "10.5281/zenodo.19138270"
 identifiers:
@@ -21,8 +21,8 @@ identifiers:
     value: "10.5281/zenodo.19138270"
     description: "Zenodo series DOI for all versions (concept DOI)"
   - type: doi
-    value: "10.5281/zenodo.25517760"
-    description: "Zenodo version DOI for v2.1.1"
+    value: "10.5281/zenodo.25522403"
+    description: "Zenodo version DOI for v2.2.0"
 repository-code: "https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering"
 keywords:
   - UFO
@@ -68,11 +68,11 @@ preferred-citation:
       affiliation: "Aomi Labs"
   year: 2026
   date-released: "2026-12-22"
-  version: "2.1.1"
+  version: "2.2.0"
   status: preprint
   publisher:
     name: "Zenodo"
-  doi: "10.5281/zenodo.25517760"
-  url: "https://doi.org/10.5281/zenodo.25517760"
+  doi: "10.5281/zenodo.25522403"
+  url: "https://doi.org/10.5281/zenodo.25522403"
   license: CC-BY-4.0
   notes: "Preprint, not peer reviewed."
