@@ -1,8 +1,8 @@
 # Data Provenance and Consistency Report
 
-**Version:** v2.0.0 ([10.5281/zenodo.25202802](https://doi.org/10.5281/zenodo.25202802))
+**Version:** v2.1.0 ([10.5281/zenodo.25515218](https://doi.org/10.5281/zenodo.25515218))
 **Series DOI (all versions):** [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270)
-**Report Date:** 2026-12-15
+**Report Date:** 2026-12-22
 **Auditor:** Automated consistency checks and AI-assisted source review
 
 ---
@@ -213,4 +213,4 @@ Verification status markers:
 
 ---
 
-*Last updated: 2026-12-15*
+*Last updated: 2026-12-22*

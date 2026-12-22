@@ -52,7 +52,7 @@ UFO-dynamics-reverse-engineering/
 │   └── figures/                      # Shared quantitative figures
 ├── scripts/
 │   ├── science.py                    # Kinematics, Casimir and profile calculations
-│   ├── plot_models.py                # Reproduce the two shared figures
+│   ├── plot_models.py                # Reproduce the three shared figures
 │   ├── verify_symbolic.py            # SymPy identities and dimensions
 │   ├── source_audit.py               # Generate or check both reading guides and Appendix F
 │   ├── validate_science.py           # Edition, data and metadata consistency
