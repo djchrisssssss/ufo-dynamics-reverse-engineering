@@ -29,9 +29,9 @@
 
 ## Reading guide / 閱讀指引
 
-**Version v2.1.0 · released 2026-12-22 · preprint, not peer reviewed.** This version: [10.5281/zenodo.25515218](https://doi.org/10.5281/zenodo.25515218). The DOI badge above identifies the series and resolves to the latest version. Earlier versions remain archived: [v2.0.0](https://doi.org/10.5281/zenodo.25202802) and [v1.1.1](https://doi.org/10.5281/zenodo.19139870).
+**Version v2.1.1 · released 2026-12-22 · preprint, not peer reviewed.** This version: [10.5281/zenodo.25517760](https://doi.org/10.5281/zenodo.25517760). The DOI badge above identifies the series and resolves to the latest version. Earlier versions remain archived: [v2.1.0](https://doi.org/10.5281/zenodo.25515218), [v2.0.0](https://doi.org/10.5281/zenodo.25202802) and [v1.1.1](https://doi.org/10.5281/zenodo.19139870).
 
-**v2.1.0，2026-12-22 發行。預印本，未經同儕審查。** 本版 DOI：[10.5281/zenodo.25515218](https://doi.org/10.5281/zenodo.25515218)。頁首 DOI 指向系列，會導向最新版本。較早的 [v2.0.0](https://doi.org/10.5281/zenodo.25202802) 與 [v1.1.1](https://doi.org/10.5281/zenodo.19139870) 仍保留封存。
+**v2.1.1，2026-12-22 發行。預印本，未經同儕審查。** 本版 DOI：[10.5281/zenodo.25517760](https://doi.org/10.5281/zenodo.25517760)。頁首 DOI 指向系列，會導向最新版本。較早的 [v2.1.0](https://doi.org/10.5281/zenodo.25515218)、[v2.0.0](https://doi.org/10.5281/zenodo.25202802) 與 [v1.1.1](https://doi.org/10.5281/zenodo.19139870) 仍保留封存。
 
 | Question / 問題 | Where to start / 從這裡讀 |
 |---|---|
@@ -318,7 +318,7 @@ The 40 active records include two entries for the same Nimitz scenario. Five wit
 
 ### APA
 
-Lai, K., & Tihoc, A. (2026). *Reverse Engineering the Dynamics of UFO: A Physics-Based Assessment of Unidentified Aerial Phenomena* (Version 2.1.0) [Preprint]. Zenodo. [https://doi.org/10.5281/zenodo.25515218](https://doi.org/10.5281/zenodo.25515218)
+Lai, K., & Tihoc, A. (2026). *Reverse Engineering the Dynamics of UFO: A Physics-Based Assessment of Unidentified Aerial Phenomena* (Version 2.1.1) [Preprint]. Zenodo. [https://doi.org/10.5281/zenodo.25517760](https://doi.org/10.5281/zenodo.25517760)
 
 All versions: series DOI [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270).
 
@@ -329,11 +329,11 @@ All versions: series DOI [10.5281/zenodo.19138270](https://doi.org/10.5281/zenod
   title     = {Reverse Engineering the Dynamics of UFO: A Physics-Based Assessment of Unidentified Aerial Phenomena},
   author    = {Lai, Kris and Tihoc, Andrei},
   year      = {2026},
-  version   = {2.1.0},
+  version   = {2.1.1},
   publisher = {Zenodo},
   note      = {Preprint, not peer reviewed. Released 2026-12-22. Series DOI for all versions: 10.5281/zenodo.19138270},
-  doi       = {10.5281/zenodo.25515218},
-  url       = {https://doi.org/10.5281/zenodo.25515218}
+  doi       = {10.5281/zenodo.25517760},
+  url       = {https://doi.org/10.5281/zenodo.25517760}
 }
 ```
 
