@@ -41,8 +41,8 @@ Each row tests a separate interpretation. The three reports may have different c
 
 | Case and public record | Inference and assumptions | Alternative to test | Evidence that could change the assessment |
 |---|---|---|---|
-| USS Nimitz (2004) · reported tracks, visual accounts and a later infrared clip | A rapid descent requires both reported endpoints to belong to one continuous track. [ref-018a] | Timing or track association error | Time-stamped track samples with uncertainties and an independent view of the same descent |
-| Gimbal (2015) · short infrared clip | Inferring physical rotation requires a calibrated relation between image orientation and object attitude. | Apparent rotation from the imaging system | Synchronized camera orientation, optical calibration and another viewing angle |
+| USS Nimitz (2004) · operator-reported descent, visual accounts and a later infrared clip | A rapid descent requires both reported endpoints to belong to one continuous track. [ref-018a] | Timing or track association error | Time-stamped track samples with uncertainties and an independent view of the same descent |
+| Gimbal (2015) · short infrared clip | Inferring physical rotation requires a calibrated relation between image orientation and object attitude. The flight path also depends on an assumed range. [ref-018d] | Apparent rotation from the imaging system; a distant jet | Synchronized camera orientation, optical calibration, an independent range and another viewing angle |
 | GoFast (2015) · infrared clip with range and viewing geometry | Reconstructing speed depends on observer motion and wind. [ref-045c] [ref-045e] | Parallax and wind drift | Local winds at both altitudes and independently measured positions over time |
 
 ---
@@ -93,7 +93,7 @@ Intelligence Community Directive (ICD) 203 §D.6.e(2) distinguishes confidence i
 
 **Note:** High confidence is not a statement of certainty. Even high-confidence judgments carry inherent uncertainty. Confidence reflects the strength of the underlying evidence, not the probability of the phenomenon occurring.
 
-**Estimative language.** The probability intervals follow ICD 203 §D.6.e(2)(a). Terms in the same row are equivalent here. The verification markers are our own.
+**Estimative language.** The probability intervals follow ICD 203 §D.6.e(2)(a). Terms in the same row are equivalent here. The verification markers are our own. [ref-009]
 
 | Term | Approximate Probability |
 |------|------------------------|
@@ -135,13 +135,13 @@ Intelligence Community Directive (ICD) 203 §D.6.e(2) distinguishes confidence i
 
 > **Footnotes to Key Judgments:**
 >
-> [KJ-1] General relativity relates geometry to a locally conserved stress-energy tensor. A chosen geometry still needs a physical source. NASA's study (pp. 15, 31) documents calibration and metadata gaps. The assessment of the reported maneuvers is our synthesis. These sources do not establish that every maneuver is physically realizable. [ASSESSED]
+> [KJ-1] General relativity relates geometry to a locally conserved stress-energy tensor. A chosen geometry still needs a physical source. NASA's study (PDF pp. 15 and 31, printed pp. 13 and 29) documents calibration and metadata gaps. Video from a single camera cannot fix a speed without range and platform data. If known matter did move through ordinary air at about 10 km/s it should shine brightly, so a missing signal first calls the distance and speed estimates into question (Section 2.4). The assessment of the reported maneuvers is our synthesis. These sources do not establish that every maneuver is physically realizable. [ASSESSED]
 >
 > [KJ-2] Alcubierre, M. "The warp drive: hyper-fast travel within general relativity." *Class. Quantum Grav.* 11, L73 (1994). [THEORETICAL — valid GR solution, physical realizability unverified]
 >
 > [KJ-3] Santiago, J., Schuster, S. & Visser, M. "Generic warp drives violate the null energy condition." *Phys. Rev. D* 105, 064038 (2022). This is a proof for Natário-class warp drives (unit lapse, flat spatial slices), which include the Alcubierre, Natário, Lentz, and Fell–Heisenberg constructions. Olum, K.D. "Superluminal travel requires negative energies." *Phys. Rev. Lett.* 81, 3567 (1998) proves weak-energy-condition violation for superluminal travel under a generic condition. [THEORETICAL — mathematical proofs within GR under stated assumptions]
 >
-> [KJ-4] MICROSCOPE tested the weak equivalence principle at the 10⁻¹⁵ level, but zero proper acceleration applies to a specified geodesic worldline. Finite-body tidal loading must be calculated from geodesic deviation. [VERIFIED principle; model-dependent application]
+> [KJ-4] MICROSCOPE tested the weak equivalence principle at the 10⁻¹⁵ level, but zero proper acceleration applies to a specified geodesic worldline. Alcubierre shows it for the path at the centre of his bubble. Pfenning and Ford note that a ship of finite size would feel internal stresses. Finite-body tidal loading must be calculated from geodesic deviation. [VERIFIED principle; model-dependent application]
 >
 > [KJ-5] The D–T value of ~3.37 × 10¹⁴ J/kg follows from the energy per reaction and combined reactant mass (§4). LLNL reports target gain 4.13 for April 7, 2025. This ratio excludes the electrical input to the laser system. [Derived specific energy, measured target gain]
 >
@@ -168,7 +168,7 @@ Intelligence Community Directive (ICD) 203 §D.6.e(2) distinguishes confidence i
 
 ### 1.1 Background and Motivation
 
-This work was inspired by ***Imminent: Inside the Pentagon's Hunt for UFOs*** (William Morrow, 2024) by **Luis Elizondo**. We use this participant account to frame questions. The public preview does not establish the five categories or verify physical observations. AARO distinguishes the official 2009–2012 AAWSAP contract from a later informal use of the AATIP label and reports that the exploratory DIRDs were not thoroughly peer reviewed.
+This work was inspired by ***Imminent: Inside the Pentagon's Hunt for UFOs*** (William Morrow, 2024) by **Luis Elizondo**. [ref-009a] We use this participant account to frame questions. The public preview does not establish the five categories or verify physical observations. AARO distinguishes the official 2009–2012 AAWSAP contract from a later informal use of the AATIP label and reports that the exploratory DIRDs were not thoroughly peer reviewed.
 
 Claims such as instantaneous acceleration, transmedium travel, and absence of sonic booms can be translated into testable physical quantities, but the public evidence does not establish that every claimed observable occurred as described. This assessment therefore treats the Five Observables and the DIRDs as prompts for conditional analysis, separates source-dependent estimates from measurements, and asks what additional calibrated data would be required before any propulsion inference is justified.
 
@@ -253,6 +253,8 @@ A report may leave an object's identity open while placing useful limits on its 
 
 **Nimitz sensitivity analysis.** Knuth, Powell & Reali (2019) modeled a descent reported by Kevin Day. The detailed radar track was unavailable for independent reconstruction. [ref-018a] For a distance of 8,530 ± 90 m and a time of 0.78 ± 0.08 s, their Monte Carlo model gave a modal acceleration of 5,370 (+1,430/−820) g. The −820 g term describes uncertainty below the mode. It supplies no measured lower bound.
 
+The same paper reports about 150 (+140/−80) g for the departure described by Commander Fravor and 75.9 ± 0.2 g for a fit to about 0.53 s of infrared video, which assumes a 40 ft object. [ref-018c] These figures come from different moments and assumptions, so they do not confirm one another. The authors call their estimates lower bounds because an uneven acceleration would have to peak higher. That reasoning holds only if the reported distance and time are correct and, for the video, if the assumed length is not too large. The authors chose the ±0.08 s themselves, as 10% of the reported duration.
+
 Assume the object starts and ends at rest, with equal periods of constant acceleration and braking. The two halves of the trip each cover $d/2$. The first leg gives $d/2=a(t/2)^2/2$, so the magnitude is $a=4d/t^2$ on each leg and the signed mean acceleration is zero over the trip. The table fixes $d$ at 8,530 m and uses $g=9.80665$ m/s². Rounding to whole g facilitates arithmetic checks and does not express measurement precision.
 
 | Assumed descent time | Acceleration magnitude per leg |
@@ -263,6 +265,12 @@ Assume the object starts and ends at rest, with equal periods of constant accele
 | 2.0 s (hypothetical) | ~870 g |
 
 The hypothetical times illustrate sensitivity outside the quoted timing uncertainty. In a separate calculation, we assumed independent Gaussian distance and time inputs. Conditioning on distance, transforming the time density to acceleration and integrating numerically over distance gave a mode of about 5,380 g. This checks the scale of the published mode without replaying the original random draws. Neither calculation verifies the reported motion. [ref-018b]
+
+**Gimbal and the assumed range.** No measured range is public. Peings and von Rennenkampff (2023, conference paper) reconstructed possible flight paths from the video. At the range recalled by the aircrew, within 10 nautical miles, the reconstructed path slows and then reverses direction. The paper also discusses a conventional jet seen nearly tail-on at about 30 nautical miles, with the rotation produced by the targeting pod. The authors favour the nearer solution and state that it depends on a range they could not check. An independent range would help decide between them. [ref-018d]
+
+**Speed from a single camera.** Haqq-Misra and Kopparapu (2026, accepted manuscript) list four quantities needed to turn motion across the image into velocity: the camera's angular scale, the range, the aspect angle or range rate, and the aircraft's velocity. None of the 112 military videos they reviewed supplies all four. We use the paper only as a check on method. It analyzes none of our three cases, and our case survey closed in March 2026. [ref-018e]
+
+**A different reading.** Knuth et al. (2025), a peer-reviewed review, state that hard data already show speeds above Mach 40–60 and accelerations of hundreds to thousands of g. They also call for more data to rule out observational error. We do not adopt the first statement. One of the sources they cite for it is the 2019 estimate above, whose detailed radar track is not public. We did not evaluate the others. [ref-018f]
 
 ![Two hypothetical descent curves and acceleration versus assumed duration](../../latex/figures/kinematics.png)
 
@@ -298,9 +306,11 @@ Conventional flight through air at hypersonic speeds (Mach 5+) raises several di
 
 A missing signal constrains a model only if its predicted signal would have exceeded the instrument's threshold under the actual observing conditions (Appendix E).
 
+**Expected signal strength.** Loeb and Kirkpatrick (2023, unpublished draft) estimate the signals for known matter in ordinary air. An object with a frontal area of 10 m², moving at 10 km/s through air of density 0.3 kg/m³, would dissipate about 1.5 TW. If a tenth of that emerges as visible light, a share they infer from meteors, the object would shine at about 150 GW. The brightness inferred this way grows as the fifth power of the assumed distance. A missing fireball can therefore mean that distance and speed were overestimated. The draft analyzes no named case and no warp metric. [ref-028a]
+
 **Communications during reentry.** [NASA](https://www.nasa.gov/history/5-years-ago-orion-flies-its-first-mission/) attributes a communications blackout during Orion’s first reentry to ionized gases caused by heating. [ref-029] The observation does not predict the strength of a sonic boom or the visibility of other signals.
 
-**Matter coupling in a warp metric.** Being locally at rest in a coordinate construction does not make a vehicle impermeable to surrounding matter. The Alcubierre metric alone supplies no material boundary and does not establish that air is excluded from the bubble. Particle trajectories and interactions must be solved for the chosen metric and quantum/classical state. [ref-030]
+**Matter coupling in a warp metric.** Being locally at rest in a coordinate construction does not make a vehicle impermeable to surrounding matter. The Alcubierre metric alone supplies no material boundary and does not establish that air is excluded from the bubble. For Alcubierre’s smooth profile, Pfenning and Ford (1997) trace an outside observer whom the bubble wall sweeps up, carries forward and leaves at rest behind it. We infer that the metric does not keep matter out. Particle trajectories and interactions must be solved for the chosen metric and quantum/classical state. [ref-030]
 
 - Published test-particle calculations allow external matter to enter or accumulate near parts of a warp geometry
 - Particle energies and directions can be shifted by the geometry
@@ -364,6 +374,17 @@ The five reported traits define a list of questions. A common mechanism becomes 
 
 **4. Perception and memory.** A witness may misjudge distance or duration. Compare the account with contemporaneous records, checking whether nominally independent reports draw on the same source.
 
+**Comparison with earlier work.** The table covers studies found in a targeted search. We make no claim to be the first to combine these questions. [ref-045f]
+
+| Study | What it does | What it leaves open | Role here |
+|---|---|---|---|
+| Knuth et al. 2019 [PR] | Estimates accelerations from witness, radar-operator and video information | No detailed radar track for Nimitz; everyday explanations not tested case by case | Nimitz scenario (Section 2.2) |
+| Loeb & Kirkpatrick 2023 [draft] | Predicts light, ionization and radar signals for known matter in air | No named case; no warp metric | Expected signals (Section 2.4) |
+| Peings & von Rennenkampff 2023 [conference] | Reconstructs Gimbal flight paths for assumed ranges | The range itself | Dependence on range (Section 2.2) |
+| Knuth et al. 2025 [PR] | Reviews the history, evidence and instruments of UAP study | Observational error, by its own account | Contrasting judgment (Section 2.2) |
+| Haqq-Misra & Kopparapu 2026 [PR, accepted] | States what a video must contain to yield a velocity; reviews 112 videos | What the objects are | Check on method (Section 2.2) |
+| This assessment | Tests motion, energy sources, materials and signals under one evidence grading | Whether the reported motion occurred; no new observations | — |
+
 **Why examine a warp metric?** A specified geometry lets us calculate its required stress-energy. Quantum contributions require a prescription for the renormalized stress tensor. To test a transport model, we also require predictions of tidal loads, matter interactions, radiation and observed images. Our comparison of the public cases gives no basis for preferring this mechanism to conventional explanations. [ref-045d]
 
 ---
@@ -405,7 +426,7 @@ where $v_s(t)$ is the velocity of the warp bubble's center, $r_s$ is the distanc
 - **Fell and Heisenberg (2021)** report a nonnegative Eulerian density and estimate $9.25\times10^{43}$ J for their Figure 2 configuration. In §3.2 of the revised manuscript they also test the principal stresses and explicitly find WEC violations in compact regions. [ref-054] This finding agrees with the broader energy-condition objection. [ref-052]
 - **Fuchs et al. (2024)** model a shell of positive ADM mass with radii of 10 and 20 m, a mass parameter of 2.365 Jupiter masses and interior shift parameter $\beta_{\mathrm{warp}}=0.02$. A non-unit lapse and curved spatial slices place it outside that Natário class. They report no violation of the null, weak, strong or dominant energy condition in numerical tests with sampled directions and speeds. No finite sample proves the inequalities for every observer. Acceleration remains open. [ref-055a]
 
-**Scope of the results.** The superluminal constructions reviewed here lack a demonstrated source satisfying the energy conditions. Accelerating a subluminal shell still requires a momentum budget and a dynamical source. [ref-055] Barzegar, Buchert and Vigneron (2026, preprint) challenge the inference of transport speed from the coordinate shift. A useful comparison specifies external clocks, emitter and receiver worldlines, a reference path and the arrival times read on the receiver’s clock. [ref-055b]
+**Scope of the results.** The superluminal constructions reviewed here lack a demonstrated source satisfying the energy conditions. Accelerating a subluminal shell still requires a momentum budget and a dynamical source. [ref-055] Barzegar, Buchert and Vigneron (2026, preprint) challenge the inference of transport speed from the coordinate shift. A useful comparison specifies external clocks, emitter and receiver worldlines, a reference path and the arrival times read on the receiver’s clock. The preprint also disputes the source. It argues that the first step of the Fuchs construction, a shell of constant density, does not solve Einstein’s equations: the matching conditions would force negative pressure at the inner edge, contradicting the positive pressure assumed. The preprint has not been peer reviewed. We report the dispute without settling it. [ref-055b]
 
 ### 3.3 Warp Bubble Mechanics — The "Bubble Maker"
 
@@ -541,7 +562,7 @@ In Winterberg’s particular ignition model (DIRD #11), the D–D temperature es
 
 $$p + {}^{11}_5\text{B} \rightarrow 3 \, {}^4_2\text{He} + 8.7 \text{ MeV}$$
 
-The illustrative comparison in DIRD #30 uses ion energies of 300 keV for p-¹¹B and 50 keV for D–T. The ratio depends on the model. The primary reaction alone does not determine neutron production from secondary reactions or the efficiency of direct energy conversion.
+The illustrative comparison in DIRD #30 uses ion energies of 300 keV for p-¹¹B and 50 keV for D–T. [ref-077] The ratio depends on the model. The primary reaction alone does not determine neutron production from secondary reactions or the efficiency of direct energy conversion.
 
 ### 4.4 Heavy Water (D₂O) as Fuel Reservoir
 
@@ -769,7 +790,7 @@ The following represent the most significant gaps in our understanding:
 
 1. **Can a physically admissible target stress-energy be realized and controlled?** Casimir experiments validate boundary-dependent vacuum stress in specific geometries but do not supply a configurable macroscopic source.
 
-2. **Can warp-type transport be sourced by positive energy?** Fuchs et al. report a numerical energy-condition test and a direction-dependent light transit-time difference of about 7.6 ns for their shell. [ref-055a] Interpreting the shift as transport remains disputed. [ref-055b] Independent checks should specify observer families, asymptotic boundary conditions, clock readings and acceleration history.
+2. **Can warp-type transport be sourced by positive energy?** Fuchs et al. report a numerical energy-condition test and a direction-dependent light transit-time difference of about 7.6 ns for their shell. [ref-055a] A 2026 preprint disputes both the reading of the shift as transport and the first step of the shell construction. [ref-055b] Independent checks should specify observer families, asymptotic boundary conditions, clock readings and acceleration history.
 
 3. **What is the actual electromagnetic spectrum of UAP?** High-quality, calibrated, multi-spectral sensor data from UAP encounters is almost nonexistent. Without this data, all propulsion hypotheses remain underdetermined.
 
@@ -777,7 +798,7 @@ The following represent the most significant gaps in our understanding:
 
 ### 8.2 Recommended Observation Priorities
 
-1. **Deploy calibrated, synchronized multi-sensor systems** with complete timing, geometry, environmental data, raw measurements, uncertainty budgets, and chain of custody. Add THz coverage where practical as one band among many; no privileged warp frequency is predicted.
+1. **Deploy calibrated, synchronized multi-sensor systems** with complete timing, geometry, environmental data, raw measurements, uncertainty budgets, and chain of custody. Add THz coverage where practical as one band among many; no privileged warp frequency is predicted. Watters et al. (2023) set out instrument requirements for an observatory of this kind. Szydagis et al. (2025) report a one-week field campaign with several instruments. They label their results null so far, with one ambiguity unexplained, and propose 3σ for an ambiguity that merits further study and 5σ for declaring an anomaly. [ref-117a]
 
 2. **Calibrate multi-spectral imaging** across the full EM spectrum (radio through gamma) for high-temporal-resolution observation.
 
@@ -806,7 +827,7 @@ For a spacetime manipulation propulsion system:
 
 For establishing UAP as beyond-current-technology:
 
-5. **Confirmed acceleration exceeding 1,000 g** by multiple independent, calibrated sensor systems
+5. **Confirmed acceleration exceeding 1,000 g** by multiple independent, calibrated sensor systems (we chose this threshold; it is not a derived limit)
 6. **Confirmed transmedium transition** observed simultaneously by above-surface and below-surface sensors
 7. **Material recovery** with secure chain of custody and reproducible properties inconsistent with terrestrial processes (ORNL assessed the tested "Art's Parts" specimen as terrestrially manufactured with high confidence, while its original purpose remains unresolved)
 
@@ -1424,7 +1445,7 @@ Numbers in this list correspond to the source IDs in [the bibliography](../../re
 9. [PR] Maldacena, J. & Susskind, L. "Cool horizons for entangled black holes." *Fortschritte der Physik* 61, 781–811 (2013). DOI: 10.1002/prop.201300020. arXiv: 1306.0533
 10. [PR] Dyson, F.W., Eddington, A.S. & Davidson, C. "A determination of the deflection of light by the Sun's gravitational field." *Philosophical Transactions of the Royal Society A* 220, 291–333 (1920). DOI: 10.1098/rsta.1920.0009
 11. [PR] Gilmore, G. & Tausch-Pebody, G. "The 1919 eclipse results that verified general relativity and their later detractors: a story re-told." *Notes and Records: The Royal Society Journal of the History of Science* 76, 155–180 (2022). DOI: 10.1098/rsnr.2020.0040
-12. [PR] Abbott, B.P. et al. (LIGO Scientific Collaboration). "Observation of Gravitational Waves from a Binary Black Hole Merger." *Physical Review Letters* 116, 061102 (2016).
+12. [PR] Abbott, B.P. et al. (LIGO Scientific Collaboration). "Observation of Gravitational Waves from a Binary Black Hole Merger." *Physical Review Letters* 116, 061102 (2016). Further reading, not cited in the text.
 13. [PR] Touboul, P. et al. "MICROSCOPE Mission: Final Results of the Test of the Equivalence Principle." *Physical Review Letters* 129, 121102 (2022).
 14. [PR] Casimir, H.B.G. "On the attraction between two perfectly conducting plates." *Proceedings of the Royal Netherlands Academy of Arts and Sciences* 51, 793–795 (1948).
 15. [PR] Lamoreaux, S.K. "Demonstration of the Casimir Force in the 0.6 to 6 micrometer Range." *Physical Review Letters* 78, 5–8 (1997).
@@ -1473,7 +1494,7 @@ Numbers in this list correspond to the source IDs in [the bibliography](../../re
 49. [BOOK] Wald, R.M. *General Relativity.* University of Chicago Press, 1984.
 50. [BOOK] Birrell, N.D. & Davies, P.C.W. *Quantum Fields in Curved Space.* Cambridge University Press, 1982.
 51. [BOOK] Visser, M. *Lorentzian Wormholes: From Einstein to Hawking.* AIP Press, 1995.
-52. [BOOK] Kaku, M. *Physics of the Impossible.* Doubleday, 2008.
+52. [BOOK] Kaku, M. *Physics of the Impossible.* Doubleday, 2008. Further reading, not cited in the text.
 
 ## Preprints [PRE]
 
@@ -1498,12 +1519,18 @@ Numbers in this list correspond to the source IDs in [the bibliography](../../re
 68. [PR] Olum, K.D. "Superluminal travel requires negative energies." *Physical Review Letters* 81, 3567–3570 (1998). DOI: 10.1103/PhysRevLett.81.3567
 69. [PR] Schurig, D. et al. "Metamaterial electromagnetic cloak at microwave frequencies." *Science* 314, 977–980 (2006). DOI: 10.1126/science.1133628
 70. [PR] Monticone, F. & Alù, A. "Invisibility exposed: physical bounds on passive cloaking." *Optica* 3, 718 (2016). DOI: 10.1364/OPTICA.3.000718
-71. [BOOK] Fowler, R.E. *The Watchers II.* Wild Flower Press, 1995.
+71. [BOOK] Fowler, R.E. *The Watchers II.* Wild Flower Press, 1995. Narrative background only.
 72. [PR] Deguchi, S. et al. "Microbial growth at hyperaccelerations up to 403,627 × g." *PNAS* 108, 7997–8002 (2011). [DOI](https://doi.org/10.1073/pnas.1018027108)
 73. [GOV] All-domain Anomaly Resolution Office. [Go Fast](https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf). Case Resolution, February 6, 2025, p. 1.
 74. [PRE] Barzegar, H., Buchert, T. & Vigneron, Q. "General formalism, classification, and demystification of the current warp-drive spacetimes." [arXiv:2602.16495v1](https://arxiv.org/abs/2602.16495v1) (2026), pp. 21, 27.
 75. [PR] Huang, L.-H. & Lee, D.A. "Equality in the Spacetime Positive Mass Theorem." *Communications in Mathematical Physics* 376, 2379–2407 (2020). [DOI](https://doi.org/10.1007/s00220-019-03619-w) · [Definition 2.8](https://arxiv.org/pdf/1706.03732#page=5)
 76. [PRE] Powell, R. et al. "The Reported Shape, Size, Kinematics, Electromagnetic Effects, and Presence of Sound of Unidentified Aerial Phenomena from Select Reports, 1947-2016." Scientific Coalition for UAP Studies (2023). [DOI](https://doi.org/10.5281/zenodo.10287332)
+77. [PRE] Loeb, A. & Kirkpatrick, S.M. "Physical Constraints on Unidentified Aerial Phenomena." [Draft](https://lweb.cfa.harvard.edu/~loeb/LK1.pdf), March 7, 2023, pp. 4–5.
+78. [PR] Haqq-Misra, J. & Kopparapu, R. "Limits on Kinematic Inference from Redacted Military Airborne Sensor Videos." *Journal of Aerospace Information Systems*, accepted Technical Note (2026). Read as [arXiv:2608.12445v3](https://arxiv.org/abs/2608.12445v3).
+79. [PRE] Peings, Y. & von Rennenkampff, M. "Reconstruction of potential flight paths for the January 2015 “Gimbal” UAP." AIAA AVIATION 2023 Forum, conference paper. DOI: 10.2514/6.2023-4101. Read as [arXiv:2306.08773v2](https://arxiv.org/abs/2306.08773v2).
+80. [PR] Knuth, K.H. et al. "The new science of Unidentified Aerospace-Undersea Phenomena (UAP)." *Progress in Aerospace Sciences* 156, 101097 (2025). DOI: 10.1016/j.paerosci.2025.101097
+81. [PR] Watters, W.A. et al. "The Scientific Investigation of Unidentified Aerial Phenomena (UAP) Using Multimodal Ground-Based Observatories." *Journal of Astronomical Instrumentation* 12, 2340006 (2023). DOI: 10.1142/S2251171723400068
+82. [PR] Szydagis, M. et al. "Initial results from the first field expedition of UAPx to study unidentified anomalous phenomena." *Progress in Aerospace Sciences* 156, 101099 (2025). DOI: 10.1016/j.paerosci.2025.101099
 
 ---
 
@@ -1511,7 +1538,7 @@ Numbers in this list correspond to the source IDs in [the bibliography](../../re
 
 This document was produced through a structured collaboration between the human authors and multiple AI systems: GPT (GPT-5, GPT-6.3 Astra) and Claude (Opus, Fable) models, through Codex, Claude Code and OpenClaw. They supported literature synthesis, structure, translation, repository optimization, validation, metadata consistency checks, and disclosure/reporting refinements. The AI contribution included:
 
-- **Literature synthesis**: Organizing and cross-referencing 76 bibliography sources across peer-reviewed articles, government documents, DIRDs, and books.
+- **Literature synthesis**: Organizing and cross-referencing 82 bibliography sources across peer-reviewed articles, government documents, DIRDs, and books.
 - **Equation typesetting**: Formatting mathematical expressions in both Markdown (GitHub-compatible) and LaTeX (REVTeX 4-2).
 - **Structural organization**: Establishing the nine-section architecture, bilingual parity (EN ↔ ZH-TW), and appendix structure.
 - **Data infrastructure**: Generating JSON Schema validation, per-section statistics files, timeline CSVs, and the source registry.
@@ -1524,7 +1551,7 @@ The authors retain responsibility for scientific judgments and conclusions. AI a
 
 The 40 active records include two entries for the same Nimitz scenario. Five withdrawn records retain their IDs and reasons for withdrawal. The historical 42/45 flag counted source checks. Source support, evidence type and calculation status now have separate fields. None of these counts measures the fraction of UAP reports confirmed. See the [verification report](verification-report.md) for the following checks.
 
-- Source provenance and reliability tier for all 76 bibliography entries
+- Source provenance and reliability tier for all 82 bibliography entries
 - Cross-referencing of numerical values against peer-reviewed publications
 - URL verification status for all 34 tracked web sources
 - The authors’ verification markers and the distinction between confidence and likelihood in ICD 203

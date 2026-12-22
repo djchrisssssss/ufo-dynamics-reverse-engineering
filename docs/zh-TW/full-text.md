@@ -43,8 +43,8 @@
 
 | 案例與公開紀錄 | 推算與必要假設 | 待檢驗的替代解釋 | 可能改變判斷的資料 |
 |---|---|---|---|
-| 尼米茲號（2004）．航跡轉述、目視報告及後續架次的紅外線片段 | 要推斷物體急速下降，須先確認所述起點與終點屬於同一條連續航跡。 [ref-018a] | 計時誤差或航跡配對錯誤 | 附時間戳記及不確定度的航跡資料，以及同一段下降的獨立觀測 |
-| Gimbal（2015）．紅外線短片 | 要推斷物體本身旋轉，須校準影像方向和物體姿態的關係。 | 成像系統造成的表觀旋轉 | 同步記錄的攝影機朝向、光學校準資料及另一視角的影像 |
+| 尼米茲號（2004）．雷達操作員轉述的下降過程、目視報告及後續架次的紅外線片段 | 要推斷物體急速下降，須先確認所述起點與終點屬於同一條連續航跡。 [ref-018a] | 計時誤差或航跡配對錯誤 | 附時間戳記及不確定度的航跡資料，以及同一段下降的獨立觀測 |
+| Gimbal（2015）．紅外線短片 | 要推斷物體本身旋轉，須校準影像方向和物體姿態的關係。飛行路徑也取決於假設的距離。 [ref-018d] | 成像系統造成的表觀旋轉，或遠方的噴射機 | 同步記錄的攝影機朝向、光學校準資料、獨立測得的距離及另一視角的影像 |
 | GoFast（2015）．附距離與觀測角度的紅外線片段 | 速度重建取決於觀測者的運動與風場。 [ref-045c] [ref-045e] | 視差與隨風漂移 | 載機和物體各自高度的局部風場，以及獨立量得的位置時間序列 |
 
 ---
@@ -95,7 +95,7 @@
 
 **注意：** 高度信心並非確定性之聲明。即使高度信心之判斷亦帶有固有之不確定性。信心反映的是基礎證據之強度，而非現象發生之機率。
 
-**評估用語。** 機率區間依 ICD 203 第 D.6.e(2)(a) 節，同列詞語在本文中等義。驗證標記由作者自訂。
+**評估用語。** 機率區間依 ICD 203 第 D.6.e(2)(a) 節，同列詞語在本文中等義。驗證標記由作者自訂。 [ref-009]
 
 | 用語 | 約略機率 |
 |------|---------|
@@ -137,13 +137,13 @@
 
 > **關鍵判斷腳註：**
 >
-> [KJ-1] 廣義相對論將時空幾何與局部守恆的應力能量張量相連。選定幾何後仍須找出物理來源。NASA 報告（第 15、31 頁）指出校準與後設資料的缺口。對通報機動的判斷為本文綜合評估，所引文獻無法確立每一種機動都能物理實現。[分析判斷]
+> [KJ-1] 廣義相對論將時空幾何與局部守恆的應力能量張量相連。選定幾何後仍須找出物理來源。NASA 報告（PDF 第 15、31 頁，印刷頁碼 13、29）指出校準與後設資料的缺口。單一攝影機的影片若缺少距離與載機資料，便無法確定速度。已知物質若真以每秒約 10 公里穿過一般空氣，理應發出強光，因此沒有測到訊號時，應先質疑距離與速度的估計（第 2.4 節）。對通報機動的判斷為本文綜合評估，所引文獻無法確立每一種機動都能物理實現。[分析判斷]
 >
 > [KJ-2] Alcubierre, M. "The warp drive: hyper-fast travel within general relativity." *Class. Quantum Grav.* 11, L73 (1994). [理論性——有效之廣義相對論解，物理可實現性未經驗證]
 >
 > [KJ-3] Santiago, J., Schuster, S. & Visser, M. "Generic warp drives violate the null energy condition." *Phys. Rev. D* 105, 064038 (2022). 此證明適用於 Natário 類曲速引擎（單位 lapse、平坦空間切片），涵蓋 Alcubierre、Natário、Lentz 及 Fell–Heisenberg 之構造。Olum, K.D. "Superluminal travel requires negative energies." *Phys. Rev. Lett.* 81, 3567 (1998) 則在一般性條件下證明超光速旅行必然違反弱能量條件。[理論性——廣義相對論框架內、於所述假設下之數學證明]
 >
-> [KJ-4] MICROSCOPE 以 10⁻¹⁵ 量級的精度檢驗弱等價原理，但零固有加速度僅適用於特定之測地線世界線。有限物體之潮汐負荷必須由測地線偏差計算。[已驗證之原理；依賴模型之應用]
+> [KJ-4] MICROSCOPE 以 10⁻¹⁵ 量級的精度檢驗弱等價原理，但零固有加速度僅適用於特定之測地線世界線。阿乎庫比耶證明泡泡中心的路徑符合此條件。Pfenning 與 Ford 指出，有限尺寸的飛船會承受內應力。有限物體之潮汐負荷必須由測地線偏差計算。[已驗證之原理；依賴模型之應用]
 >
 > [KJ-5] 氘氚融合每公斤反應物總量約 3.37 × 10¹⁴ J，由每次反應的能量及反應物總質量推得（第 4 節）。LLNL 記錄 2025 年 4 月 7 日的標靶增益為 4.13，此比值未計雷射系統用電。[比能量為推算值，標靶增益為實測值]
 >
@@ -170,7 +170,7 @@
 
 ### 1.1 背景與動機
 
-本研究的靈感來自 **Luis Elizondo** 所著 ***《Imminent: Inside the Pentagon's Hunt for UFOs》***（William Morrow, 2024）。我們藉這份參與者的敘述提出研究問題。公開試閱內容不足以確認五項分類或驗證物理觀測。AARO 區分 2009–2012 年之官方 AAWSAP 合約與後來非正式使用之 AATIP 名稱，並指出這些探索性 DIRD 從未經過完整之同儕審查。
+本研究的靈感來自 **Luis Elizondo** 所著 ***《Imminent: Inside the Pentagon's Hunt for UFOs》***（William Morrow, 2024）。 [ref-009a] 我們藉這份參與者的敘述提出研究問題。公開試閱內容不足以確認五項分類或驗證物理觀測。AARO 區分 2009–2012 年之官方 AAWSAP 合約與後來非正式使用之 AATIP 名稱，並指出這些探索性 DIRD 從未經過完整之同儕審查。
 
 瞬間加速、跨介質旅行及無音爆等主張可轉化為可檢驗之物理量，但公開證據並未確立每項所稱之可觀測特徵確如描述般發生。因此，本評估將五大可觀測特徵與 DIRD 視為條件式分析之出發點，區分依賴來源之估計值與量測值，並探問在任何推進推論得以成立之前，還需要哪些額外之校準資料。
 
@@ -255,6 +255,8 @@ DIA 於 2022 年 3 月 25 日回覆 FOIA-00159-2018，列出 37 份紀錄（1,47
 
 **尼米茲號的敏感度分析。** Knuth、Powell 與 Reali（2019）依據 Kevin Day 轉述的下降事件建立模型。研究者未取得可供獨立重建的詳細雷達航跡。 [ref-018a] 將下降距離設為 8,530 ± 90 m，歷時設為 0.78 ± 0.08 s，原研究的蒙地卡羅模型得到加速度眾數 5,370 (+1,430/−820) g。−820 g 表示眾數下側的不確定度，無法由此推得實測下限。
 
+同一篇論文對 Fravor 中校描述的離去過程估得約 150 (+140/−80) g，對約 0.53 秒的紅外線影片擬合得 75.9 ± 0.2 g，後者假設物體長 40 呎。 [ref-018c] 這些數字取自不同時刻與假設，不能互相印證。原作者稱其估計為下界，理由是加速若不均勻，峰值必然更高。這項推理須以通報的距離與時間正確為前提，影片一項則另須假設的長度沒有高估。±0.08 秒由原作者自行指定，取通報歷時的 10%。
+
 假設物體起訖皆靜止，前半段等加速，後半段等幅減速，各歷時一半且移動 $d/2$。由前半程 $d/2=a(t/2)^2/2$ 可得每段加速度大小為 $a=4d/t^2$，全程帶正負號的平均加速度為零。下表固定 $d$ 為 8,530 m，取 $g=9.80665$ m/s²。取整數 g 方便核算，位數不代表量測精度。
 
 | 假設下降時間 | 每段加速度大小 |
@@ -265,6 +267,12 @@ DIA 於 2022 年 3 月 25 日回覆 FOIA-00159-2018，列出 37 份紀錄（1,47
 | 2.0 秒（假設） | ~870 g |
 
 假設時間落在原文所列的時間不確定度範圍外，用來說明推算結果對歷時的敏感度。我們另假設距離與時間服從彼此獨立的常態分布，先在給定距離下將時間的機率密度轉換為加速度的機率密度，再對距離做數值積分，得到約 5,380 g 的眾數。這項計算核對了原文眾數的量級，未重跑原研究的隨機抽樣。兩種計算都無法確認所述運動確實發生。 [ref-018b]
+
+**Gimbal 與假設的距離。** 公開紀錄沒有實測距離。Peings 與 von Rennenkampff（2023，會議論文）依影片重建可能的飛行路徑。若採機組員回憶的 10 海里以內，重建出的路徑會先減速再反向。論文也討論另一種解釋：約 30 海里外的一般噴射機，機尾幾乎正對鏡頭，旋轉則由瞄準莢艙造成。作者傾向較近的解，並說明這取決於他們無法查證的距離。獨立測得的距離有助於區分兩者。 [ref-018d]
+
+**單一攝影機能否測速。** Haqq-Misra 與 Kopparapu（2026，已接受稿）列出將影像位移換算為速度所需的四個量：攝影機的角尺度、距離、視線夾角或距離變化率，以及載機速度。他們檢視的 112 部軍方影片，沒有一部四項齊備。本文只用這篇論文核對方法。它沒有分析本文的三個案例，而本文的案例蒐集止於 2026 年 3 月。 [ref-018e]
+
+**不同的判讀。** Knuth 等人（2025）的同儕審查回顧認為，已有可靠數據顯示速度超過 40 至 60 馬赫、加速度達數百至數千 g，同時也呼籲取得更多資料以排除觀測誤差。本文不採納前一項判斷。該文為此引用的來源之一，正是上述 2019 年的估計，其詳細雷達航跡並未公開。其餘來源本文未評估。 [ref-018f]
 
 ![兩條假設下降曲線與歷時對加速度的影響](../../latex/figures/kinematics.png)
 
@@ -300,9 +308,11 @@ $$\frac{d^2 x^\mu}{d\tau^2} + \Gamma^\mu_{\alpha\beta} \frac{dx^\alpha}{d\tau} \
 
 只有當模型預測的訊號在當時的觀測條件下應超過儀器偵測門檻，未檢出訊號才可用來限制該模型（附錄 E）。
 
+**預期的訊號強度。** Loeb 與 Kirkpatrick（2023，未發表草稿）估算已知物質在一般空氣中應有的訊號。正面截面積 10 m² 的物體，以 10 km/s 穿過密度 0.3 kg/m³ 的空氣，約耗散 1.5 TW。他們依流星資料推估其中一成化為可見光，則物體亮度約為 150 GW。如此推得的亮度與假設距離的五次方成正比，因此沒看到火球，可能表示距離與速度遭高估。該草稿未分析任何具名案例，也未處理曲速度規。 [ref-028a]
+
 **重返大氣層時的通訊。** [NASA](https://www.nasa.gov/history/5-years-ago-orion-flies-its-first-mission/) 將獵戶座太空船首次重返大氣層時的通訊中斷歸因於高溫使氣體游離。[ref-029] 這項紀錄無法預測音爆強度或其他訊號是否可見。
 
-**曲速度規中的物質耦合。** 在座標構造中局部靜止，並不代表載具不會與周圍物質交互作用。阿乎庫比耶度規本身不提供實體邊界，也未證明空氣會被排除於泡泡之外；必須針對所選度規與量子／古典狀態，另行求解粒子軌跡與交互作用。 [ref-030]
+**曲速度規中的物質耦合。** 在座標構造中局部靜止，並不代表載具不會與周圍物質交互作用。阿乎庫比耶度規本身不提供實體邊界，也未證明空氣會被排除於泡泡之外。Pfenning 與 Ford（1997）就阿乎庫比耶的平滑輪廓，追蹤一名泡外觀測者：泡壁掃過時將其帶向前方，離開後又使其靜止於後方。本文據此推論，此度規無法阻擋物質進入。必須針對所選度規與量子／古典狀態，另行求解粒子軌跡與交互作用。 [ref-030]
 
 - 已發表之測試粒子計算顯示，外部物質可進入曲速幾何之部分區域或在其附近累積
 - 粒子能量與方向可因幾何而偏移
@@ -366,6 +376,17 @@ $$\theta = \frac{4GM}{c^2 b}$$
 
 **4. 感知與記憶。** 目擊者可能誤判距離或時間長短。應將陳述與當時的紀錄比對，並檢查表面上彼此獨立的報告是否引用同一來源。
 
+**與既有研究的比較。** 下表只涵蓋定向搜尋所得的研究。本文不主張首次結合這些問題。 [ref-045f]
+
+| 研究 | 做了什麼 | 尚未解決 | 在本文的用途 |
+|---|---|---|---|
+| Knuth 等人 2019 [PR] | 依目擊者、雷達操作員與影片資訊估算加速度 | 沒有尼米茲號的詳細雷達航跡；未逐案檢驗一般解釋 | 尼米茲號情境（第 2.2 節） |
+| Loeb 與 Kirkpatrick 2023 [草稿] | 推算已知物質在空氣中的光、游離與雷達訊號 | 沒有具名案例；未處理曲速度規 | 預期訊號（第 2.4 節） |
+| Peings 與 von Rennenkampff 2023 [會議論文] | 依假設距離重建 Gimbal 飛行路徑 | 距離本身 | 對距離的依賴（第 2.2 節） |
+| Knuth 等人 2025 [PR] | 回顧 UAP 研究的歷史、證據與儀器 | 該文自承仍待排除觀測誤差 | 相反的判斷（第 2.2 節） |
+| Haqq-Misra 與 Kopparapu 2026 [PR，已接受] | 說明影片須具備哪些資料才能求得速度；檢視 112 部影片 | 物體的身分 | 核對方法（第 2.2 節） |
+| 本文 | 以同一套證據分級檢驗運動、能量來源、材料與訊號 | 通報的運動是否發生；沒有新增觀測 | — |
+
 **為何檢驗曲速度規？** 指定時空幾何後，就能計算所需的應力能量。若考慮量子場的貢獻，還須指明如何得到重整化的應力張量。為了檢驗運輸模型，本文也要求模型預測潮汐負荷、物質交互作用、輻射與觀測影像。比較公開案例後，我們找不到優先採用此機制的理由。 [ref-045d]
 
 ---
@@ -407,7 +428,7 @@ $$ds^2 = -c^2 dt^2 + (dx - v_s(t) f(r_s) dt)^2 + dy^2 + dz^2$$
 - **Fell 與 Heisenberg（2021）** 報告歐拉觀測者的能量密度非負，估計其圖 2 構造的總能量為 $9.25\times10^{43}$ J。他們在修訂稿第 3.2 節也檢查了主應力，並明確指出若干局部區域違反弱能量條件。 [ref-054] 此結果與更一般的能量條件質疑相符。 [ref-052]
 - **Fuchs 等人（2024）** 建立 ADM 質量為正的殼層模型，內外半徑為 10 與 20 m，質量參數為 2.365 倍木星質量，內部位移參數為 $\beta_{\mathrm{warp}}=0.02$。非單位 lapse 與彎曲空間切片使此模型不屬於上述 Natário 類。他們在抽樣方向與速度的數值檢驗中，沒有發現違反零、弱、強或主導能量條件的情形。有限取樣不足以證明所有觀測者都滿足這些不等式。加速問題仍未解決。 [ref-055a]
 
-**證明的適用範圍。** 本文檢視的超光速構造尚未展示可滿足能量條件的物質來源。亞光速殼層如何加速，仍須說明動量交換及動態來源。[ref-055] Barzegar、Buchert 與 Vigneron（2026 年預印本）質疑從座標位移向量直接推斷運輸速度的做法。可先指定外部時鐘、發射與接收世界線，以及參考路徑，再比較固有到達時間。[ref-055b]
+**證明的適用範圍。** 本文檢視的超光速構造尚未展示可滿足能量條件的物質來源。亞光速殼層如何加速，仍須說明動量交換及動態來源。[ref-055] Barzegar、Buchert 與 Vigneron（2026 年預印本）質疑從座標位移向量直接推斷運輸速度的做法。可先指定外部時鐘、發射與接收世界線，以及參考路徑，再比較接收端時鐘記錄的到達時間。該預印本也質疑物質來源，主張 Fuchs 構造的第一步，即等密度殼層，並不滿足愛因斯坦方程：依銜接條件，內緣壓力必須為負，與原構造假設的正壓力矛盾。此預印本未經同儕審查。本文只陳述爭議，不作裁決。 [ref-055b]
 
 ### 3.3 曲速泡泡力學 —「泡泡製造者」
 
@@ -543,7 +564,7 @@ Winterberg（DIRD #11）在特定點火模型中估計 D–D 溫度約為 D–T 
 
 $$p + {}^{11}_5\text{B} \rightarrow 3 \, {}^4_2\text{He} + 8.7 \text{ MeV}$$
 
-DIRD #30 的比較範例採用 p-¹¹B 離子能量 300 keV、D–T 50 keV，比值隨模型而變。僅憑主要反應式無法確定次級反應產生的中子數量或直接能量轉換的效率。
+DIRD #30 的比較範例採用 p-¹¹B 離子能量 300 keV、D–T 50 keV。 [ref-077] 比值隨模型而變。僅憑主要反應式無法確定次級反應產生的中子數量或直接能量轉換的效率。
 
 ### 4.4 重水（D₂O）作為燃料儲庫
 
@@ -771,7 +792,7 @@ Bobrick 與 Martire 以半徑 10 m、質量等於地球的殼層示範微小的�
 
 1. **能否實現並控制物理上容許之目標應力－能量？** 卡西米爾實驗驗證了特定幾何中依賴邊界之真空應力，但並未提供可配置之巨觀來源。
 
-2. **曲速型運輸能否由正能量提供來源？** Fuchs 等人報告了殼層模型的能量條件數值檢驗，並算得不同方向的光程時間差約 7.6 ns。 [ref-055a] 將位移向量解讀為實際運輸仍有爭議。 [ref-055b] 獨立檢驗應交代觀測者族、漸近邊界條件、時鐘讀數與加速歷程。
+2. **曲速型運輸能否由正能量提供來源？** Fuchs 等人報告了殼層模型的能量條件數值檢驗，並算得不同方向的光程時間差約 7.6 ns。 [ref-055a] 2026 年的一篇預印本質疑兩件事：將位移向量解讀為實際運輸，以及殼層構造的第一步。 [ref-055b] 獨立檢驗應交代觀測者族、漸近邊界條件、時鐘讀數與加速歷程。
 
 3. **UAP 之實際電磁頻譜為何？** 高品質、已校準之 UAP 遭遇多光譜感測器資料幾乎不存在。缺乏此類資料，所有推進假說皆仍無法判定。
 
@@ -779,7 +800,7 @@ Bobrick 與 Martire 以半徑 10 m、質量等於地球的殼層示範微小的�
 
 ### 8.2 建議觀測優先事項
 
-1. **部署經校準、同步之多感測器系統**，具備完整之時間、幾何、環境資料、原始量測值、不確定度預算及保管鏈。在可行之處加入太赫茲覆蓋，作為眾多波段之一；並無任何特權曲速頻率被預測。
+1. **部署經校準、同步之多感測器系統**，具備完整之時間、幾何、環境資料、原始量測值、不確定度預算及保管鏈。在可行之處加入太赫茲覆蓋，作為眾多波段之一；並無任何特權曲速頻率被預測。 Watters 等人（2023）列出這類觀測站的儀器需求。Szydagis 等人（2025）報告為期一週的多儀器野外觀測，自述目前結果為「無發現」，仍有一項疑點未能解釋，並提議以 3σ 作為疑點值得進一步研究的門檻，達 5σ 才判定為異常。 [ref-117a]
 
 2. 跨完整電磁頻譜（無線電至伽瑪射線）**校準多光譜成像**，以進行高時間解析度觀測。
 
@@ -808,7 +829,7 @@ Bobrick 與 Martire 以半徑 10 m、質量等於地球的殼層示範微小的�
 
 若要確立 UAP 超出當前技術能力，還需要：
 
-5. 由多套獨立、經校準之感測器系統**確認加速度超過 1,000 g**
+5. 由多套獨立、經校準之感測器系統**確認加速度超過 1,000 g**（此門檻由作者選定，並非推導所得的界限）
 6. 由水面上與水面下感測器同步觀測**確認跨介質轉換**
 7. **回收材料**，具安全之保管鏈，且其可重現之特性與地球製程不相容（ORNL 以高度信心評估受測之「Art's Parts」樣本為地球製造，但其原始用途仍未釐清）
 
@@ -1426,7 +1447,7 @@ $$
 9. [PR] Maldacena, J. & Susskind, L. "Cool horizons for entangled black holes." *Fortschritte der Physik* 61, 781–811 (2013). DOI: 10.1002/prop.201300020. arXiv: 1306.0533
 10. [PR] Dyson, F.W., Eddington, A.S. & Davidson, C. "A determination of the deflection of light by the Sun's gravitational field." *Philosophical Transactions of the Royal Society A* 220, 291–333 (1920). DOI: 10.1098/rsta.1920.0009
 11. [PR] Gilmore, G. & Tausch-Pebody, G. "The 1919 eclipse results that verified general relativity and their later detractors: a story re-told." *Notes and Records: The Royal Society Journal of the History of Science* 76, 155–180 (2022). DOI: 10.1098/rsnr.2020.0040
-12. [PR] Abbott, B.P. et al. (LIGO Scientific Collaboration). "Observation of Gravitational Waves from a Binary Black Hole Merger." *Physical Review Letters* 116, 061102 (2016).
+12. [PR] Abbott, B.P. et al. (LIGO Scientific Collaboration). "Observation of Gravitational Waves from a Binary Black Hole Merger." *Physical Review Letters* 116, 061102 (2016). 延伸閱讀，正文未引用。
 13. [PR] Touboul, P. et al. "MICROSCOPE Mission: Final Results of the Test of the Equivalence Principle." *Physical Review Letters* 129, 121102 (2022).
 14. [PR] Casimir, H.B.G. "On the attraction between two perfectly conducting plates." *Proceedings of the Royal Netherlands Academy of Arts and Sciences* 51, 793–795 (1948).
 15. [PR] Lamoreaux, S.K. "Demonstration of the Casimir Force in the 0.6 to 6 micrometer Range." *Physical Review Letters* 78, 5–8 (1997).
@@ -1475,7 +1496,7 @@ $$
 49. [BOOK] Wald, R.M. *General Relativity.* University of Chicago Press, 1984.
 50. [BOOK] Birrell, N.D. & Davies, P.C.W. *Quantum Fields in Curved Space.* Cambridge University Press, 1982.
 51. [BOOK] Visser, M. *Lorentzian Wormholes: From Einstein to Hawking.* AIP Press, 1995.
-52. [BOOK] Kaku, M. *Physics of the Impossible.* Doubleday, 2008.
+52. [BOOK] Kaku, M. *Physics of the Impossible.* Doubleday, 2008. 延伸閱讀，正文未引用。
 
 ## 預印本 [PRE]
 
@@ -1500,12 +1521,18 @@ $$
 68. [PR] Olum, K.D. "Superluminal travel requires negative energies." *Physical Review Letters* 81, 3567–3570 (1998). DOI: 10.1103/PhysRevLett.81.3567
 69. [PR] Schurig, D. et al. "Metamaterial electromagnetic cloak at microwave frequencies." *Science* 314, 977–980 (2006). DOI: 10.1126/science.1133628
 70. [PR] Monticone, F. & Alù, A. "Invisibility exposed: physical bounds on passive cloaking." *Optica* 3, 718 (2016). DOI: 10.1364/OPTICA.3.000718
-71. [BOOK] Fowler, R.E. *The Watchers II.* Wild Flower Press, 1995.
+71. [BOOK] Fowler, R.E. *The Watchers II.* Wild Flower Press, 1995. 僅作敘事背景。
 72. [PR] Deguchi, S. et al. "Microbial growth at hyperaccelerations up to 403,627 × g." *PNAS* 108, 7997–8002 (2011). [DOI](https://doi.org/10.1073/pnas.1018027108)
 73. [GOV] All-domain Anomaly Resolution Office. [Go Fast](https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf). Case Resolution, February 6, 2025, p. 1.
 74. [PRE] Barzegar, H., Buchert, T. & Vigneron, Q. "General formalism, classification, and demystification of the current warp-drive spacetimes." [arXiv:2602.16495v1](https://arxiv.org/abs/2602.16495v1) (2026), pp. 21, 27.
 75. [PR] Huang, L.-H. & Lee, D.A. "Equality in the Spacetime Positive Mass Theorem." *Communications in Mathematical Physics* 376, 2379–2407 (2020). [DOI](https://doi.org/10.1007/s00220-019-03619-w) · [Definition 2.8](https://arxiv.org/pdf/1706.03732#page=5)
 76. [PRE] Powell, R. et al. "The Reported Shape, Size, Kinematics, Electromagnetic Effects, and Presence of Sound of Unidentified Aerial Phenomena from Select Reports, 1947-2016." Scientific Coalition for UAP Studies (2023). [DOI](https://doi.org/10.5281/zenodo.10287332)
+77. [PRE] Loeb, A. & Kirkpatrick, S.M. "Physical Constraints on Unidentified Aerial Phenomena." [Draft](https://lweb.cfa.harvard.edu/~loeb/LK1.pdf), March 7, 2023, pp. 4–5.
+78. [PR] Haqq-Misra, J. & Kopparapu, R. "Limits on Kinematic Inference from Redacted Military Airborne Sensor Videos." *Journal of Aerospace Information Systems*, accepted Technical Note (2026). Read as [arXiv:2608.12445v3](https://arxiv.org/abs/2608.12445v3).
+79. [PRE] Peings, Y. & von Rennenkampff, M. "Reconstruction of potential flight paths for the January 2015 “Gimbal” UAP." AIAA AVIATION 2023 Forum, conference paper. DOI: 10.2514/6.2023-4101. Read as [arXiv:2306.08773v2](https://arxiv.org/abs/2306.08773v2).
+80. [PR] Knuth, K.H. et al. "The new science of Unidentified Aerospace-Undersea Phenomena (UAP)." *Progress in Aerospace Sciences* 156, 101097 (2025). DOI: 10.1016/j.paerosci.2025.101097
+81. [PR] Watters, W.A. et al. "The Scientific Investigation of Unidentified Aerial Phenomena (UAP) Using Multimodal Ground-Based Observatories." *Journal of Astronomical Instrumentation* 12, 2340006 (2023). DOI: 10.1142/S2251171723400068
+82. [PR] Szydagis, M. et al. "Initial results from the first field expedition of UAPx to study unidentified anomalous phenomena." *Progress in Aerospace Sciences* 156, 101099 (2025). DOI: 10.1016/j.paerosci.2025.101099
 
 ---
 
@@ -1513,7 +1540,7 @@ $$
 
 本文件是由人類作者與多個 AI 系統進行結構化協作所產出：GPT（GPT-5、GPT-6.3 Astra）與 Claude（Opus、Fable）模型，透過 Codex、Claude Code 與 OpenClaw。這些系統協助文獻綜整、結構編排、翻譯、repo 優化、驗證流程、metadata 一致性檢查，以及 AI 揭露與報告修訂。AI 之貢獻包括：
 
-- **文獻綜整**：組織並交叉比對 76 筆參考書目來源，涵蓋同儕審查論文、政府文件、DIRD 及學術專書。
+- **文獻綜整**：組織並交叉比對 82 筆參考書目來源，涵蓋同儕審查論文、政府文件、DIRD 及學術專書。
 - **公式排版**：以 Markdown（GitHub 相容格式）及 LaTeX（REVTeX 4-2）格式化數學表達式。
 - **結構組織**：建立九章節架構、雙語對照（EN ↔ ZH-TW）及附錄結構。
 - **資料基礎設施**：產生 JSON Schema 驗證、各節統計資料檔、時間軸 CSV 及來源登錄。
@@ -1526,7 +1553,7 @@ $$
 
 40 筆現役紀錄中，兩筆來自同一個尼米茲號情境。另保留 5 筆已撤回紀錄的編號與撤回理由。舊版 42/45 統計來源核對標記。新版分別記錄來源支持程度、證據類型及計算重現狀態，這些計數無法用來估算 UAP 通報的實證確認率。詳見[資料驗證報告](verification-report.md)。
 
-- 全部 76 筆參考書目之來源出處及可靠性層級
+- 全部 82 筆參考書目之來源出處及可靠性層級
 - 數值資料與同儕審查出版物之交叉比對
 - 全部 34 個追蹤 URL 之驗證狀態
 - 作者自訂的驗證標記，以及 ICD 203 對信心程度與機率的區分

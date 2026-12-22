@@ -19,6 +19,8 @@
 7. [src-054] Elizondo, L. *Imminent: Inside the Pentagon's Hunt for UFOs.* William Morrow / HarperCollins, 2024.
    - ISBN: 978-0-06-323556-4
 
+Also cited in this section: [src-035] ICD 203, [src-036] DIRD #13, [src-037] DIRD #15, [src-038] DIRD #18, DIA-08-1004-004, [src-039] DIRD #11, [src-041] DIRD #07, [src-044] DIRD #19. Full entries are in the master bibliography.
+
 ## Data Points Referenced
 
 | Statistic | Metric | Source |

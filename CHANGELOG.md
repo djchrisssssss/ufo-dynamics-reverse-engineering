@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- Report the other accelerations that Knuth et al. (2019) give for the Nimitz event, their lower-bound reasoning and the origin of the time uncertainty. Call the Nimitz descent operator-reported.
+- State that the Gimbal flight path depends on an assumed range. Add the limits of single-camera video and an estimate of the signals expected from known matter in air.
+- State that Barzegar et al. (2026, preprint) also dispute the first step of the Fuchs shell construction.
+- Explain why this assessment does not adopt a statement in Knuth et al. (2025). Add a table comparing the assessment with earlier work.
+- Cite Pfenning and Ford directly where the text discusses matter crossing a bubble wall and loads on a finite ship. Mark the 1,000 g criterion as the authors' choice.
+- Add src-077 to src-082. The bibliography now has 82 entries. Mark src-012 and src-052 as further reading and src-071 as narrative background.
+- Replace links to unofficial scans of two textbooks with publisher pages. Give PDF and printed page numbers for the NASA report. Align note IDs, section reference lists and one URL across files.
+
 ## [2.1.1] — 2026-12-22
 
 - Version DOI 10.5281/zenodo.25517760. The series DOI 10.5281/zenodo.19138270 covers all versions. The manuscript remains a preprint and has not been peer reviewed.

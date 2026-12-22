@@ -13,6 +13,8 @@ This section synthesizes references from all preceding sections. Key sources:
 7. [src-016] Wilson et al. 2011 — DCE demonstration
 8. [cfs-sparc] Commonwealth Fusion Systems — HTS magnet demonstration
 
+Also cited in this section: [src-005] Santiago et al. 2022. Full entries are in the master bibliography.
+
 ## Key Synthesis Points
 
 | Domain | Theory Status | Materials Status | Gap |

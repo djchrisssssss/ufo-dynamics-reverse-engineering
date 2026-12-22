@@ -9,7 +9,7 @@
 
 ## 1. Overview
 
-[Appendix F](source-audit.md) reviews 76 numbered sources against draft 9ba7c35, including one added on 2026-12-22. [Appendix G](auxiliary-audit.md) reviews 49 auxiliary IDs against draft 7ad8f1c. [Appendix H](quantitative-audit.md) checks the quantitative records from draft bf93f40. The following counts refer to 45 statistical records after revision. One record can rely on several sources.
+[Appendix F](source-audit.md) reviews 82 numbered sources. It covers the draft at 9ba7c35 and seven sources added on 2026-12-22. [Appendix G](auxiliary-audit.md) reviews 49 auxiliary IDs against draft 7ad8f1c. [Appendix H](quantitative-audit.md) checks the quantitative records from draft bf93f40. The following counts refer to 45 statistical records after revision. One record can rely on several sources.
 
 This report documents data provenance, source quality, reproducibility checks, and known limitations for quantitative claims in the UAP Physics Assessment. A source being located does not by itself validate the physical claim made from it.
 
@@ -17,7 +17,7 @@ This report documents data provenance, source quality, reproducibility checks, a
 
 | Metric | Value |
 |--------|-------|
-| Total bibliography sources | 76 |
+| Total bibliography sources | 82 |
 | Statistical records | 45 |
 | Active / withdrawn | 40 / 5 |
 | Active records with a source check on file | 40/40 |
@@ -34,11 +34,11 @@ This report documents data provenance, source quality, reproducibility checks, a
 
 | Source Type | Count | Percentage | Appropriate Evidentiary Use |
 |-------------|-------|-----------|-----------------------------|
-| Peer-reviewed articles | 44 | 57.9% | Strongest category for claims within the paper's tested scope |
-| Government documents | 10 | 13.2% | Primary for institutional facts and official findings; not automatic validation of physics claims |
-| Defense Intelligence Reference Documents | 12 | 15.8% | Commissioned technical analyses; not treated as peer review |
-| Books / Monographs | 7 | 9.2% | Secondary or academic synthesis, assessed title by title |
-| Preprints | 3 | 3.9% | Not peer-reviewed; used only with an explicit caveat |
+| Peer-reviewed articles | 48 | 58.5% | Strongest category for claims within the paper's tested scope |
+| Government documents | 10 | 12.2% | Primary for institutional facts and official findings; not automatic validation of physics claims |
+| Defense Intelligence Reference Documents | 12 | 14.6% | Commissioned technical analyses; not treated as peer review |
+| Books / Monographs | 7 | 8.5% | Secondary or academic synthesis, assessed title by title |
+| Preprints | 5 | 6.1% | Not peer-reviewed; used only with an explicit caveat |
 
 ---
 

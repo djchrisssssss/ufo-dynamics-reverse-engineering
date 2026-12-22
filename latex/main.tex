@@ -71,14 +71,14 @@ to test, without any presumption of a common cause.}
 \parbox[t]{0.18\textwidth}{\raggedright\strut Alternative to test\strut} &
 \parbox[t]{0.29\textwidth}{\raggedright\strut Evidence that could change the assessment\strut} \\
 \midrule
-\parbox[t]{0.19\textwidth}{\raggedright\strut USS Nimitz (2004)\newline reported tracks, visual accounts and a later infrared clip\strut} &
+\parbox[t]{0.19\textwidth}{\raggedright\strut USS Nimitz (2004)\newline operator-reported descent, visual accounts and a later infrared clip\strut} &
 \parbox[t]{0.25\textwidth}{\raggedright\strut A rapid descent requires both reported endpoints to belong to one continuous track~\cite{Knuth2019}.\strut} &
 \parbox[t]{0.18\textwidth}{\raggedright\strut Timing or track association error\strut} &
 \parbox[t]{0.29\textwidth}{\raggedright\strut Time-stamped track samples with uncertainties and an independent view of the same descent\strut} \\[3pt]
 \parbox[t]{0.19\textwidth}{\raggedright\strut Gimbal (2015)\newline short infrared clip\strut} &
-\parbox[t]{0.25\textwidth}{\raggedright\strut Inferring physical rotation requires a calibrated relation between image orientation and object attitude.\strut} &
-\parbox[t]{0.18\textwidth}{\raggedright\strut Apparent rotation from the imaging system\strut} &
-\parbox[t]{0.29\textwidth}{\raggedright\strut Synchronized camera orientation, optical calibration and another viewing angle\strut} \\[3pt]
+\parbox[t]{0.25\textwidth}{\raggedright\strut Inferring physical rotation requires a calibrated relation between image orientation and object attitude. The flight path also depends on an assumed range~\cite{Peings2023}.\strut} &
+\parbox[t]{0.18\textwidth}{\raggedright\strut Apparent rotation from the imaging system; a distant jet\strut} &
+\parbox[t]{0.29\textwidth}{\raggedright\strut Synchronized camera orientation, optical calibration, an independent range and another viewing angle\strut} \\[3pt]
 \parbox[t]{0.19\textwidth}{\raggedright\strut GoFast (2015)\newline infrared clip with range and viewing geometry\strut} &
 \parbox[t]{0.25\textwidth}{\raggedright\strut Reconstructing speed depends on observer motion and wind~\cite{NASA_UAP2023,AAROGoFast2025}.\strut} &
 \parbox[t]{0.18\textwidth}{\raggedright\strut Parallax and wind drift\strut} &
@@ -179,8 +179,10 @@ confidence levels and markers. Bracketed tags refer to the notes below.
 \begin{description}
   \item[KJ-1] General relativity relates geometry to a locally conserved
 stress-energy tensor. A chosen geometry still needs a physical
-source~\cite{MTW1973,Wald1984}. NASA's study (pp. 15, 31) documents
-calibration and metadata gaps~\cite{NASA_UAP2023}. The assessment of the
+source~\cite{MTW1973,Wald1984}. NASA's study (PDF pp.~15 and 31, printed pp.~13 and 29) documents
+calibration and metadata gaps~\cite{NASA_UAP2023}. Video from a single camera cannot fix a
+speed without range and platform data~\cite{HaqqMisraKopparapu2026}. If known matter did move through ordinary air at about 10 km/s it should shine brightly, so a missing signal first calls the
+distance and speed estimates into question~\cite{LoebKirkpatrick2023} (Sec.~\ref{sec:hypersonic}). The assessment of the
 reported maneuvers is our synthesis. These sources do not establish that every
 maneuver is physically realizable. [\textsc{Assessed}]
   \item[KJ-2] Alcubierre, ``The warp drive: hyper-fast travel within general
@@ -195,7 +197,9 @@ maneuver is physically realizable. [\textsc{Assessed}]
     condition. [\textsc{Theoretical}---mathematical proofs within GR under stated
     assumptions]
   \item[KJ-4] MICROSCOPE tested the weak equivalence principle at the $10^{-15}$ level~\cite{Touboul2022}, but zero proper acceleration applies to a
-    specified geodesic worldline. Finite-body tidal loading must be calculated
+    specified geodesic worldline. Alcubierre shows it for the path at the centre of
+    his bubble~\cite{Alcubierre1994}. Pfenning and Ford note that a ship of finite size would feel
+    internal stresses~\cite{PfenningFord1997}. Finite-body tidal loading must be calculated
     from geodesic deviation~\cite{MTW1973,Wald1984}. [\textsc{Verified} principle; model-dependent
     application]
   \item[KJ-5] The D--T value of ${\sim}3.37\times10^{14}$~J/kg follows from
@@ -470,6 +474,14 @@ Monte Carlo model gave a modal acceleration of
 $5{,}370\,(+1{,}430/{-}820)\,g$. The $-820\,g$ term describes
 uncertainty below the mode. It supplies no measured lower bound.
 
+The same paper reports about $150\,(+140/{-}80)\,g$ for the departure
+described by Commander Fravor and $75.9\pm0.2\,g$ for a fit to about 0.53~s
+of infrared video, which assumes a 40~ft object~\cite{Knuth2019}. These figures
+come from different moments and assumptions, so they do not confirm one another.
+The authors call their estimates lower bounds because an uneven acceleration
+would have to peak higher. That reasoning holds only if the reported distance and time are correct and, for the video, if the assumed length is not too large. The authors chose the $\pm0.08$~s themselves, as 10\% of the
+reported duration.
+
 Assume the object starts and ends at rest, with equal periods of constant
 acceleration and braking. The two halves of the trip each cover $d/2$.
 The first leg gives $d/2=a(t/2)^2/2$, so the magnitude is $a=4d/t^2$
@@ -485,6 +497,30 @@ density to acceleration and integrating numerically over distance gave a
 mode of about $5{,}380\,g$. This checks the scale of the published mode
 without replaying the original random draws. Neither calculation verifies
 the reported motion~\cite{Knuth2019}.
+
+\textbf{Gimbal and the assumed range.} No measured range is public. Peings and
+von Rennenkampff (2023, conference paper) reconstructed possible flight paths
+from the video. At the range recalled by the aircrew, within 10 nautical miles,
+the reconstructed path slows and then reverses direction. The paper also discusses a
+conventional jet seen nearly tail-on at about 30 nautical miles, with the
+rotation produced by the targeting pod. The authors favour the nearer solution
+and state that it depends on a range they could not check. An independent range
+would help decide between them~\cite{Peings2023}.
+
+\textbf{Speed from a single camera.} Haqq-Misra and Kopparapu (2026, accepted
+manuscript) list four quantities needed to turn motion across the image into
+velocity: the camera's angular scale, the range, the aspect angle or range rate,
+and the aircraft's velocity. None of the 112 military videos they reviewed
+supplies all four. We use the paper only as a check on method. It analyzes none
+of our three cases, and our case survey closed in March
+2026~\cite{HaqqMisraKopparapu2026}.
+
+\textbf{A different reading.} Knuth et al.\ (2025), a peer-reviewed review,
+state that hard data already show speeds above Mach 40--60 and accelerations of
+hundreds to thousands of $g$. They also call for more data to rule out
+observational error. We do not adopt the first statement. One of the sources
+they cite for it is the 2019 estimate above, whose detailed radar track is not
+public. We did not evaluate the others~\cite{KnuthReview2025}.
 
 \begin{table}[tb]
 \caption{Sensitivity of inferred acceleration magnitude to assumed descent
@@ -597,6 +633,16 @@ A missing signal constrains a model only if its predicted signal would have
 exceeded the instrument's threshold under the actual observing conditions
 (Appendix~E).
 
+\textbf{Expected signal strength.} Loeb and Kirkpatrick (2023, unpublished
+draft) estimate the signals for known matter in ordinary air. An object with a
+frontal area of 10~m$^2$, moving at 10~km/s through air of density
+0.3~kg/m$^3$, would dissipate about 1.5~TW. If a tenth of that emerges as visible
+light, a share they infer from meteors, the object would shine at about 150~GW.
+The brightness inferred this way grows as the fifth power of the assumed
+distance. A missing fireball can therefore mean that distance and speed were
+overestimated. The draft analyzes no named case and no warp
+metric~\cite{LoebKirkpatrick2023}.
+
 \textbf{Communications during reentry.}
 \href{https://www.nasa.gov/history/5-years-ago-orion-flies-its-first-mission/}{NASA}
 attributes a communications blackout during Orion's first reentry to ionized
@@ -606,8 +652,11 @@ sonic boom or the visibility of other signals.
 \textbf{Matter coupling in a warp metric.} Being locally at rest in a coordinate
 construction does not make a vehicle impermeable to surrounding matter. The
 Alcubierre metric alone supplies no material boundary and does not establish that
-air is excluded from the bubble. Particle trajectories and interactions must be
-solved for the chosen metric and quantum/classical state~\cite{Alcubierre1994}:
+air is excluded from the bubble. For Alcubierre's smooth profile,
+Pfenning and Ford (1997) trace an outside observer whom
+the bubble wall sweeps up, carries forward and leaves at rest behind
+it~\cite{PfenningFord1997}. We infer that the metric does not keep matter out. Particle
+trajectories and interactions must be solved for the chosen metric and quantum/classical state~\cite{Alcubierre1994}:
 \begin{itemize}
   \item published test-particle calculations allow external matter to enter or
         accumulate near parts of a warp geometry;
@@ -719,7 +768,7 @@ nor a seamless transition between media.
 \textbf{Matter coupling across media.} A warp coordinate construction does not
 decouple a vehicle from air or water and supplies no impermeable interface.
 Whether matter enters, accumulates, shocks, or transfers momentum depends on a
-specified metric, vehicle boundary, and interaction model~\cite{Alcubierre1994}.
+specified metric, vehicle boundary, and interaction model~\cite{Alcubierre1994,PfenningFord1997}.
 Consequently, it does not by itself predict zero deceleration at the air--water
 boundary, the absence of cavitation or wake, or the absence of hydrodynamic noise
 or heating.
@@ -766,6 +815,53 @@ independent of flight performance.
 \textbf{4. Perception and memory.} A witness may misjudge distance or
 duration. Compare the account with contemporaneous records, checking whether
 nominally independent reports draw on the same source.
+
+\textbf{Comparison with earlier work.} Table~\ref{tab:earlier-work} covers studies
+found in a targeted search. We make no claim to be the first to combine these
+questions.
+
+\begin{table*}[tb]
+\caption{This assessment and earlier work on the same questions.}
+\label{tab:earlier-work}
+\begin{tabular}{@{}llll@{}}
+\toprule
+\parbox[t]{0.23\textwidth}{\raggedright\strut Study\strut} &
+\parbox[t]{0.29\textwidth}{\raggedright\strut What it does\strut} &
+\parbox[t]{0.22\textwidth}{\raggedright\strut What it leaves open\strut} &
+\parbox[t]{0.18\textwidth}{\raggedright\strut Role here\strut} \\
+\midrule
+\parbox[t]{0.23\textwidth}{\raggedright\strut Knuth et al. 2019 {[}PR{]}~\cite{Knuth2019}\strut} &
+\parbox[t]{0.29\textwidth}{\raggedright\strut Estimates accelerations from witness, radar-operator and video information\strut} &
+\parbox[t]{0.22\textwidth}{\raggedright\strut No detailed radar track for Nimitz; everyday explanations not tested case by case\strut} &
+\parbox[t]{0.18\textwidth}{\raggedright\strut Nimitz scenario (Sec.~\ref{sec:data-quality})\strut} \\
+\addlinespace
+\parbox[t]{0.23\textwidth}{\raggedright\strut Loeb \& Kirkpatrick 2023 {[}draft{]}~\cite{LoebKirkpatrick2023}\strut} &
+\parbox[t]{0.29\textwidth}{\raggedright\strut Predicts light, ionization and radar signals for known matter in air\strut} &
+\parbox[t]{0.22\textwidth}{\raggedright\strut No named case; no warp metric\strut} &
+\parbox[t]{0.18\textwidth}{\raggedright\strut Expected signals (Sec.~\ref{sec:hypersonic})\strut} \\
+\addlinespace
+\parbox[t]{0.23\textwidth}{\raggedright\strut Peings \& von Rennenkampff 2023 {[}conference{]}~\cite{Peings2023}\strut} &
+\parbox[t]{0.29\textwidth}{\raggedright\strut Reconstructs Gimbal flight paths for assumed ranges\strut} &
+\parbox[t]{0.22\textwidth}{\raggedright\strut The range itself\strut} &
+\parbox[t]{0.18\textwidth}{\raggedright\strut Dependence on range (Sec.~\ref{sec:data-quality})\strut} \\
+\addlinespace
+\parbox[t]{0.23\textwidth}{\raggedright\strut Knuth et al. 2025 {[}PR{]}~\cite{KnuthReview2025}\strut} &
+\parbox[t]{0.29\textwidth}{\raggedright\strut Reviews the history, evidence and instruments of UAP study\strut} &
+\parbox[t]{0.22\textwidth}{\raggedright\strut Observational error, by its own account\strut} &
+\parbox[t]{0.18\textwidth}{\raggedright\strut Contrasting judgment (Sec.~\ref{sec:data-quality})\strut} \\
+\addlinespace
+\parbox[t]{0.23\textwidth}{\raggedright\strut Haqq-Misra \& Kopparapu 2026 {[}PR, accepted{]}~\cite{HaqqMisraKopparapu2026}\strut} &
+\parbox[t]{0.29\textwidth}{\raggedright\strut States what a video must contain to yield a velocity; reviews 112 videos\strut} &
+\parbox[t]{0.22\textwidth}{\raggedright\strut What the objects are\strut} &
+\parbox[t]{0.18\textwidth}{\raggedright\strut Check on method (Sec.~\ref{sec:data-quality})\strut} \\
+\addlinespace
+\parbox[t]{0.23\textwidth}{\raggedright\strut This assessment\strut} &
+\parbox[t]{0.29\textwidth}{\raggedright\strut Tests motion, energy sources, materials and signals under one evidence grading\strut} &
+\parbox[t]{0.22\textwidth}{\raggedright\strut Whether the reported motion occurred; no new observations\strut} &
+\parbox[t]{0.18\textwidth}{\raggedright\strut ---\strut} \\
+\bottomrule
+\end{tabular}
+\end{table*}
 
 \textbf{Why examine a warp metric?} A specified geometry lets us calculate its
 required stress-energy~\cite{Alcubierre1994}. Quantum contributions require a
@@ -890,7 +986,12 @@ dynamical source~\cite{Lentz2021,SantiagoVisser2022,BobrickMartire2021,FellHeise
 Barzegar, Buchert and Vigneron (2026, preprint) challenge the inference of
 transport speed from the coordinate shift~\cite{Barzegar2026}. A useful
 comparison specifies external clocks, emitter and receiver worldlines, a
-reference path and the arrival times read on the receiver's clock.
+reference path and the arrival times read on the receiver's clock. The preprint
+also disputes the source. It argues that the first step of the Fuchs
+construction, a shell of constant density, does not solve Einstein's equations:
+the matching conditions would force negative pressure at the inner edge,
+contradicting the positive pressure assumed~\cite{Barzegar2026}. The preprint has not been peer
+reviewed. We report the dispute without settling it.
 
 \subsection{Warp Bubble Mechanics}\label{sec:warp-bubble}
 
@@ -1270,7 +1371,7 @@ An Alcubierre bubble wall is a metric gradient, not automatically a conducting o
 reflecting electromagnetic boundary. The cited DCE papers study superconducting
 circuits or laser-driven refractive-index perturbations and do not derive
 microwave, terahertz, or X-ray emission from a warp
-metric~\cite{Alcubierre1994,Wilson2011,Schutzhold2011}.
+metric~\cite{Alcubierre1994,Wilson2011,Lahteenmaki2013,Schutzhold2011}.
 
 \textbf{The Unruh effect.} In the Minkowski vacuum, an ideal detector undergoing
 uniform linear acceleration has a thermal response at temperature~\cite{Unruh1976}
@@ -1738,8 +1839,9 @@ The following represent the most significant gaps in our understanding:
   \item \textbf{Can warp-type transport be sourced by positive energy?}
         Fuchs et al.\ report a numerical energy-condition test and a
         direction-dependent light transit-time difference of about \SI{7.6}{ns}
-        for their shell~\cite{Fuchs2024}. Interpreting the shift as transport
-        remains disputed~\cite{Barzegar2026}. Independent checks should specify
+        for their shell~\cite{Fuchs2024}. A 2026 preprint disputes both the
+        reading of the shift as transport and the first step of the shell
+        construction~\cite{Barzegar2026}. Independent checks should specify
         observer families, asymptotic boundary conditions, clock readings and
         acceleration history.
   \item \textbf{What is the actual electromagnetic spectrum of UAP?}
@@ -1759,7 +1861,12 @@ The following represent the most significant gaps in our understanding:
         complete timing, geometry, environmental data, raw measurements,
         uncertainty budgets, and chain of custody. Add THz coverage where
         practical as one band among many; no privileged warp frequency is
-        predicted.
+        predicted. Watters et al.\ (2023) set out instrument requirements for an
+        observatory of this kind~\cite{Watters2023}. Szydagis et al.\ (2025) report a
+        one-week field campaign with several instruments. They label their
+        results null so far, with one ambiguity unexplained, and propose
+        3$\sigma$ for an ambiguity that merits further study and 5$\sigma$ for
+        declaring an anomaly~\cite{Szydagis2025}.
   \item \textbf{Calibrate multi-spectral imaging} across the full EM spectrum
         (radio through gamma) for high-temporal-resolution observation.
   \item \textbf{Define detector sensitivity before deployment.} Gravimeters or
@@ -1815,7 +1922,7 @@ For establishing UAP as beyond-current-technology:
 \begin{enumerate}
   \setcounter{enumi}{4}
   \item Confirmed acceleration exceeding $1{,}000\,g$ by multiple independent,
-        calibrated sensor systems.
+        calibrated sensor systems (we chose this threshold; it is not a derived limit).
   \item Confirmed transmedium transition observed simultaneously by above-surface
         and below-surface sensors.
   \item Material recovery with secure chain of custody and reproducible
@@ -2827,7 +2934,7 @@ GPT-6.3~Astra) and Claude (Opus, Fable) models, through Codex, Claude~Code and
 OpenClaw. They supported literature synthesis, structure, translation,
 repository optimization, validation, metadata consistency
 checks, and disclosure/reporting refinements. AI contributions included literature
-synthesis and cross-referencing of 76 bibliography sources across peer-reviewed
+synthesis and cross-referencing of 82 bibliography sources across peer-reviewed
 articles, government documents, DIRDs, and books, equation typesetting
 in both Markdown and \LaTeX, structural organization of the nine-section
 architecture, bilingual parity maintenance (English and Traditional Chinese),
@@ -2851,7 +2958,7 @@ Series DOI (all versions): \href{https://doi.org/10.5281/zenodo.19138270}{10.528
 \end{acknowledgments}
 
 %% Bibliography entries that the text above does not cite directly. They are
-%% part of the 76-source inventory and must still appear in the compiled
+%% part of the 82-source inventory and must still appear in the compiled
 %% reference list.
 \nocite{AbbottLIGO2016,Kaku2008}
 
