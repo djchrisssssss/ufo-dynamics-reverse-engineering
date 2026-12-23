@@ -75,9 +75,9 @@ Elizondo 回憶錄第 16 章提出，時空泡的數量決定飛行器的形狀�
 
 [![Nine panels: craft outlines inside one to seven bubbles, and a curvature map](latex/figures/multicentre.png)](docs/en/full-text.md#shape-figure)
 
-*Fig. 3 of the paper. Shading shows the bubbles and dashed lines the assumed craft. Blue and orange lines are the outlines a distant observer would see for two lapse values ( $N_0=0.5$ and $N_0=1.5$ ).*
+Fig. 3 of the paper. Shading shows the bubbles and dashed lines the assumed craft. Blue and orange lines are the outlines a distant observer would see for two lapse values ( $N_0=0.5$ and $N_0=1.5$ ).
 
-*論文 Fig. 3。底色為時空泡，虛線為假設的載具。藍線與橘線為遠方觀測者在兩種時距函數值（ $N_0=0.5$ 與 $N_0=1.5$ ）下看到的輪廓。*
+論文 Fig. 3。底色為時空泡，虛線為假設的載具。藍線與橘線為遠方觀測者在兩種時距函數值（ $N_0=0.5$ 與 $N_0=1.5$ ）下看到的輪廓。
 
 - **A–F: one, two, three, four, five and seven bubbles.** They can surround a round, cigar, triangular or V-shaped craft. The craft keeps its general form but changes in apparent size.
 - **C, G, H: three bubbles each time.** They fit a triangle, a disc or a boomerang, so the number of bubbles does not fix the shape. In G, a round craft can look like a rounded triangle.
