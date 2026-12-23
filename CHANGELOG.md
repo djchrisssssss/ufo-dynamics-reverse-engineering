@@ -6,7 +6,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
-- Show the nine-panel shape figure near the top of the README, with a panel key and links to its place in Section 9.8.
+- Explain the relation between bubble number and craft shape in the README after the abstract, with the nine-panel figure from Section 9.8.
 
 ## [2.2.0] — 2026-12-22
 

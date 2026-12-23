@@ -27,32 +27,6 @@
 
 ---
 
-## Where to find the nine shape panels / 九張形狀圖在哪裡
-
-**All nine panels (A–I) are in one figure, in Section 9.8.** Open it in the [English text](docs/en/full-text.md#shape-figure), the [Chinese text](docs/zh-TW/full-text.md#shape-figure), or as an [image file](latex/figures/multicentre.png). In the PDF it is Fig. 3.
-
-**九張圖（A–I）合為一張，位於第 9.8 節。** 可開啟[中文正文](docs/zh-TW/full-text.md#shape-figure)、[英文正文](docs/en/full-text.md#shape-figure)或[圖檔](latex/figures/multicentre.png)。在 PDF 中為 Fig. 3。
-
-[![Nine panels: craft outlines inside one to seven bubbles, and a curvature map](latex/figures/multicentre.png)](docs/en/full-text.md#shape-figure)
-
-| Panel / 圖 | Bubbles / 時空泡數量 | Assumed craft / 假設的載具形狀 |
-|---|---|---|
-| A | 1 | Round / 圓形 |
-| B | 2 | Cigar / 雪茄形 |
-| C | 3 | Triangle / 三角形 |
-| D | 4 | Triangle / 三角形 |
-| E | 5 | Boomerang (V) / 迴力鏢形（V 形） |
-| F | 7 | Boomerang (V) / 迴力鏢形（V 形） |
-| G | 3 | Round / 圓形 |
-| H | 3 | Boomerang (V) / 迴力鏢形（V 形） |
-| I | 3 | Curvature map for the arrangement in C, no craft / C 圖排列的曲率分布，無載具 |
-
-Dashed lines are the assumed craft. Blue and orange lines are the outlines a distant observer would see for two lapse values ( $N_0=0.5$ and $N_0=1.5$ ). The shapes and bubble counts are inputs, not predictions, and no report is fitted. Section 3.3.2 compares them with [reported shapes](docs/en/full-text.md#332-reported-shapes-and-what-the-models-can-represent).
-
-虛線為假設的載具。藍線與橘線為遠方觀測者在兩種時距函數值（ $N_0=0.5$ 與 $N_0=1.5$ ）下看到的輪廓。形狀與時空泡數量都是輸入，不是預測，也未擬合任何通報。與[通報形狀](docs/zh-TW/full-text.md#332-通報形狀與模型的表示範圍)的比較見第 3.3.2 節。
-
----
-
 ## Reading guide / 閱讀指引
 
 **Version v2.2.0 · released 2026-12-22 · preprint, not peer reviewed.** This version: [10.5281/zenodo.25522403](https://doi.org/10.5281/zenodo.25522403). The DOI badge above identifies the series and resolves to the latest version. Earlier versions remain archived: [v2.1.1](https://doi.org/10.5281/zenodo.25517760), [v2.1.0](https://doi.org/10.5281/zenodo.25515218), [v2.0.0](https://doi.org/10.5281/zenodo.25202802) and [v1.1.1](https://doi.org/10.5281/zenodo.19139870).
@@ -61,7 +35,7 @@ Dashed lines are the assumed craft. Blue and orange lines are the outlines a dis
 
 | Question / 問題 | Where to start / 從這裡讀 |
 |---|---|
-| Where are the nine shape panels? / 九張形狀圖在哪裡？ | [English](docs/en/full-text.md#shape-figure) / [繁體中文](docs/zh-TW/full-text.md#shape-figure) · §9.8, Fig. 3 |
+| Does the number of bubbles set the shape? / 時空泡數量決定形狀嗎？ | [English](docs/en/full-text.md#shape-figure) / [繁體中文](docs/zh-TW/full-text.md#shape-figure) · §9.8, Fig. 3 |
 | Auxiliary evidence / 輔助來源審核 | [English](docs/en/auxiliary-audit.md) / [繁體中文](docs/zh-TW/auxiliary-audit.md) · Appendix G |
 | Quantitative checks / 定量資料驗算 | [English](docs/en/quantitative-audit.md) / [繁體中文](docs/zh-TW/quantitative-audit.md) · Appendix H |
 | What did each source establish? / 逐篇引文審核 | [English](docs/en/source-audit.md) / [繁體中文](docs/zh-TW/source-audit.md) · Appendix F |
@@ -90,6 +64,32 @@ A source-critical physics assessment of reported UFO/UAP flight characteristics.
 以來源批判與物理量化為基礎，評估已報告之 UFO/UAP 飛行特徵，以及阿乎庫比耶曲速度規、核融合、量子場效應與超穎材料等候選機制。依本文評估，在本次檢視的 UAP 通報行為中，沒有任何一項為已知之守恆律或不可行定理所直接排除。此為物理上是否容許之陳述，而非對其是否發生或是否可行之陳述：公開 UAP 資料通常缺乏足以建立所稱運動學之校準與中介資料；數學上成立之曲速度規亦不等於物理上可實現。緊湊型動力、材料與熱管理屬工程落差。核心未解問題是如何實現並控制所需之應力—能量分布；此為未解之物理問題而非工程問題，亦非另有一個「能量轉換成曲率」之交互作用。
 
 > This is an independent scientific assessment. No classified information was used. Access limits appear in Appendix F. An unpublished author compilation informs the exploratory model in Sections 9.7–9.10 only.
+
+---
+
+## Do more bubbles mean a different shape? / 時空泡越多，形狀就不同嗎？
+
+Chapter 16 of Elizondo's memoir proposes that the number of spacetime bubbles sets the shape of a craft: one bubble for a disc, two for a cigar, three for a triangle and five for a boomerang. This is a participant's account, not a measurement. The paper builds a model with one to seven bubbles and asks what a distant observer would see.
+
+Elizondo 回憶錄第 16 章提出，時空泡的數量決定飛行器的形狀：一個是碟形，兩個是雪茄形，三個是三角形，五個是迴力鏢形。這是參與者的敘述，不是量測。論文據此建立一至七個時空泡的模型，計算遠方觀測者會看到什麼輪廓。
+
+[![Nine panels: craft outlines inside one to seven bubbles, and a curvature map](latex/figures/multicentre.png)](docs/en/full-text.md#shape-figure)
+
+Fig. 3 of the paper. Shading shows the bubbles and dashed lines the assumed craft. Blue and orange lines are the outlines a distant observer would see for two lapse values ( $N_0=0.5$ and $N_0=1.5$ ).
+
+論文 Fig. 3。底色為時空泡，虛線為假設的載具。藍線與橘線為遠方觀測者在兩種時距函數值（ $N_0=0.5$ 與 $N_0=1.5$ ）下看到的輪廓。
+
+- **A–F: one, two, three, four, five and seven bubbles.** They can surround a round, cigar, triangular or V-shaped craft. The craft keeps its general form but changes in apparent size.
+- **C, G, H: three bubbles each time.** They fit a triangle, a disc or a boomerang, so the number of bubbles does not fix the shape. In G, a round craft can look like a rounded triangle.
+- **I: the cost.** This is a curvature map for the arrangement in C, with no craft. Blue marks negative energy density.
+
+- **A–F 圖：依序為一、二、三、四、五、七個時空泡。** 可包住圓形、雪茄形、三角形或 V 形載具。載具大致保有原形，但看起來的大小會改變。
+- **C、G、H 圖：同樣是三個時空泡。** 可包住三角形、圓碟或迴力鏢形，所以數量無法決定形狀。G 圖的圓形載具看起來可能像圓角三角形。
+- **I 圖：代價。** 這是 C 圖排列的曲率分布，沒有載具。藍色為負能量密度。
+
+**The model can represent these shapes but predicts none of them.** Shapes and bubble counts are inputs, and no report is fitted. Read more in [Section 3.3.2](docs/en/full-text.md#332-reported-shapes-and-what-the-models-can-represent) (reported shapes) and [Section 9.8](docs/en/full-text.md#shape-figure) (calculation).
+
+**模型能表示這些形狀，但沒有預測任何一種。** 形狀與時空泡數量都是輸入，也未擬合任何通報。詳見[第 3.3.2 節](docs/zh-TW/full-text.md#332-通報形狀與模型的表示範圍)（通報形狀）與[第 9.8 節](docs/zh-TW/full-text.md#shape-figure)（計算）。
 
 ---
 
