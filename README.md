@@ -27,6 +27,32 @@
 
 ---
 
+## Where to find the nine shape panels / 九張形狀圖在哪裡
+
+**All nine panels (A–I) are in one figure, in Section 9.8.** Open it in the [English text](docs/en/full-text.md#shape-figure), the [Chinese text](docs/zh-TW/full-text.md#shape-figure), or as an [image file](latex/figures/multicentre.png). In the PDF it is Fig. 3.
+
+**九張圖（A–I）合為一張，位於第 9.8 節。** 可開啟[中文正文](docs/zh-TW/full-text.md#shape-figure)、[英文正文](docs/en/full-text.md#shape-figure)或[圖檔](latex/figures/multicentre.png)。在 PDF 中為 Fig. 3。
+
+[![Nine panels: craft outlines inside one to seven bubbles, and a curvature map](latex/figures/multicentre.png)](docs/en/full-text.md#shape-figure)
+
+| Panel / 圖 | Bubbles / 時空泡數量 | Assumed craft / 假設的載具形狀 |
+|---|---|---|
+| A | 1 | Round / 圓形 |
+| B | 2 | Cigar / 雪茄形 |
+| C | 3 | Triangle / 三角形 |
+| D | 4 | Triangle / 三角形 |
+| E | 5 | Boomerang (V) / 迴力鏢形（V 形） |
+| F | 7 | Boomerang (V) / 迴力鏢形（V 形） |
+| G | 3 | Round / 圓形 |
+| H | 3 | Boomerang (V) / 迴力鏢形（V 形） |
+| I | 3 | Curvature map for the arrangement in C, no craft / C 圖排列的曲率分布，無載具 |
+
+Dashed lines are the assumed craft. Blue and orange lines are the outlines a distant observer would see for two lapse values ( $N_0=0.5$ and $N_0=1.5$ ). The shapes and bubble counts are inputs, not predictions, and no report is fitted. Section 3.3.2 compares them with [reported shapes](docs/en/full-text.md#332-reported-shapes-and-what-the-models-can-represent).
+
+虛線為假設的載具。藍線與橘線為遠方觀測者在兩種時距函數值（ $N_0=0.5$ 與 $N_0=1.5$ ）下看到的輪廓。形狀與時空泡數量都是輸入，不是預測，也未擬合任何通報。與[通報形狀](docs/zh-TW/full-text.md#332-通報形狀與模型的表示範圍)的比較見第 3.3.2 節。
+
+---
+
 ## Reading guide / 閱讀指引
 
 **Version v2.2.0 · released 2026-12-22 · preprint, not peer reviewed.** This version: [10.5281/zenodo.25522403](https://doi.org/10.5281/zenodo.25522403). The DOI badge above identifies the series and resolves to the latest version. Earlier versions remain archived: [v2.1.1](https://doi.org/10.5281/zenodo.25517760), [v2.1.0](https://doi.org/10.5281/zenodo.25515218), [v2.0.0](https://doi.org/10.5281/zenodo.25202802) and [v1.1.1](https://doi.org/10.5281/zenodo.19139870).
@@ -35,6 +61,7 @@
 
 | Question / 問題 | Where to start / 從這裡讀 |
 |---|---|
+| Where are the nine shape panels? / 九張形狀圖在哪裡？ | [English](docs/en/full-text.md#shape-figure) / [繁體中文](docs/zh-TW/full-text.md#shape-figure) · §9.8, Fig. 3 |
 | Auxiliary evidence / 輔助來源審核 | [English](docs/en/auxiliary-audit.md) / [繁體中文](docs/zh-TW/auxiliary-audit.md) · Appendix G |
 | Quantitative checks / 定量資料驗算 | [English](docs/en/quantitative-audit.md) / [繁體中文](docs/zh-TW/quantitative-audit.md) · Appendix H |
 | What did each source establish? / 逐篇引文審核 | [English](docs/en/source-audit.md) / [繁體中文](docs/zh-TW/source-audit.md) · Appendix F |
