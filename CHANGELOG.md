@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- Show the nine-panel shape figure near the top of the README, with a panel key and links to its place in Section 9.8.
+
 ## [2.2.0] — 2026-12-22
 
 - Version DOI 10.5281/zenodo.25522403. The series DOI 10.5281/zenodo.19138270 covers all versions. The manuscript remains a preprint and has not been peer reviewed.
