@@ -29,7 +29,7 @@ A Physics-Based Assessment of Unidentified Aerial Phenomena}
 \email{a@aomilabs.com}
 \affiliation{Aomi Labs}
 
-\date{v2.2.0, released 2026-12-22. Preprint, not peer reviewed. Original manuscript: March 2026}
+\date{v2.3.0, released 2026-12-26. Preprint, not peer reviewed. Original manuscript: March 2026}
 
 \begin{abstract}
 What can public records establish about the reported motion of unidentified
@@ -2384,7 +2384,7 @@ fitted.
 \label{fig:multicentre}
 \end{figure*}
 
-\textbf{Shape trade-offs with thin walls.} The family above fixes no shape. As a separate exercise, we ask which outlines would cost least to move, turn fastest and hold the most volume. Take flat slices, unit lapse and a divergence-free shift that is uniform inside the craft and vanishes outside a wall of uniform thickness $D$. This class differs from the global family above. Its normal energy density is nowhere positive, and it is negative somewhere in the wall whenever the bubble moves, so the class violates the WEC. For a sphere with interior radius $R$ and speed $v$, \href{https://arxiv.org/abs/2609.36211}{Bol\'{\i}var et al.\ (2026, preprint, arXiv:2609.36211)} derive the smallest possible amount of negative energy. Here $E$ is the volume integral of the energy density measured by the normal observers. It depends on the slicing and is not the ADM energy. For $D\ll R$ its magnitude is $|E|=c^4(v/c)^2R^4/(4GD^3)$. We extend that limit to other shapes. The flow displaced by the moving interior must return through the wall. Let the vector $q$ be the flow along the wall, summed over the wall thickness, per unit width of surface and at unit speed. Its surface divergence must equal the normal component of the direction of motion. A parabolic flow profile across the wall then gives $|E|\simeq\kappa\min\int|q|^2\,dA$ with $\kappa=3c^4(v/c)^2/(8\pi GD^3)$. The minimum is taken over all flows $q$ that meet this condition. This returns the published constant for the sphere. For motion along the axis of a spheroid, the integral is $\frac14\int\rho^2\,dA$, where $\rho$ is the distance from the axis. Below, the cost of moving a shape means $|E|$ at a given speed. The estimate requires $D$ to be much smaller than every radius of curvature.
+\textbf{Shape trade-offs with thin walls.} The family above fixes no shape. As a separate exercise, we ask which outlines would cost least to move, turn fastest and hold the most volume. Take flat slices, unit lapse and a divergence-free shift that is uniform inside the craft and vanishes outside a wall of uniform thickness $D$. This class differs from the global family above. Its normal energy density is nowhere positive, and it is negative somewhere in the wall whenever the bubble moves, so the class violates the WEC. For a sphere with interior radius $R$ and speed $v$, Bol\'{\i}var et al.\ (2026, preprint) derive the smallest possible amount of negative energy~\cite{Bolivar2026}. Here $E$ is the volume integral of the energy density measured by the normal observers. It depends on the slicing and is not the ADM energy. For $D\ll R$ its magnitude is $|E|=c^4(v/c)^2R^4/(4GD^3)$. We extend that limit to other shapes. The flow displaced by the moving interior must return through the wall. Let the vector $q$ be the flow along the wall, summed over the wall thickness, per unit width of surface and at unit speed. Its surface divergence must equal the normal component of the direction of motion. A parabolic flow profile across the wall then gives $|E|\simeq\kappa\min\int|q|^2\,dA$ with $\kappa=3c^4(v/c)^2/(8\pi GD^3)$. The minimum is taken over all flows $q$ that meet this condition. This returns the published constant for the sphere. For motion along the axis of a spheroid, the integral is $\frac14\int\rho^2\,dA$, where $\rho$ is the distance from the axis. Below, the cost of moving a shape means $|E|$ at a given speed. The estimate requires $D$ to be much smaller than every radius of curvature.
 
 \textbf{One bubble.} Table~\ref{tab:shape-tradeoffs} compares spheroids of equal volume and equal wall thickness by their axis ratio $\varepsilon$. A disc is cheapest to move edge-on and a cigar is cheapest to move lengthwise. Control measures how fast a shape can start to turn. It is the largest available torque divided by the moment of inertia, for a body of uniform density. We compute it about both axes perpendicular to the thrust and keep the smaller value. We assume that thrust points in one direction, perpendicular to the face of the disc or to the long axis of the cigar. Every unit of volume can supply the same maximum thrust. To turn, the craft uses the thrust in one half of its volume and leaves the other half off. For a disc the control relative to a sphere is $2\varepsilon^{1/3}/(1+\varepsilon^2)$, with its maximum $1.275$ at $\varepsilon=1/\sqrt5\approx0.447$. For a cigar the maximum is $1.058$ at $\varepsilon=\sqrt2$. This advantage depends on the thrust rule. If thrust may point in any direction, the sphere has the best control in the table and the disc with $\varepsilon=0.447$ falls to $0.76$. With a thin wall, cost alone selects no shape, since it keeps falling as a disc flattens or a cigar lengthens. If the wall is unbounded instead, the cost is proportional to Stokes drag. A cigar with $\varepsilon=2$ then saves only about $4\%$. A mildly flattened disc saves about $1\%$ at most, and a disc flatter than about $\varepsilon=0.5$ costs more than a sphere.
 
@@ -2927,7 +2927,7 @@ GPT-6.3~Astra) and Claude (Opus, Fable) models, through Codex, Claude~Code and
 OpenClaw. They supported literature synthesis, structure, translation,
 repository optimization, validation, metadata consistency
 checks, and disclosure/reporting refinements. AI contributions included literature
-synthesis and cross-referencing of 82 bibliography sources across peer-reviewed
+synthesis and cross-referencing of 83 bibliography sources across peer-reviewed
 articles, government documents, DIRDs, and books, equation typesetting
 in both Markdown and \LaTeX, structural organization of the nine-section
 architecture, bilingual parity maintenance (English and Traditional Chinese),
@@ -2946,12 +2946,12 @@ on ICD~203~\cite{ICD203}.
 This work is released under the Creative Commons Attribution~4.0 International
 License (CC~BY~4.0).
 
-Version v2.2.0, released 2026-12-22. Version DOI: \href{https://doi.org/10.5281/zenodo.25522403}{10.5281/zenodo.25522403}.
+Version v2.3.0, released 2026-12-26. Version DOI: \href{https://doi.org/10.5281/zenodo.25642803}{10.5281/zenodo.25642803}.
 Series DOI (all versions): \href{https://doi.org/10.5281/zenodo.19138270}{10.5281/zenodo.19138270}.
 \end{acknowledgments}
 
 %% Bibliography entries that the text above does not cite directly. They are
-%% part of the 82-source inventory and must still appear in the compiled
+%% part of the 83-source inventory and must still appear in the compiled
 %% reference list.
 \nocite{AbbottLIGO2016,Kaku2008}
 

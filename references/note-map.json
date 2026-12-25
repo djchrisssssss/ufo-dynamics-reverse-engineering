@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-26",
     "description": "Maps current note IDs to bibliography and auxiliary records. Retired auxiliary IDs remain for the draft comparison in Appendix G.",
-    "total_notes": 150,
+    "total_notes": 151,
     "total_key_judgments": 12,
     "total_auxiliary_sources": 49
   },
@@ -1500,6 +1500,13 @@
       "section": "s09",
       "src_ids": [
         "src-075"
+      ],
+      "auxiliary_ids": []
+    },
+    "ref-133b": {
+      "section": "s09",
+      "src_ids": [
+        "src-083"
       ],
       "auxiliary_ids": []
     },

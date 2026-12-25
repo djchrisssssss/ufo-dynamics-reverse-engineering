@@ -15,8 +15,8 @@
 - Email: a@aomilabs.com
 - Affiliation: [Aomi Labs](https://aomilabs.com/)
 
-**Version:** v2.2.0 · released 2026-12-22 · preprint, not peer reviewed \
-**Version DOI:** [10.5281/zenodo.25522403](https://doi.org/10.5281/zenodo.25522403) \
+**Version:** v2.3.0 · released 2026-12-26 · preprint, not peer reviewed \
+**Version DOI:** [10.5281/zenodo.25642803](https://doi.org/10.5281/zenodo.25642803) \
 **Series DOI (all versions):** [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270) \
 **Original manuscript:** March 2026 \
 **Classification:** UNCLASSIFIED — OPEN SOURCE ANALYSIS
@@ -1132,7 +1132,7 @@ Two distinct examples at $\Sigma=6$ in the $y=0$ plane with the centre at the or
 
 Static examples at $\Sigma=6$. Shading and the thin solid contour show $f$ and $f=1/2$. Dashed lines are the assumed craft outlines. Blue and orange lines are the primary traced images for $N_0=0.5$ and $N_0=1.5$ with $h_*=0$. (A) One centre, round craft of radius $0.7r$. (B) Two centres $1.5r$ apart, cigar-shaped craft of length $2.6r$ and width $0.8r$. (C) Three centres $1.5r$ apart, triangular craft of side $2.2r$. (D) Four centres, three of them $2.2r$ apart and one in the middle, triangular craft of side $2.8r$. (E, F) Five and seven centres spaced $0.9r$ along arms that open at $100^\circ$, V-shaped craft of half-width $0.35r$. (G) The centres of C with a round craft of radius $0.95r$. (H) Three centres spaced $1.5r$ along the same arms, with a V-shaped craft of the same half-width. (I) $r^2G_{nn}$ in the plane of the centres for the arrangement in C with $h_*=0.1$. Blue there marks negative energy density.
 
-**Shape trade-offs with thin walls.** The family above fixes no shape. As a separate exercise, we ask which outlines would cost least to move, turn fastest and hold the most volume. Take flat slices, unit lapse and a divergence-free shift that is uniform inside the craft and vanishes outside a wall of uniform thickness $D$. This class differs from the global family above. Its normal energy density is nowhere positive, and it is negative somewhere in the wall whenever the bubble moves, so the class violates the WEC. For a sphere with interior radius $R$ and speed $v$, [Bolívar et al. (2026, preprint, arXiv:2609.36211)](https://arxiv.org/abs/2609.36211) derive the smallest possible amount of negative energy. Here $E$ is the volume integral of the energy density measured by the normal observers. It depends on the slicing and is not the ADM energy. For $D\ll R$ its magnitude is $|E|=c^4(v/c)^2R^4/(4GD^3)$. We extend that limit to other shapes. The flow displaced by the moving interior must return through the wall. Let the vector $q$ be the flow along the wall, summed over the wall thickness, per unit width of surface and at unit speed. Its surface divergence must equal the normal component of the direction of motion. A parabolic flow profile across the wall then gives $|E|\simeq\kappa\min\int|q|^2\,dA$ with $\kappa=3c^4(v/c)^2/(8\pi GD^3)$. The minimum is taken over all flows $q$ that meet this condition. This returns the published constant for the sphere. For motion along the axis of a spheroid, the integral is $\frac14\int\rho^2\,dA$, where $\rho$ is the distance from the axis. Below, the cost of moving a shape means $|E|$ at a given speed. The estimate requires $D$ to be much smaller than every radius of curvature.
+**Shape trade-offs with thin walls.** The family above fixes no shape. As a separate exercise, we ask which outlines would cost least to move, turn fastest and hold the most volume. Take flat slices, unit lapse and a divergence-free shift that is uniform inside the craft and vanishes outside a wall of uniform thickness $D$. This class differs from the global family above. Its normal energy density is nowhere positive, and it is negative somewhere in the wall whenever the bubble moves, so the class violates the WEC. For a sphere with interior radius $R$ and speed $v$, [Bolívar et al. (2026, preprint, arXiv:2609.36211)](https://arxiv.org/abs/2609.36211) derive the smallest possible amount of negative energy. [ref-133b] Here $E$ is the volume integral of the energy density measured by the normal observers. It depends on the slicing and is not the ADM energy. For $D\ll R$ its magnitude is $|E|=c^4(v/c)^2R^4/(4GD^3)$. We extend that limit to other shapes. The flow displaced by the moving interior must return through the wall. Let the vector $q$ be the flow along the wall, summed over the wall thickness, per unit width of surface and at unit speed. Its surface divergence must equal the normal component of the direction of motion. A parabolic flow profile across the wall then gives $|E|\simeq\kappa\min\int|q|^2\,dA$ with $\kappa=3c^4(v/c)^2/(8\pi GD^3)$. The minimum is taken over all flows $q$ that meet this condition. This returns the published constant for the sphere. For motion along the axis of a spheroid, the integral is $\frac14\int\rho^2\,dA$, where $\rho$ is the distance from the axis. Below, the cost of moving a shape means $|E|$ at a given speed. The estimate requires $D$ to be much smaller than every radius of curvature.
 
 **One bubble.** The table compares spheroids of equal volume and equal wall thickness by their axis ratio $\varepsilon$. A disc is cheapest to move edge-on and a cigar is cheapest to move lengthwise. Control measures how fast a shape can start to turn. It is the largest available torque divided by the moment of inertia, for a body of uniform density. We compute it about both axes perpendicular to the thrust and keep the smaller value. We assume that thrust points in one direction, perpendicular to the face of the disc or to the long axis of the cigar. Every unit of volume can supply the same maximum thrust. To turn, the craft uses the thrust in one half of its volume and leaves the other half off. For a disc the control relative to a sphere is $2\varepsilon^{1/3}/(1+\varepsilon^2)$, with its maximum $1.275$ at $\varepsilon=1/\sqrt5\approx0.447$. For a cigar the maximum is $1.058$ at $\varepsilon=\sqrt2$. This advantage depends on the thrust rule. If thrust may point in any direction, the sphere has the best control in the table and the disc with $\varepsilon=0.447$ falls to $0.76$. With a thin wall, cost alone selects no shape, since it keeps falling as a disc flattens or a cigar lengthens. If the wall is unbounded instead, the cost is proportional to Stokes drag. A cigar with $\varepsilon=2$ then saves only about $4\%$. A mildly flattened disc saves about $1\%$ at most, and a disc flatter than about $\varepsilon=0.5$ costs more than a sphere.
 
@@ -1553,6 +1553,7 @@ Numbers in this list correspond to the source IDs in [the bibliography](../../re
 80. [PR] Knuth, K.H. et al. "The new science of Unidentified Aerospace-Undersea Phenomena (UAP)." *Progress in Aerospace Sciences* 156, 101097 (2025). DOI: 10.1016/j.paerosci.2025.101097
 81. [PR] Watters, W.A. et al. "The Scientific Investigation of Unidentified Aerial Phenomena (UAP) Using Multimodal Ground-Based Observatories." *Journal of Astronomical Instrumentation* 12, 2340006 (2023). DOI: 10.1142/S2251171723400068
 82. [PR] Szydagis, M. et al. "Initial results from the first field expedition of UAPx to study unidentified anomalous phenomena." *Progress in Aerospace Sciences* 156, 101099 (2025). DOI: 10.1016/j.paerosci.2025.101099
+83. [PRE] Bolívar, N., Vasilev, I. & Abellán, G. "Zero expansion is not free: the sharp minimum of Eulerian negative energy in Natário warp drives." [arXiv:2609.36211v1](https://arxiv.org/abs/2609.36211v1) (2026), pp. 6, 9–10.
 
 ---
 
@@ -1560,7 +1561,7 @@ Numbers in this list correspond to the source IDs in [the bibliography](../../re
 
 This document was produced through a structured collaboration between the human authors and multiple AI systems: GPT (GPT-5, GPT-6.3 Astra) and Claude (Opus, Fable) models, through Codex, Claude Code and OpenClaw. They supported literature synthesis, structure, translation, repository optimization, validation, metadata consistency checks, and disclosure/reporting refinements. The AI contribution included:
 
-- **Literature synthesis**: Organizing and cross-referencing 82 bibliography sources across peer-reviewed articles, government documents, DIRDs, and books.
+- **Literature synthesis**: Organizing and cross-referencing 83 bibliography sources across peer-reviewed articles, government documents, DIRDs, and books.
 - **Equation typesetting**: Formatting mathematical expressions in both Markdown (GitHub-compatible) and LaTeX (REVTeX 4-2).
 - **Structural organization**: Establishing the nine-section architecture, bilingual parity (EN ↔ ZH-TW), and appendix structure.
 - **Data infrastructure**: Generating JSON Schema validation, per-section statistics files, timeline CSVs, and the source registry.
@@ -1573,7 +1574,7 @@ The authors retain responsibility for scientific judgments and conclusions. AI a
 
 We checked 40 numerical values used in this paper. Two of them describe the same Nimitz scenario. Another 5 values were withdrawn, with the reasons recorded in the data files. For each value we record separately how well the source supports it, what kind of evidence it is and whether we could recompute it. None of these counts measures the fraction of UAP reports confirmed. See the [verification report](verification-report.md) for the following checks.
 
-- Source provenance and reliability tier for all 82 bibliography entries
+- Source provenance and reliability tier for all 83 bibliography entries
 - Cross-referencing of numerical values against peer-reviewed publications
 - URL verification status for all 34 tracked web sources
 - The authors’ verification markers and the distinction between confidence and likelihood in ICD 203
@@ -1602,7 +1603,7 @@ We, the undersigned authors, certify that:
 **Authors:** Kris Lai, Andrei Tihoc \
 **ORCID (Kris Lai):** [0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826) \
 **Original manuscript:** March 2026 \
-**Version DOI:** [10.5281/zenodo.25522403](https://doi.org/10.5281/zenodo.25522403) \
+**Version DOI:** [10.5281/zenodo.25642803](https://doi.org/10.5281/zenodo.25642803) \
 **Series DOI (all versions):** [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270)
 
 ---
