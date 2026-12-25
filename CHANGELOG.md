@@ -7,7 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 - Reword passages in the three editions that referred to earlier drafts, internal records or claims not stated in the paper. No equation, number or finding changes.
-- Add a comparison of shape trade-offs to Section 9.8 for thin-walled, divergence-free bubbles. In this model a disc and a cigar cost less to move than a sphere, among arrangements of three bubbles a triangle leads for more weightings than any other, and a wide boomerang shows no distinct advantage. The class violates the weak energy condition, the thrust rule is assumed, and the principal finding is unchanged. Add scripts for the numbers. The shares in the ranking of arrangements need optional packages and are not checked in CI.
+- Add a comparison of shape trade-offs to Section 9.8 for thin-walled, divergence-free bubbles. In this model a disc and a cigar cost less to move than a sphere, three bubbles favour a triangle unless they overlap strongly, and a wide boomerang gains only if the thrust acts at the bubble centres. The class violates the weak energy condition, the thrust rule is assumed, and the principal finding is unchanged. Add scripts for the numbers. The shares in the ranking of arrangements need optional packages and are not checked in CI.
 - Explain the relation between bubble number and craft shape in the README after the abstract, with the nine-panel figure from Section 9.8.
 
 ## [2.2.0] — 2026-12-22

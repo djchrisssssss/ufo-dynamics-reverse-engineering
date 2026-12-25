@@ -71,14 +71,30 @@ class ArrangementTests(unittest.TestCase):
         # Axial motion: the integral of rho^2 dA over spheres cut at u = 0.75, divided by 4.
         cap = 1/3 - 0.75 + 0.75**3/3 + 1/3
         exact = 2*math.pi*(4 - 4*cap)/4
-        cost, control_value, _ = arrangements.merits(arrangements.candidates(3)["line"]*1.5, 0.1)
+        line = arrangements.candidates(3)["line"]*1.5
+        cost, control_value, _ = arrangements.merits(line, 0.1, arrangements.SHIFTS[0])
         self.assertAlmostEqual(cost*2*math.pi/3/exact, 1, delta=0.02)
         self.assertAlmostEqual(control_value, 0.291, delta=0.003)
+        # Thrust at the centres gives no torque about the line itself.
+        centred = arrangements.merits(line, 0.1, arrangements.SHIFTS[0], "centres")[1]
+        self.assertAlmostEqual(centred, 0, delta=1e-3)  # rounding of the mesh centroid
 
     def test_three_bubbles_favour_the_triangle(self):
-        names, _, share = arrangements.rank(3, mesh=0.13)
-        self.assertEqual(names[int(share.argmax())], "triangle")
-        self.assertAlmostEqual(share.max(), 0.52, delta=0.03)
+        # A mesh of 0.10 lines up with the spacing, so the result must rest on the shifts.
+        for mesh in (0.10, 0.13):
+            names, _, share, low, high = arrangements.rank(3, mesh=mesh, shifts=arrangements.SHIFTS[:3])
+            self.assertEqual(names[int(share.argmax())], "triangle")
+            self.assertAlmostEqual(share.max(), 0.51, delta=0.03)
+            self.assertAlmostEqual(share.sum(), 1)
+            self.assertTrue((low <= share+1e-12).all() and (share <= high+1e-12).all())
+
+    def test_wide_vees_gain_when_thrust_acts_at_the_centres(self):
+        shares = []
+        for thrust in ("volume", "centres"):
+            names, _, share, _, _ = arrangements.rank(3, mesh=0.13, thrust=thrust, shifts=arrangements.SHIFTS[:3])
+            shares.append(sum(x for x, k in zip(share, names) if k.startswith("vee") and int(k[4:]) >= 100))
+        self.assertLess(shares[0], 0.02)
+        self.assertGreater(shares[1], 0.25)
 
 
 if __name__ == "__main__":

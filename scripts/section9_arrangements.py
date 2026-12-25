@@ -1,13 +1,16 @@
 """Rank planar arrangements of three to seven overlapping bubbles for Section 9.8.
 
 Needs scipy and scikit-image (requirements-figures.txt). Usage:
-    python scripts/section9_arrangements.py [count] [spacing] [mesh]
+    python scripts/section9_arrangements.py [count] [spacing] [mesh] [volume|centres]
 Candidates are every connected set on a triangular lattice, a regular ring and
 symmetric vees (odd counts, 60 to 150 degrees). Each has three figures of merit:
 inverse thin-wall cost in the cheapest direction, control and volume. Control
 follows the single-bubble rule: thrust normal to the plane is spread evenly
-through the enclosed volume, with half of its maximum in use. A share is the fraction of weights on a
-0.02 grid for which a weighted geometric mean ranks that arrangement first.
+through the enclosed volume, with half of its maximum in use. The option "centres"
+instead gives every bubble the same maximum thrust, applied at its centre. A share
+is the fraction of weights on a 0.02 grid for which a weighted geometric mean ranks
+that arrangement first. Shares are averaged over several shifts of the mesh, because
+a mesh aligned with the bubble spacing gives unreliable costs.
 """
 import math
 import sys
@@ -17,6 +20,7 @@ import scipy.sparse as sp
 from scipy.sparse.linalg import splu
 from skimage.measure import marching_cubes
 
+SHIFTS = [((k*0.7549) % 1, (k*0.5698) % 1, (k*0.4302) % 1) for k in range(1, 9)]
 STEPS = ((1, 0), (0, 1), (-1, 1), (-1, 0), (0, -1), (1, -1))
 
 
@@ -69,19 +73,25 @@ def candidates(count):
     return out
 
 
-def merits(points, mesh):
+def merits(points, mesh, shift, thrust="volume"):
     """Cost relative to a unit sphere (minimum surface integral of q^2 with div q = n.d), control and volume."""
     p = np.c_[points-points.mean(0), np.zeros(len(points))]
-    grid = [np.arange(-e-3*mesh, e+3.5*mesh, mesh) for e in np.abs(p).max(0)+1]
+    grid = [np.arange(-e-(3+s)*mesh, e+3.5*mesh, mesh) for e, s in zip(np.abs(p).max(0)+1, shift)]
     x = np.stack(np.meshgrid(*grid, indexing="ij"), -1)
     level = np.min([np.sqrt(((x-c)**2).sum(-1)) for c in p], axis=0)-1
     inside = x[level < 0]
-    inside = inside-inside.mean(0)
+    centre = inside.mean(0)
+    inside, sources = inside-centre, p-centre
     control = math.inf
     for angle in np.arange(90)*math.pi/90:
         lever = inside[:, 0]*math.cos(angle)+inside[:, 1]*math.sin(angle)
-        half = len(lever)//2
-        upper = np.partition(lever, half)[half:].sum()
+        if thrust == "centres":
+            arm = np.sort(sources[:, 0]*math.cos(angle)+sources[:, 1]*math.sin(angle))[::-1]
+            use = np.clip(len(arm)/2-np.arange(len(arm)), 0, 1)
+            upper = (use*arm).sum()/mesh**3*4*math.pi/3
+        else:
+            half = len(lever)//2
+            upper = np.partition(lever, half)[half:].sum()
         control = min(control, upper/((lever**2).sum()+(inside[:, 2]**2).sum()))
     v, f, _, _ = marching_cubes(level, 0.0, spacing=(mesh,)*3)
     a, b, c = (v[f[:, i]] for i in range(3))
@@ -98,15 +108,16 @@ def merits(points, mesh):
         np.add.at(load, f[:, i], normal/3)
     used = np.unique(f)
     stiffness, load = stiffness[used][:, used], load[used]
-    shift = 1e-9*stiffness.diagonal().mean()
-    quadratic = load.T @ splu((stiffness+shift*sp.identity(len(used))).tocsc()).solve(load)
+    tiny = 1e-9*stiffness.diagonal().mean()
+    quadratic = load.T @ splu((stiffness+tiny*sp.identity(len(used))).tocsc()).solve(load)
     values = np.linalg.eigvalsh((quadratic+quadratic.T)/2)
     volume = abs((a*np.cross(b, c)).sum()/6)
     return values[0]/(2*math.pi/3), control, volume/(4*math.pi/3)
 
 
 def shares(merit):
-    logs = np.log(merit/merit.max(0))
+    # A line of point thrusts has no control about its own axis: floor zero so it can lead only at zero weight.
+    logs = np.log(np.maximum(merit/merit.max(0), 1e-9))
     out = np.zeros(len(merit))
     weights = [(i/50, j/50, 1-(i+j)/50) for i in range(51) for j in range(51-i)]
     for w in weights:
@@ -116,23 +127,27 @@ def shares(merit):
     return out/len(weights)
 
 
-def rank(count, spacing=1.5, mesh=0.11):
-    names, merit = [], []
-    for name, p in candidates(count).items():
-        cost, control, volume = merits(p*spacing, mesh)
-        names.append(name)
-        merit.append((1/cost, control, volume))
-    merit = np.array(merit)
-    return names, merit, shares(merit)
+def rank(count, spacing=1.5, mesh=0.11, thrust="volume", shifts=SHIFTS):
+    named = candidates(count)
+    runs = []
+    for shift in shifts:
+        rows = [merits(p*spacing, mesh, shift, thrust) for p in named.values()]
+        runs.append(np.array([(1/cost, control, volume) for cost, control, volume in rows]))
+    each = np.array([shares(merit) for merit in runs])
+    return list(named), np.mean(runs, axis=0), each.mean(0), each.min(0), each.max(0)
 
 
 if __name__ == "__main__":
     count = int(sys.argv[1]) if len(sys.argv) > 1 else 3
     spacing = float(sys.argv[2]) if len(sys.argv) > 2 else 1.5
     mesh = float(sys.argv[3]) if len(sys.argv) > 3 else 0.11
-    names, merit, share = rank(count, spacing, mesh)
-    vees = max((share[i] for i, k in enumerate(names) if k.startswith("vee") and int(k[4:]) >= 100), default=0)
-    print(f"{count} bubbles, spacing {spacing}, mesh {mesh}, {len(names)} arrangements, vees of 100 degrees or more: {100*vees:.2f}%")
+    thrust = sys.argv[4] if len(sys.argv) > 4 else "volume"
+    if thrust not in ("volume", "centres"):
+        sys.exit("thrust must be volume or centres")
+    names, merit, share, low, high = rank(count, spacing, mesh, thrust)
+    total = lambda test: 100*sum(share[i] for i, k in enumerate(names) if k.startswith("vee") and test(int(k[4:])))
+    print(f"{count} bubbles, spacing {spacing}, mesh {mesh}, thrust {thrust}, {len(names)} arrangements")
+    print(f"  all vees below 100 degrees {total(lambda a: a < 100):.1f}%, all vees of 100 degrees or more {total(lambda a: a >= 100):.1f}%")
     for i in np.argsort(-share):
         if share[i] > 0.005 or not names[i].startswith(("lattice", "vee")):
-            print(f"  {names[i]:22s} share {100*share[i]:3.0f}%  cost {1/merit[i, 0]:.3f}  control {merit[i, 1]:.3f}  volume {merit[i, 2]:.3f}")
+            print(f"  {names[i]:22s} share {100*share[i]:3.0f}% ({100*low[i]:.0f}-{100*high[i]:.0f})  cost {1/merit[i, 0]:.3f}  control {merit[i, 1]:.3f}  volume {merit[i, 2]:.3f}")

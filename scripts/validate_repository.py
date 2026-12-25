@@ -994,6 +994,7 @@ def build_doc_expectations(
         "docs/en/full-text.md": [
             f"We checked {active} numerical values",
             f"[Review the {active} active records]",
+            f"Another {withdrawn} values were withdrawn",
             f"Source provenance and reliability tier for all {total_sources} bibliography entries",
             f"Organizing and cross-referencing {total_sources} bibliography sources across peer-reviewed articles, government documents, DIRDs, and books.",
             f"URL verification status for all {total_urls} tracked web sources",
@@ -1002,6 +1003,7 @@ def build_doc_expectations(
         "docs/zh-TW/full-text.md": [
             f"本文查核正文使用的 {active} 項數值",
             f"另有 {withdrawn} 項已撤回",
+            f"[查看 {active} 筆定量紀錄]",
             f"全部 {total_sources} 筆參考書目之來源出處及可靠性層級",
             f"組織並交叉比對 {total_sources} 筆參考書目來源",
             f"全部 {total_urls} 個追蹤 URL 之驗證狀態",
@@ -1038,6 +1040,7 @@ def build_doc_expectations(
         ],
         "latex/main.tex": [
             f"We checked {active} numerical values",
+            f"Another {withdrawn} values were withdrawn",
             f"synthesis and cross-referencing of {total_sources} bibliography sources",
         ],
     }
