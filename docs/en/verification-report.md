@@ -158,6 +158,8 @@ The two synthetic examples have different parameters. For the translating shell 
 
 The [several-centre check](../../scripts/section9_multicentre.py) compares its static curvature with the single-bubble tensor code, checks the profile and its derivatives at each centre, and tests the traced disc image under step refinement. The DEC statement for several centres reuses the external rigidity theorem. The images are static and uncalibrated.
 
+The [shape trade-off check](../../scripts/section9_tradeoffs.py) recovers the published thin-wall constant and the exact finite-wall value for a sphere, and evaluates the spheroid and splitting numbers from closed forms, one-dimensional integrals and, for a disc moving edge-on, a one-dimensional finite-volume solution. The [arrangement ranking](../../scripts/section9_arrangements.py) solves the surface problem on a mesh and needs optional packages. It is not part of the automatic checks. The thrust rule and the choice of criteria are assumptions.
+
 ---
 
 ## 5. Government Document Verification
