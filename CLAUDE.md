@@ -33,7 +33,7 @@ UFO-dynamics-reverse-engineering/
 │       └── materials-gap-analysis.csv
 ├── references/
 │   ├── source-audit.json             # Evidence for each use in the reviewed draft
-│   ├── bibliography.json             # Master bibliography (82 sources)
+│   ├── bibliography.json             # Master bibliography (83 sources)
 │   ├── source-registry.json          # URL verification registry
 │   ├── note-map.json                 # ref-*/KJ-* note IDs → src-* + auxiliary IDs
 │   └── per-section/                  # Per-section reference lists
@@ -48,7 +48,7 @@ UFO-dynamics-reverse-engineering/
 │       └── s09-references.md
 ├── latex/
 │   ├── main.tex                      # REVTeX 4-2 formatted paper
-│   ├── references.bib                # BibTeX bibliography (82 entries)
+│   ├── references.bib                # BibTeX bibliography (83 entries)
 │   └── figures/                      # Shared quantitative figures
 ├── scripts/
 │   ├── science.py                    # Kinematics, Casimir and profile calculations

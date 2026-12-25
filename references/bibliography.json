@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "total_sources": 82,
-    "last_updated": "2026-12-22",
+    "total_sources": 83,
+    "last_updated": "2026-12-26",
     "categories": {
       "peer_reviewed": 48,
       "government": 10,
       "dird": 12,
       "book": 7,
-      "preprint": 5
+      "preprint": 6
     },
     "further_reading": ["src-012", "src-052"],
     "further_reading_note": "Listed in the reference list as further reading and not mapped to any inline note: src-012 (LIGO) and src-052 (Kaku) are not discussed in the text."
@@ -1034,6 +1034,24 @@
       "sections_cited": ["s08"],
       "verified": true,
       "last_checked": "2026-12-22"
+    },
+    {
+      "id": "src-083",
+      "type": "preprint",
+      "title": "Zero expansion is not free: the sharp minimum of Eulerian negative energy in Natário warp drives",
+      "authors": [
+        "Nelson Bolívar",
+        "Ivaylo Vasilev",
+        "Gabriel Abellán"
+      ],
+      "date": "2026",
+      "url": "https://doi.org/10.48550/arXiv.2609.36211",
+      "doi": "10.48550/arXiv.2609.36211",
+      "sections_cited": [
+        "s09"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-26"
     }
   ]
 }

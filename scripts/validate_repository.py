@@ -11,6 +11,7 @@ import shutil
 import socket
 import subprocess
 import sys
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -815,6 +816,7 @@ def normalize_title(title: str) -> str:
         title = title.replace(latex, plain)
     title = title.replace("ε", "epsilon").replace("μ", "mu")
     title = re.sub(r"\\[A-Za-z]+|\\.", "", title)
+    title = unicodedata.normalize("NFKD", title)  # accents compare equal to LaTeX accent commands
     return re.sub(r"[\W_]+", "", title.lower())
 
 

@@ -1223,6 +1223,17 @@
       "locator": "arXiv v4, abstract and Sec. 7",
       "en": "The authors describe a week of observations in July 2021, label the results null so far, keep one ambiguity open and suggest rules at three to five standard deviations. A short campaign cannot show that anomalies are absent.",
       "zh": "作者描述 2021 年 7 月為期一週的觀測，自述目前結果為 null，保留一項未解疑點，並提議以三至五個標準差為準則。短期觀測無法證明異常不存在。"
+    },
+    {
+      "id": "src-083",
+      "bibkey": "Bolivar2026",
+      "reviewed_notes": [],
+      "access": "text",
+      "verdict": "supports",
+      "url": "https://arxiv.org/pdf/2609.36211v1",
+      "locator": "arXiv v1, conditions (H1)–(H3), PDF p. 6, and Eqs. (28), (33) and (34), PDF pp. 9–10",
+      "en": "The preprint gives the minimum Eulerian negative energy for a spherical bubble with a flat slice, unit lapse and a divergence-free shift. Its thin-wall limit has the constant 1/4 that we quote. Our script reproduces its expansion and its value at a wall-to-radius ratio of 0.1. The extension to other shapes, the control measure and the ranking of arrangements are ours. The preprint does not support them.",
+      "zh": "此預印本針對平坦切片、單位時距函數與無散度位移向量的球形時空泡，求出法向觀測者所測負能量的最小量。其薄壁極限的常數為 1/4，即本文引用之值。本文程式重現其展開式，以及壁厚與半徑比為 0.1 時的數值。推廣到其他外形、操控指標與排列比較均為本文所作，不在該預印本的支持範圍內。"
     }
   ]
 }

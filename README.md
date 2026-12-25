@@ -29,9 +29,9 @@
 
 ## Reading guide / 閱讀指引
 
-**Version v2.2.0 · released 2026-12-22 · preprint, not peer reviewed.** This version: [10.5281/zenodo.25522403](https://doi.org/10.5281/zenodo.25522403). The DOI badge above identifies the series and resolves to the latest version. Earlier versions remain archived: [v2.1.1](https://doi.org/10.5281/zenodo.25517760), [v2.1.0](https://doi.org/10.5281/zenodo.25515218), [v2.0.0](https://doi.org/10.5281/zenodo.25202802) and [v1.1.1](https://doi.org/10.5281/zenodo.19139870).
+**Version v2.3.0 · released 2026-12-26 · preprint, not peer reviewed.** This version: [10.5281/zenodo.25642803](https://doi.org/10.5281/zenodo.25642803). The DOI badge above identifies the series and resolves to the latest version. Earlier versions remain archived: [v2.2.0](https://doi.org/10.5281/zenodo.25522403), [v2.1.1](https://doi.org/10.5281/zenodo.25517760), [v2.1.0](https://doi.org/10.5281/zenodo.25515218), [v2.0.0](https://doi.org/10.5281/zenodo.25202802) and [v1.1.1](https://doi.org/10.5281/zenodo.19139870).
 
-**v2.2.0，2026-12-22 發行。預印本，未經同儕審查。** 本版 DOI：[10.5281/zenodo.25522403](https://doi.org/10.5281/zenodo.25522403)。頁首 DOI 指向系列，會導向最新版本。較早的 [v2.1.1](https://doi.org/10.5281/zenodo.25517760)、[v2.1.0](https://doi.org/10.5281/zenodo.25515218)、[v2.0.0](https://doi.org/10.5281/zenodo.25202802) 與 [v1.1.1](https://doi.org/10.5281/zenodo.19139870) 仍保留封存。
+**v2.3.0，2026-12-26 發行。預印本，未經同儕審查。** 本版 DOI：[10.5281/zenodo.25642803](https://doi.org/10.5281/zenodo.25642803)。頁首 DOI 指向系列，會導向最新版本。較早的 [v2.2.0](https://doi.org/10.5281/zenodo.25522403)、[v2.1.1](https://doi.org/10.5281/zenodo.25517760)、[v2.1.0](https://doi.org/10.5281/zenodo.25515218)、[v2.0.0](https://doi.org/10.5281/zenodo.25202802) 與 [v1.1.1](https://doi.org/10.5281/zenodo.19139870) 仍保留封存。
 
 | Question / 問題 | Where to start / 從這裡讀 |
 |---|---|
@@ -130,7 +130,7 @@ Claims such as instantaneous acceleration, transmedium travel, and absence of so
 | `data/statistics/` | Per-section quantitative data (45 data points) | 各節定量資料 |
 | `data/timelines/` | UAP investigation history; DIRD catalog (CSV) | 調查歷程時間軸 |
 | `data/comparisons/` | Energy density; materials gap analysis (CSV) | 能量密度與材料差距比較 |
-| `references/bibliography.json` | Master bibliography (82 sources) | 主參考書目 |
+| `references/bibliography.json` | Master bibliography (83 sources) | 主參考書目 |
 | `references/source-registry.json` | URL verification registry (34 URLs) | URL 驗證登錄 |
 | `references/note-map.json` | Canonical note-to-source map (`ref-*` / `KJ-*` -> `src-*` + auxiliary IDs) | canonical 註記與來源對照表 |
 | `references/per-section/` | Per-section reference documentation | 各節參考文獻 |
@@ -195,11 +195,11 @@ Example:
 
 | Type / 類型 | Count | % |
 |-------------|-------|---|
-| Peer-reviewed / 同儕審查 | 48 | 58.5% |
-| Government / 政府文件 | 10 | 12.2% |
-| DIRD / 國防情報參考文件 | 12 | 14.6% |
-| Books / 學術專書 | 7 | 8.5% |
-| Preprints / 預印本 | 5 | 6.1% |
+| Peer-reviewed / 同儕審查 | 48 | 57.8% |
+| Government / 政府文件 | 10 | 12.0% |
+| DIRD / 國防情報參考文件 | 12 | 14.5% |
+| Books / 學術專書 | 7 | 8.4% |
+| Preprints / 預印本 | 6 | 7.2% |
 
 ### Key Government Sources / 主要政府來源
 
@@ -291,13 +291,13 @@ UFO-dynamics-reverse-engineering/
 │   ├── timelines/                   # Historical events (2 CSVs)
 │   └── comparisons/                 # Cross-domain analysis (2 CSVs)
 ├── references/
-│   ├── bibliography.json            # 82 sources
+│   ├── bibliography.json            # 83 sources
 │   ├── source-registry.json         # URL verification
 │   ├── note-map.json                # ref-*/KJ-* → src-* + auxiliary IDs
 │   └── per-section/                 # 9 reference files
 ├── latex/
 │   ├── main.tex                     # REVTeX 4-2 paper
-│   ├── references.bib               # 82 BibTeX entries
+│   ├── references.bib               # 83 BibTeX entries
 │   └── figures/
 ├── scripts/                          # Validation, calculations, figures
 ├── tests/                           # Repository and scientific regression tests
@@ -324,7 +324,7 @@ This project was produced through a structured collaboration between the human a
 
 | Contribution / 貢獻 | Description / 說明 |
 |---------------------|--------------------|
-| Literature synthesis / 文獻綜整 | Cross-referencing 82 sources / 交叉比對 82 筆來源 |
+| Literature synthesis / 文獻綜整 | Cross-referencing 83 sources / 交叉比對 83 筆來源 |
 | Equation typesetting / 公式排版 | Markdown + LaTeX (REVTeX 4-2) formatting / 格式化 |
 | Structural organization / 結構組織 | 9-section architecture, bilingual parity / 九章節架構、雙語對照 |
 | Data infrastructure / 資料基礎設施 | JSON Schema, statistics, timelines, source registry / 驗證架構 |
@@ -345,7 +345,7 @@ The 40 active records include two entries for the same Nimitz scenario. Five wit
 
 ### APA
 
-Lai, K., & Tihoc, A. (2026). *Reverse Engineering the Dynamics of UFO: A Physics-Based Assessment of Unidentified Aerial Phenomena* (Version 2.2.0) [Preprint]. Zenodo. [https://doi.org/10.5281/zenodo.25522403](https://doi.org/10.5281/zenodo.25522403)
+Lai, K., & Tihoc, A. (2026). *Reverse Engineering the Dynamics of UFO: A Physics-Based Assessment of Unidentified Aerial Phenomena* (Version 2.3.0) [Preprint]. Zenodo. [https://doi.org/10.5281/zenodo.25642803](https://doi.org/10.5281/zenodo.25642803)
 
 All versions: series DOI [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270).
 
@@ -356,11 +356,11 @@ All versions: series DOI [10.5281/zenodo.19138270](https://doi.org/10.5281/zenod
   title     = {Reverse Engineering the Dynamics of UFO: A Physics-Based Assessment of Unidentified Aerial Phenomena},
   author    = {Lai, Kris and Tihoc, Andrei},
   year      = {2026},
-  version   = {2.2.0},
+  version   = {2.3.0},
   publisher = {Zenodo},
-  note      = {Preprint, not peer reviewed. Released 2026-12-22. Series DOI for all versions: 10.5281/zenodo.19138270},
-  doi       = {10.5281/zenodo.25522403},
-  url       = {https://doi.org/10.5281/zenodo.25522403}
+  note      = {Preprint, not peer reviewed. Released 2026-12-26. Series DOI for all versions: 10.5281/zenodo.19138270},
+  doi       = {10.5281/zenodo.25642803},
+  url       = {https://doi.org/10.5281/zenodo.25642803}
 }
 ```
 

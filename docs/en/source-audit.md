@@ -8,11 +8,11 @@ Original passages include author manuscripts, preprints and document scans. We c
 
 ## Support in the reviewed draft
 
-26 Supported · 47 Partial · 1 Unsupported use · 6 Background · 2 Unresolved
+27 Supported · 47 Partial · 1 Unsupported use · 6 Background · 2 Unresolved
 
 ## Material inspected
 
-73 Original passages · 4 Excerpt or supplement · 2 Abstract only · 3 Catalogue or contents
+74 Original passages · 4 Excerpt or supplement · 2 Abstract only · 3 Catalogue or contents
 
 Use the note IDs to search the manuscript. LaTeX counts refer to explicit citations in the revised main file, excluding this appendix and bibliography-only entries. A citation count measures use, not agreement.
 
@@ -999,3 +999,15 @@ Draft —
 Revised ref-117a
 
 LaTeX `Szydagis2025` × 1
+
+### src-083 · Zero expansion is not free: the sharp minimum of Eulerian negative energy in Natário warp drives
+
+**Supported** · Original passages · [Source](https://arxiv.org/pdf/2609.36211v1) · arXiv v1, conditions (H1)–(H3), PDF p. 6, and Eqs. (28), (33) and (34), PDF pp. 9–10
+
+The preprint gives the minimum Eulerian negative energy for a spherical bubble with a flat slice, unit lapse and a divergence-free shift. Its thin-wall limit has the constant 1/4 that we quote. Our script reproduces its expansion and its value at a wall-to-radius ratio of 0.1. The extension to other shapes, the control measure and the ranking of arrangements are ours. The preprint does not support them.
+
+Draft —
+
+Revised ref-133b
+
+LaTeX `Bolivar2026` × 1
