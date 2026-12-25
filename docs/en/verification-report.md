@@ -129,7 +129,7 @@ The baseline was [draft 4ff3217](https://github.com/djchrisssssss/ufo-dynamics-r
 | 9.7 | 29 | Projection of the lapse gradient gives normal proper acceleration. A fixed coordinate observer may differ. |
 | 9.7 | 30 | Conservation of the required tensor follows from Bianchi. The five sectors lack a closed matter model. |
 | 9.8 | 31 | The shape uses displacements in the exterior chart. Require positive axes. Any positive axis ratio is allowed. |
-| 9.8 | 32 | Reduce the even taper to a quotient of hyperbolic cosines. This removes the old central cusp. |
+| 9.8 | 32 | Reduce the even taper to a quotient of hyperbolic cosines. The even form has no cusp at the centre, unlike a one-sided taper. |
 | 9.8 | 33 | The lapse stays positive. Spatial eigenvalues interpolate between one and the eigenvalues of the identity plus h. |
 | 9.8 | 34 | Transform the shift to the moving chart. The normal stays at the centre only with the cancelling velocity. |
 | 9.8 | 35 | Contract the level-set normal with the inverse metric. Its positive squared norm selects timelike boundaries. |

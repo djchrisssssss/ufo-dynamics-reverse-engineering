@@ -29,9 +29,9 @@
 14. [src-074] Barzegar, H., Buchert, T. & Vigneron, Q. "General formalism, classification, and demystification of the current warp-drive spacetimes." [arXiv:2602.16495v1](https://arxiv.org/abs/2602.16495v1) (2026), pp. 21, 27.
 15. [src-075] Huang, L.-H. & Lee, D.A. "Equality in the Spacetime Positive Mass Theorem." *Communications in Mathematical Physics* 376, 2379–2407 (2020). https://doi.org/10.1007/s00220-019-03619-w · [Corollary 4, pp. 2–3](https://arxiv.org/pdf/1706.03732v3#page=2) and [Definition 2.8, p. 5](https://arxiv.org/pdf/1706.03732v3#page=5)
 
-## Derivations and direct links added in the Section 9 revision
+## Sources for derivations and measurement methods
 
-These links supply mathematical conventions and measurement methods. They do not supply evidence of a vehicle or an observed field shell. Appendices F and G retain their historical inventories.
+These links supply mathematical conventions and measurement methods. They do not supply evidence of a vehicle or an observed field shell. They are not part of the source reviews in Appendices F and G.
 
 - É. Gourgoulhon, *3+1 Formalism and Bases of Numerical Relativity*. [Gauss relation (2.92)](https://arxiv.org/pdf/gr-qc/0703035#page=35), [normal acceleration (3.17)–(3.18)](https://arxiv.org/pdf/gr-qc/0703035#page=44), [Ricci equation (3.43)](https://arxiv.org/pdf/gr-qc/0703035#page=48), [constraints (4.65)–(4.66)](https://arxiv.org/pdf/gr-qc/0703035#page=60) and [proper time (5.36)–(5.41)](https://arxiv.org/pdf/gr-qc/0703035#page=77). Use the negative Lie derivative convention for the extrinsic curvature and restore SI factors.
 - J. P. S. Lemos and F. S. N. Lobo, [Appendix A, junction conditions](https://arxiv.org/pdf/gr-qc/0402099#page=12). Only the general timelike matching prescription is used here.
