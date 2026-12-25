@@ -64,23 +64,18 @@ def validate(audit, stats):
 
 
 def introduction(rows, stats, lang):
-    pending = [r["id"] for r in rows if r["prior_status"] != "recomputed"]
-    done = {key for key, s in stats.items() if s["calculation_status"] == "recomputed"}
-    new = len(done.intersection(pending))
-    partial = len(PARTIAL)
-    n, total = len(pending), len(stats)
+    done = sum(s["calculation_status"] == "recomputed" for s in stats.values())
+    partial, total = len(PARTIAL), len(stats)
     if lang:
         return [
-            f"前一版有 {n} 筆尚未重算，這次用公開輸入重算 {new} 筆，另 {n-new} 筆只能核對原文。"
-            f"加上原先重算的 {total-n} 筆，目前 {total} 筆現役紀錄中有 {len(done)} 筆可重算、{total-len(done)} 筆核對原文。撤回的 5 筆不列入。",
-            f"「部分支持」的 {partial} 筆都在先前重算的組別內。原文提供部分輸入，本文另行指定條件或外推。"
+            f"本附錄收錄 {total} 項數值。其中 {done} 項以公開輸入重算，另 {total-done} 項只能與原文核對。另有 5 項已撤回，不列入。",
+            f"有 {partial} 項列為「部分支持」。原文提供部分輸入，本文另行指定條件或外推。"
             "「已重算」表示能依所列步驟重現數字，無法據此確認事件或重做實驗。「僅核對原文」保留原始報值，另做的量級檢查不算重算。",
         ]
     return [
-        f"Of {n} records without a prior calculation, we could calculate {new} from public inputs and check "
-        f"{n-new} only against sources. Including the earlier {total-n} calculations, the {total} active "
-        f"records comprise {len(done)} recalculations and {total-len(done)} source checks only. Five withdrawals are excluded.",
-        f"All {partial} partial ratings belong to the earlier calculations. The sources supply inputs and we "
+        f"This appendix covers {total} numerical values. We recomputed {done} from public inputs and could check the other "
+        f"{total-done} only against the published source. Five withdrawn values are excluded.",
+        f"{partial} values are rated partial. The sources supply inputs and we "
         "add assumptions or extrapolate. Recomputing a number cannot confirm an event or replicate an experiment. "
         "Source-only entries retain the published value even when a separate scale check is possible.",
     ]

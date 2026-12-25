@@ -2,9 +2,9 @@
 
 [Manuscript](full-text.md) · [繁體中文](../zh-TW/quantitative-audit.md) · Draft [bf93f40](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering/tree/bf93f406b6d8cbd5f01c1e607a5a179de2059081/data/statistics) · 2026-12-14
 
-Of 25 records without a prior calculation, we could calculate 14 from public inputs and check 11 only against sources. Including the earlier 15 calculations, the 40 active records comprise 29 recalculations and 11 source checks only. Five withdrawals are excluded.
+This appendix covers 40 numerical values. We recomputed 29 from public inputs and could check the other 11 only against the published source. Five withdrawn values are excluded.
 
-All 12 partial ratings belong to the earlier calculations. The sources supply inputs and we add assumptions or extrapolate. Recomputing a number cannot confirm an event or replicate an experiment. Source-only entries retain the published value even when a separate scale check is possible.
+12 values are rated partial. The sources supply inputs and we add assumptions or extrapolate. Recomputing a number cannot confirm an event or replicate an experiment. Source-only entries retain the published value even when a separate scale check is possible.
 
 Run [the calculations](../../scripts/science.py) with Python 3. The [statistics](../../data/statistics) record values and units at display precision.
 

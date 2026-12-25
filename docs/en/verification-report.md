@@ -129,7 +129,7 @@ The baseline was [draft 4ff3217](https://github.com/djchrisssssss/ufo-dynamics-r
 | 9.7 | 29 | Projection of the lapse gradient gives normal proper acceleration. A fixed coordinate observer may differ. |
 | 9.7 | 30 | Conservation of the required tensor follows from Bianchi. The five sectors lack a closed matter model. |
 | 9.8 | 31 | The shape uses displacements in the exterior chart. Require positive axes. Any positive axis ratio is allowed. |
-| 9.8 | 32 | Reduce the even taper to a quotient of hyperbolic cosines. This removes the old central cusp. |
+| 9.8 | 32 | Reduce the even taper to a quotient of hyperbolic cosines. The even form has no cusp at the centre, unlike a one-sided taper. |
 | 9.8 | 33 | The lapse stays positive. Spatial eigenvalues interpolate between one and the eigenvalues of the identity plus h. |
 | 9.8 | 34 | Transform the shift to the moving chart. The normal stays at the centre only with the cancelling velocity. |
 | 9.8 | 35 | Contract the level-set normal with the inverse metric. Its positive squared norm selects timelike boundaries. |
@@ -157,6 +157,8 @@ The baseline was [draft 4ff3217](https://github.com/djchrisssssss/ufo-dynamics-r
 The two synthetic examples have different parameters. For the translating shell in Section 9.8, the central null contraction is negative while the sampled wall density is positive. For the static model in Section 9.10, a finite clock offset implies a polar relative-acceleration gradient. Neither example contributes an empirical record to Appendix H.
 
 The [several-centre check](../../scripts/section9_multicentre.py) compares its static curvature with the single-bubble tensor code, checks the profile and its derivatives at each centre, and tests the traced disc image under step refinement. The DEC statement for several centres reuses the external rigidity theorem. The images are static and uncalibrated.
+
+The [shape trade-off check](../../scripts/section9_tradeoffs.py) recovers the published thin-wall constant and the exact finite-wall value for a sphere, and evaluates the spheroid and splitting numbers from closed forms, one-dimensional integrals and, for a disc moving edge-on, a one-dimensional finite-volume solution. The [arrangement ranking](../../scripts/section9_arrangements.py) solves the surface problem on a mesh and needs optional packages. It is not part of the automatic checks. The thrust rule and the choice of criteria are assumptions.
 
 ---
 

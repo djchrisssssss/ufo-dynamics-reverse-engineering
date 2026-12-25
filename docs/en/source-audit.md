@@ -260,7 +260,7 @@ LaTeX `Unruh1976` × 2
 
 **Supported** · Original passages · [Source](https://arxiv.org/pdf/1510.00621) · arXiv:1510.00621, abstract and Figs. 4–6
 
-Steinhauer reports correlations between excitations across a sonic horizon in a Bose–Einstein condensate. The experiment supports the analogue example only. The author’s inference about entanglement includes an assumption about correlations between different frequencies.
+Steinhauer reports correlations between excitations across a sonic horizon in a Bose–Einstein condensate. The experiment supports the analogue example only. The author’s inference about entanglement assumes that excitations at different frequencies are uncorrelated.
 
 Draft ref-121
 
@@ -296,7 +296,7 @@ LaTeX `Smith2000` × 1
 
 **Unsupported use** · Original passages · [Source](https://www.scribd.com/document/697876103/O2-Shelby-Science2001-Negative-Index-of-Refraction) · Science 292, pp. 77–79, Figs. 2–4 (public scan, checked against the Duke abstract)
 
-At 10.5 GHz the prism showed a negative transmitted angle and the control gave a positive angle (Fig. 3). This supports negative refraction. The citation at ref-107 supplied neither a cloak experiment nor a bandwidth bound and now belongs at ref-104.
+At 10.5 GHz the prism showed a negative transmitted angle and the control gave a positive angle (Fig. 3). This supports negative refraction. An earlier draft cited this paper for cloaking experiments and bandwidth limits, which it does not contain. The paper is cited here only for negative refraction.
 
 Draft ref-107
 
@@ -654,7 +654,7 @@ LaTeX `Schutzhold2011` × 7
 
 ### src-054 · Imminent: Inside the Pentagon's Hunt for UFOs
 
-**Partial** · Excerpt or supplement · [Source](https://www.everand.com/book/760692620/Imminent-Inside-the-Pentagon-s-Hunt-for-UFOs) · Publisher preview, and photographs of eight spreads of Chapter 16 in a Chinese edition (repository commit 5f54821). Imprint and page numbers not recorded. See also the HISTORY presentation, June 2019
+**Partial** · Excerpt or supplement · [Source](https://www.everand.com/book/760692620/Imminent-Inside-the-Pentagon-s-Hunt-for-UFOs) · Publisher preview, and the authors’ photographs of eight spreads of Chapter 16 in a Chinese edition. Imprint and page numbers not recorded. See also the HISTORY presentation, June 2019
 
 The preview confirms a participant narrative. The Chapter 16 spreads support our summary of the bubble-number account of shapes. They report the author’s views and give no measurement. We cite the earlier public presentation for the five-part taxonomy and make no claim of official adoption.
 

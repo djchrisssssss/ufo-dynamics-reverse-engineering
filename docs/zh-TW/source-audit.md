@@ -296,7 +296,7 @@ LaTeX `Smith2000` × 1
 
 **引用不支持** · 原文段落 · [原文定位](https://www.scribd.com/document/697876103/O2-Shelby-Science2001-Negative-Index-of-Refraction) · Science 292, pp. 77–79, Figs. 2–4 (public scan, checked against the Duke abstract)
 
-在 10.5 GHz 下，該稜鏡的透射角為負，對照組為正（圖 3），支持負折射。原稿 ref-107 以此文支持隱形實驗或頻寬界限，原文並無這些結果，現改列於 ref-104。
+在 10.5 GHz 下，該稜鏡的透射角為負，對照組為正（圖 3），支持負折射。較早的草稿以此文支持隱形實驗與頻寬界限，但原文沒有這些內容。本文僅以此文說明負折射。
 
 受審稿 ref-107
 
@@ -654,7 +654,7 @@ LaTeX `Schutzhold2011` × 7
 
 ### src-054 · Imminent: Inside the Pentagon's Hunt for UFOs
 
-**部分支持** · 節選或補充資料 · [原文定位](https://www.everand.com/book/760692620/Imminent-Inside-the-Pentagon-s-Hunt-for-UFOs) · Publisher preview, and photographs of eight spreads of Chapter 16 in a Chinese edition (repository commit 5f54821). Imprint and page numbers not recorded. See also the HISTORY presentation, June 2019
+**部分支持** · 節選或補充資料 · [原文定位](https://www.everand.com/book/760692620/Imminent-Inside-the-Pentagon-s-Hunt-for-UFOs) · Publisher preview, and the authors’ photographs of eight spreads of Chapter 16 in a Chinese edition. Imprint and page numbers not recorded. See also the HISTORY presentation, June 2019
 
 試閱可確認作者以參與者身分敘述經歷。第 16 章書頁支持本文對「時空泡數量與形狀」說法的摘要。書頁陳述作者見解，沒有量測。五類特徵另據較早的公開節目，不推論官方採用。
 
