@@ -215,4 +215,4 @@ Verification status markers:
 
 ---
 
-*Last updated: 2026-12-22*
+*Last updated: 2026-12-26*
