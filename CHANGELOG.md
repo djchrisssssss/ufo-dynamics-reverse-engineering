@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.3.1] — 2026-12-26
+
+- Version DOI 10.5281/zenodo.25643069. The series DOI 10.5281/zenodo.19138270 covers all versions. The manuscript remains a preprint and has not been peer reviewed.
+- Report the shape comparison of Section 9.8 in the abstract, before the energy conditions it needs. State the dominant energy condition result as what a geometry that is not flat must violate. No equation, number or finding changes.
+
 ## [2.3.0] — 2026-12-26
 
 - Version DOI 10.5281/zenodo.25642803. The series DOI 10.5281/zenodo.19138270 covers all versions. The manuscript remains a preprint and has not been peer reviewed.

@@ -29,9 +29,9 @@
 
 ## Reading guide / 閱讀指引
 
-**Version v2.3.0 · released 2026-12-26 · preprint, not peer reviewed.** This version: [10.5281/zenodo.25642803](https://doi.org/10.5281/zenodo.25642803). The DOI badge above identifies the series and resolves to the latest version. Earlier versions remain archived: [v2.2.0](https://doi.org/10.5281/zenodo.25522403), [v2.1.1](https://doi.org/10.5281/zenodo.25517760), [v2.1.0](https://doi.org/10.5281/zenodo.25515218), [v2.0.0](https://doi.org/10.5281/zenodo.25202802) and [v1.1.1](https://doi.org/10.5281/zenodo.19139870).
+**Version v2.3.1 · released 2026-12-26 · preprint, not peer reviewed.** This version: [10.5281/zenodo.25643069](https://doi.org/10.5281/zenodo.25643069). The DOI badge above identifies the series and resolves to the latest version. Earlier versions remain archived: [v2.3.0](https://doi.org/10.5281/zenodo.25642803), [v2.2.0](https://doi.org/10.5281/zenodo.25522403), [v2.1.1](https://doi.org/10.5281/zenodo.25517760), [v2.1.0](https://doi.org/10.5281/zenodo.25515218), [v2.0.0](https://doi.org/10.5281/zenodo.25202802) and [v1.1.1](https://doi.org/10.5281/zenodo.19139870).
 
-**v2.3.0，2026-12-26 發行。預印本，未經同儕審查。** 本版 DOI：[10.5281/zenodo.25642803](https://doi.org/10.5281/zenodo.25642803)。頁首 DOI 指向系列，會導向最新版本。較早的 [v2.2.0](https://doi.org/10.5281/zenodo.25522403)、[v2.1.1](https://doi.org/10.5281/zenodo.25517760)、[v2.1.0](https://doi.org/10.5281/zenodo.25515218)、[v2.0.0](https://doi.org/10.5281/zenodo.25202802) 與 [v1.1.1](https://doi.org/10.5281/zenodo.19139870) 仍保留封存。
+**v2.3.1，2026-12-26 發行。預印本，未經同儕審查。** 本版 DOI：[10.5281/zenodo.25643069](https://doi.org/10.5281/zenodo.25643069)。頁首 DOI 指向系列，會導向最新版本。較早的 [v2.3.0](https://doi.org/10.5281/zenodo.25642803)、[v2.2.0](https://doi.org/10.5281/zenodo.25522403)、[v2.1.1](https://doi.org/10.5281/zenodo.25517760)、[v2.1.0](https://doi.org/10.5281/zenodo.25515218)、[v2.0.0](https://doi.org/10.5281/zenodo.25202802) 與 [v1.1.1](https://doi.org/10.5281/zenodo.19139870) 仍保留封存。
 
 | Question / 問題 | Where to start / 從這裡讀 |
 |---|---|
@@ -256,9 +256,9 @@ Run from the repository root with Python 3.11. CI runs unit tests, offline check
 | §§9.9–9.10 and Appendix E | Tides, induction, two-clock comparison and interval rejection / 潮汐、電磁感應、雙鐘比較與區間排除 |
 | Editions / 各版 | Selected values and equations across Markdown, JSON and LaTeX, plus citations and author metadata / 關鍵數值、公式、引文和作者資料 |
 
-**Section 9 result.** For the specific smooth global profiles with one or several centres, the dominant energy condition throughout a time interval leaves only flat geometry. This deduction uses [Huang and Lee’s rigidity result](https://arxiv.org/pdf/1706.03732v3#page=2) and a local curvature calculation. It does not decide the case of a different exterior. The numerical examples illustrate how to test a metric and give no measurements of a UAP.
+**Section 9 result.** For thin-walled bubbles, a moderately flat disc moving edge-on and a cigar moving lengthwise cost less to move than a sphere of the same volume and wall thickness, and three bubbles favour a triangle unless they overlap strongly. The ranking of arrangements rests on an assumed thrust rule, and this class violates the weak energy condition. In the separate smooth global profiles, with one or several centres, any geometry that is not flat violates the dominant energy condition somewhere. This last deduction uses [Huang and Lee’s rigidity result](https://arxiv.org/pdf/1706.03732v3#page=2) and a local curvature calculation. It does not decide the case of a different exterior. The numerical examples illustrate how to test a metric and give no measurements of a UAP.
 
-**第 9 節結論。** 若本文特定的單中心或多中心平滑全域剖面在一段時間內處處滿足主導能量條件，只剩平坦幾何。此推導採用 [Huang 與 Lee 的剛性結果](https://arxiv.org/pdf/1706.03732v3#page=2)及局部曲率計算，無法據此判定其他外部解。各數值算例僅供檢驗度規，未使用 UAP 量測資料。
+**第 9 節結論。** 以薄壁時空泡計算，適度扁平的碟形以側緣朝前、雪茄形沿長軸移動時，成本低於體積與壁厚相同的圓球；三個泡除非重疊很深，否則以三角形較有利。排列的排名取決於假設的推力規則，這類時空泡也違反弱能量條件。在另一類單中心或多中心的平滑全域剖面中，凡是不平坦的幾何，都會在某處違反主導能量條件。後者的推導採用 [Huang 與 Lee 的剛性結果](https://arxiv.org/pdf/1706.03732v3#page=2)及局部曲率計算，無法據此判定其他外部解。各數值算例僅供檢驗度規，未使用 UAP 量測資料。
 
 Both Markdown editions and LaTeX share the same figures. To regenerate them, install the optional plotting dependencies and run the commands below.
 
@@ -345,7 +345,7 @@ The 40 active records include two entries for the same Nimitz scenario. Five wit
 
 ### APA
 
-Lai, K., & Tihoc, A. (2026). *Reverse Engineering the Dynamics of UFO: A Physics-Based Assessment of Unidentified Aerial Phenomena* (Version 2.3.0) [Preprint]. Zenodo. [https://doi.org/10.5281/zenodo.25642803](https://doi.org/10.5281/zenodo.25642803)
+Lai, K., & Tihoc, A. (2026). *Reverse Engineering the Dynamics of UFO: A Physics-Based Assessment of Unidentified Aerial Phenomena* (Version 2.3.1) [Preprint]. Zenodo. [https://doi.org/10.5281/zenodo.25643069](https://doi.org/10.5281/zenodo.25643069)
 
 All versions: series DOI [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270).
 
@@ -356,11 +356,11 @@ All versions: series DOI [10.5281/zenodo.19138270](https://doi.org/10.5281/zenod
   title     = {Reverse Engineering the Dynamics of UFO: A Physics-Based Assessment of Unidentified Aerial Phenomena},
   author    = {Lai, Kris and Tihoc, Andrei},
   year      = {2026},
-  version   = {2.3.0},
+  version   = {2.3.1},
   publisher = {Zenodo},
   note      = {Preprint, not peer reviewed. Released 2026-12-26. Series DOI for all versions: 10.5281/zenodo.19138270},
-  doi       = {10.5281/zenodo.25642803},
-  url       = {https://doi.org/10.5281/zenodo.25642803}
+  doi       = {10.5281/zenodo.25643069},
+  url       = {https://doi.org/10.5281/zenodo.25643069}
 }
 ```
 

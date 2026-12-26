@@ -15,8 +15,8 @@
 - Email: a@aomilabs.com
 - Affiliation: [Aomi Labs](https://aomilabs.com/)
 
-**Version:** v2.3.0 · released 2026-12-26 · preprint, not peer reviewed \
-**Version DOI:** [10.5281/zenodo.25642803](https://doi.org/10.5281/zenodo.25642803) \
+**Version:** v2.3.1 · released 2026-12-26 · preprint, not peer reviewed \
+**Version DOI:** [10.5281/zenodo.25643069](https://doi.org/10.5281/zenodo.25643069) \
 **Series DOI (all versions):** [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270) \
 **Original manuscript:** March 2026 \
 **Classification:** UNCLASSIFIED — OPEN SOURCE ANALYSIS
@@ -29,7 +29,7 @@ What can public records establish about the reported motion of unidentified aeri
 
 **Principal finding:** In our assessment, no reported UAP behavior examined here is directly excluded by a known conservation law or no-go theorem, and general relativity admits spacetime geometries with the unusual coordinate motion the reports describe. This is a statement of physical admissibility, not of occurrence or feasibility: public UAP data are generally too poorly calibrated to establish the extreme kinematics and absent signatures used as inputs, and no physically realizable, conserved, stable, and controllable source for the required stress-energy has been demonstrated. The remaining gap is of two kinds. Compact power, materials, and thermal management are engineering problems; realizing and controlling the source of a target metric is an open physics problem with no known route, not an engineering shortfall. GR already couples stress-energy to curvature, so the unresolved issue is how to realize and control the required source. None of the studies checked in Section 3.3 shows that a warp metric would isolate a craft from air or water, emit a characteristic terahertz or dynamical-Casimir signal, or make a craft's apparent shape change with speed in a fixed sequence. A missing signal constrains a model only if its predicted strength and the calibrated detection limits make the signal observable (Appendix E).
 
-Section 9.8 gives a narrower result. Within our smooth, asymptotically flat global families with one or several centres, requiring the dominant energy condition everywhere leaves only flat geometry. This restriction on one construction does not determine what caused any report.
+Section 9.8 compares what each reported shape would be good at, using thin-walled bubbles. At equal volume and wall thickness, a moderately flat disc moving edge-on and a cigar moving lengthwise cost less to move than a sphere, and the disc can also start to turn faster. Three bubbles favour a triangle unless they overlap strongly. Of the two thrust rules tried, a wide boomerang gains only when the thrust acts at the bubble centres. The control results and the ranking of arrangements rest on an assumed thrust rule. Every such shape needs an unusual source. The thin-walled class violates the weak energy condition, and in our separate smooth, asymptotically flat global families any geometry that is not flat violates the dominant energy condition somewhere. The comparison does not derive the reported shapes or determine what caused any report.
 
 > This document is an independent scientific assessment. No classified information was used. Source access varies. [Appendix F](source-audit.md) covers the numbered bibliography. [Appendix G](auxiliary-audit.md) covers the auxiliary evidence. Sections 9.7–9.10 also draw on the authors’ own unpublished compilation of narrative accounts. Readers cannot check it, so it only suggests modelling questions and supports no factual claim.
 
@@ -1603,7 +1603,7 @@ We, the undersigned authors, certify that:
 **Authors:** Kris Lai, Andrei Tihoc \
 **ORCID (Kris Lai):** [0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826) \
 **Original manuscript:** March 2026 \
-**Version DOI:** [10.5281/zenodo.25642803](https://doi.org/10.5281/zenodo.25642803) \
+**Version DOI:** [10.5281/zenodo.25643069](https://doi.org/10.5281/zenodo.25643069) \
 **Series DOI (all versions):** [10.5281/zenodo.19138270](https://doi.org/10.5281/zenodo.19138270)
 
 ---
